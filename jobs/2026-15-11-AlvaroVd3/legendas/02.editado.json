@@ -1,0 +1,54 @@
+{
+ "blocos": [
+  {
+   "f": 2,
+   "texto": "calma,",
+   "pos": 0.46
+  },
+  {
+   "f": 2,
+   "texto": "calma.",
+   "pos": 0.46
+  },
+  {
+   "f": 2,
+   "texto": "Opa!",
+   "pos": 0.46
+  },
+  {
+   "f": 1,
+   "texto": "passei secreta!",
+   "pos": 0.46
+  },
+  {
+   "f": 1,
+   "texto": "Não era tão secreta",
+   "pos": 0.46
+  },
+  {
+   "f": 1,
+   "texto": "assim, né, na real?",
+   "pos": 0.46
+  },
+  {
+   "f": 1,
+   "texto": "Um controle gigante",
+   "pos": 0.46
+  },
+  {
+   "f": 1,
+   "texto": "pra controlar.",
+   "pos": 0.46
+  },
+  {
+   "f": 1,
+   "texto": "Não",
+   "pos": 0.46
+  },
+  {
+   "f": 2,
+   "texto": "era tão secreta assim, né?",
+   "pos": 0.46
+  }
+ ]
+}

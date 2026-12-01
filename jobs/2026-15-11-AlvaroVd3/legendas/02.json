@@ -1,0 +1,204 @@
+{
+ "segments": [
+  {
+   "start": 7.43,
+   "end": 8.16,
+   "text": "— calma⁠",
+   "words": [
+    {
+     "word": "— calma⁠",
+     "start": 7.43,
+     "end": 8.16
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 9.58,
+   "end": 10.31,
+   "text": "calma⁠",
+   "words": [
+    {
+     "word": "calma⁠",
+     "start": 9.58,
+     "end": 10.31
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 19.63,
+   "end": 20.48,
+   "text": "Opa!⁠",
+   "words": [
+    {
+     "word": "Opa!⁠",
+     "start": 19.63,
+     "end": 20.48
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 24.36,
+   "end": 25.49,
+   "text": "passei secreta!",
+   "words": [
+    {
+     "word": "passei",
+     "start": 24.36,
+     "end": 24.64
+    },
+    {
+     "word": "secreta!",
+     "start": 24.64,
+     "end": 25.49
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 26.27,
+   "end": 27.65,
+   "text": "Não era tão secreta",
+   "words": [
+    {
+     "word": "Não",
+     "start": 26.27,
+     "end": 26.87
+    },
+    {
+     "word": "era",
+     "start": 26.87,
+     "end": 27.03
+    },
+    {
+     "word": "tão",
+     "start": 27.03,
+     "end": 27.19
+    },
+    {
+     "word": "secreta",
+     "start": 27.19,
+     "end": 27.65
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 27.69,
+   "end": 28.54,
+   "text": "assim, né, na real?",
+   "words": [
+    {
+     "word": "assim,",
+     "start": 27.69,
+     "end": 27.91
+    },
+    {
+     "word": "né,",
+     "start": 27.99,
+     "end": 28.07
+    },
+    {
+     "word": "na",
+     "start": 28.15,
+     "end": 28.2
+    },
+    {
+     "word": "real?",
+     "start": 28.2,
+     "end": 28.54
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 32.43,
+   "end": 33.71,
+   "text": "Um controle gigante",
+   "words": [
+    {
+     "word": "Um",
+     "start": 32.43,
+     "end": 32.73
+    },
+    {
+     "word": "controle",
+     "start": 32.73,
+     "end": 33.27
+    },
+    {
+     "word": "gigante",
+     "start": 33.27,
+     "end": 33.71
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 33.75,
+   "end": 34.62,
+   "text": "pra controlar",
+   "words": [
+    {
+     "word": "pra",
+     "start": 33.75,
+     "end": 33.91
+    },
+    {
+     "word": "controlar",
+     "start": 33.91,
+     "end": 34.62
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 36.02,
+   "end": 36.87,
+   "text": "Não",
+   "words": [
+    {
+     "word": "Não",
+     "start": 36.02,
+     "end": 36.87
+    }
+   ],
+   "pos": 0.46
+  },
+  {
+   "start": 43.52,
+   "end": 45.07,
+   "text": "— era⁠ tão⁠ secreta⁠ assim,⁠ né?⁠",
+   "words": [
+    {
+     "word": "— era⁠",
+     "start": 43.52,
+     "end": 43.6
+    },
+    {
+     "word": "tão⁠",
+     "start": 43.6,
+     "end": 43.8
+    },
+    {
+     "word": "secreta⁠",
+     "start": 43.8,
+     "end": 44.36
+    },
+    {
+     "word": "assim,⁠",
+     "start": 44.36,
+     "end": 44.66
+    },
+    {
+     "word": "né?⁠",
+     "start": 44.74,
+     "end": 45.07
+    }
+   ],
+   "pos": 0.46
+  }
+ ]
+}
