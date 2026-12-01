@@ -1,0 +1,45 @@
+{
+ "formato": "vertical",
+ "layout": "auto",
+ "legenda": false,
+ "titulo_no_video": false,
+ "vocabulario": "Alanzoka, GTA, GTA 6, Rubinho Barrichello, Luan, Drassir, Yellow Santana, Kimber, Bapples 33, sangras, PC",
+ "cortes": [
+  {
+   "id": "01",
+   "inicio": "0:15:23",
+   "fim": "0:16:51",
+   "titulo": "TRABALHE ENQUANTO ELES DORMEM",
+   "nota": 8.5
+  },
+  {
+   "id": "02",
+   "inicio": "0:42:59",
+   "fim": "0:43:45",
+   "titulo": "PASSAGEM SECRETA ASSUSTOU",
+   "nota": 8.0
+  },
+  {
+   "id": "03",
+   "inicio": "0:11:45",
+   "fim": "0:12:41",
+   "titulo": "NINGUÉM CONHECE O RUBINHO?",
+   "nota": 7.5
+  },
+  {
+   "id": "04",
+   "inicio": "0:03:48",
+   "fim": "0:04:58",
+   "titulo": "A LIVE VAI ACABAR?",
+   "nota": 7.0
+  },
+  {
+   "id": "05",
+   "inicio": "0:30:59",
+   "fim": "0:32:04",
+   "titulo": "O PAI E O TOQUE",
+   "nota": 7.0
+  }
+ ],
+ "legenda_modo": "auto"
+}
