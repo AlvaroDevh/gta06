@@ -11,6 +11,16 @@ on:
         required: false
         default: ""
 
+  workflow_call:
+    inputs:
+      job:
+        required: true
+        type: string
+      so:
+        required: false
+        type: string
+        default: ""
+
 permissions:
   contents: write
   actions: write
@@ -24,7 +34,10 @@ jobs:
       SO: ${{ inputs.so }}
       GH_TOKEN: ${{ github.token }}
     steps:
+      # ponta mais nova do ramo: quando chamado pelo "0 - Cortes automáticos", o cortes.json foi criado no meio da execução
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
 
       - name: Cookies do YouTube (se houver o segredo YT_COOKIES)
         env:
@@ -70,10 +83,14 @@ jobs:
               || gh release create "$JOB" saida/"$JOB"/* --title "Cortes: $JOB" --notes "Cortes gerados automaticamente."
           fi
 
-      - name: Preparar o rascunho da legenda (em paralelo, um corte por máquina)
+      - name: Preparar a legenda (em paralelo, um corte por máquina)
         run: |
-          # padrão: todo corte leva legenda inteligente; "legenda_inteligente": false no cortes.json desliga
-          if python -c "import json,sys; sys.exit(0 if json.load(open('jobs/$JOB/cortes.json')).get('legenda_inteligente', True) else 1)"; then
+          # padrão: todo corte leva legenda inteligente. cortes.json pode ter:
+          #   "legenda_inteligente": false      -> sem legenda
+          #   "legenda_modo": "auto"            -> legenda 100% automática (rascunho + revisão automática + grava)
+          #   (sem legenda_modo)                -> só o rascunho, para o Claude revisar
+          ETAPA=$(python -c "import json; c=json.load(open('jobs/$JOB/cortes.json')); print('nenhuma' if not c.get('legenda_inteligente', True) else c.get('legenda_modo', 'rascunho'))")
+          if [ "$ETAPA" != "nenhuma" ]; then
             gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/legendar.yml/dispatches" -f ref=main \
-              -f 'inputs[etapa]=rascunho' -f "inputs[job]=$JOB" -f "inputs[so]=$SO" && echo "rascunho da legenda disparado"
+              -f "inputs[etapa]=$ETAPA" -f "inputs[job]=$JOB" -f "inputs[so]=$SO" && echo "legenda ($ETAPA) disparada"
           fi

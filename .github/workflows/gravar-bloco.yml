@@ -15,13 +15,22 @@ on:
         required: false
         default: "20"
       espera:
-        description: "Minutos esperando o Claude escolher os cortes"
+        description: "Minutos esperando os cortes (só vale se a escolha automática falhar)"
         required: false
         default: "120"
+      auto:
+        description: "1 = escolhe os cortes sozinho (IA gratuita); 0 = espera o Claude escrever o cortes.json"
+        required: false
+        default: "1"
+      quantidade:
+        description: "Quantos cortes por bloco: auto (padrão, ~1 a cada 5 min) ou um número"
+        required: false
+        default: "auto"
 
 permissions:
   contents: write
   actions: write
+  models: read
 
 jobs:
   bloco:
@@ -32,6 +41,10 @@ jobs:
       CANAL: ${{ inputs.canal }}
       BLOCO: ${{ inputs.bloco }}
       ESPERA: ${{ inputs.espera }}
+      AUTO_CORTES: ${{ inputs.auto }}
+      QTD_CORTES: ${{ inputs.quantidade }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GITHUB_TOKEN: ${{ github.token }}
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4

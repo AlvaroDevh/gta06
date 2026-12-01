@@ -15,10 +15,11 @@ Como cada parte é montada (a locução manda no tempo):
   4. legenda palavra por palavra, em caixa alta, com a palavra falada em caixa roxa;
   5. voz normalizada (+ música de fundo baixinha, se houver arquivo em musicas/).
 """
-import argparse, asyncio, hashlib, json, math, os, re, shutil, subprocess, sys, wave
+import argparse, asyncio, glob, hashlib, json, math, os, re, shutil, subprocess, sys, textwrap, wave
 
 import numpy as np
 import dub_sfx
+import seguro
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -43,9 +44,9 @@ PADRAO = {
     "marca": {                 # marca d'água
         "arquivo": "marca/marca.png",   # logo PNG (fundo transparente). Se existir, é usado
         "texto": "",                    # alternativa: só texto, ex.: "@seucanal"
-        "posicao": "painel_dir",        # painel_dir | painel_esq | painel_centro | topo_centro
-        "opacidade": 0.8,
-        "largura": 260,
+        "posicao": "painel_dir",        # painel_dir | painel_esq | painel_centro | topo_centro | centro (meio do vídeo)
+        "opacidade": None,              # vazio = 0.8 no canto e 0.28 no centro (quase transparente)
+        "largura": None,                # só para logo PNG. vazio = 260 no canto e 420 no centro
     },
 }
 
@@ -415,37 +416,78 @@ def gancho_tela_png(texto, caminho):
     return out.size
 
 
-def marca_png(cfg, caminho):
-    """Prepara a marca d'água (logo PNG ou texto). Devolve (largura, altura) ou None se não houver."""
+POSICOES = {
+    "painel_dir": "painel_dir", "direita": "painel_dir", "dir": "painel_dir", "canto": "painel_dir",
+    "painel_esq": "painel_esq", "esquerda": "painel_esq", "esq": "painel_esq",
+    "painel_centro": "painel_centro", "acima_centro": "painel_centro",
+    "topo_centro": "topo_centro", "topo": "topo_centro",
+    "centro": "centro_painel", "meio": "centro_painel", "centro_painel": "centro_painel", "centro_video": "centro_painel",
+    "centro_do_video": "centro_painel", "meio_video": "centro_painel", "meio_do_video": "centro_painel", "video": "centro_painel",
+    "centro_tela": "centro_tela", "meio_tela": "centro_tela", "tela": "centro_tela",
+}
+CENTRAIS = ("centro_painel", "centro_tela")
+
+
+def lista_posicoes(valor):
+    """'centro', 'meio do vídeo', 'painel_dir+centro' -> lista de posições válidas (avisa se não entender)."""
+    import unicodedata
+    out = []
+    for parte in re.split(r"[,+;]", str(valor or "painel_dir")):
+        k = "".join(c for c in unicodedata.normalize("NFD", parte.strip().lower()) if unicodedata.category(c) != "Mn")
+        k = re.sub(r"[\s\-]+", "_", k)
+        if not k:
+            continue
+        if k in POSICOES:
+            out.append(POSICOES[k])
+        else:
+            print(f"   AVISO: posição da marca d'água '{parte.strip()}' não existe; usando painel_dir. "
+                  f"Válidas: painel_dir, painel_esq, painel_centro, topo_centro, centro (meio do vídeo), centro_tela", flush=True)
+            out.append("painel_dir")
+    return out or ["painel_dir"]
+
+
+def marca_png(cfg, caminho, pos="painel_dir"):
+    """Prepara a marca d'água (logo PNG ou texto). Devolve (largura, altura) ou None se não houver.
+    No centro do vídeo ela fica maior e QUASE TRANSPARENTE; no canto, menor e mais visível."""
     m = {**PADRAO["marca"], **(cfg.get("marca") or {})}
+    central = pos in CENTRAIS
+    op = m.get("opacidade")
+    op = float(op) if op not in (None, "") else (0.28 if central else 0.8)
     arq = m.get("arquivo") or ""
     cand = arq if os.path.isabs(arq) else os.path.join(RAIZ, arq)
     if arq and os.path.isfile(cand):
         im = Image.open(cand).convert("RGBA")
-        larg = int(m["largura"])
+        larg = int(m.get("largura") or (420 if central else 260))
         im = im.resize((larg, max(1, int(im.height * larg / im.width))), Image.LANCZOS)
     elif m.get("texto"):
-        f = fonte(46)
-        tw = int(f.getlength(m["texto"])) + 40
-        im = Image.new("RGBA", (tw, 90), (0, 0, 0, 0))
+        f = fonte(78 if central else 46)
+        tw = int(f.getlength(m["texto"])) + 60
+        alt = 130 if central else 90
+        im = Image.new("RGBA", (tw, alt), (0, 0, 0, 0))
         d = ImageDraw.Draw(im)
-        d.text((tw / 2, 47), m["texto"], font=f, fill=(0, 0, 0, 200), anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0, 200))
-        d.text((tw / 2, 45), m["texto"], font=f, fill=(255, 255, 255, 255), anchor="mm")
+        sombra = int(200 * min(1.0, op + 0.2))
+        d.text((tw / 2, alt / 2 + 3), m["texto"], font=f, fill=(0, 0, 0, sombra), anchor="mm",
+               stroke_width=6 if central else 5, stroke_fill=(0, 0, 0, sombra))
+        d.text((tw / 2, alt / 2), m["texto"], font=f, fill=(255, 255, 255, 255), anchor="mm")
     else:
         return None
-    alfa = im.getchannel("A").point(lambda v: int(v * float(m["opacidade"])))
+    alfa = im.getchannel("A").point(lambda v: int(v * op))
     im.putalpha(alfa)
     im.save(caminho)
     return im.size
 
 
-def posicao_marca(pos, w, h, py):
+def posicao_marca(pos, w, h, py, ph=0):
     if pos == "painel_esq":
         return 40, py - h - 24
     if pos == "painel_centro":
         return (W - w) // 2, py - h - 24
     if pos == "topo_centro":
         return (W - w) // 2, 170
+    if pos == "centro_painel":  # no meio do vídeo nítido
+        return (W - w) // 2, py + (ph - h) // 2
+    if pos == "centro_tela":    # no meio da tela inteira
+        return (W - w) // 2, (H - h) // 2
     return W - w - 40, py - h - 24  # painel_dir (padrão): acima do vídeo, longe dos botões do app
 
 
@@ -490,12 +532,16 @@ def renderizar_parte(parte, idx, total_partes, video, vdur, pw, ph, cfg, trab, s
     # 2) linha do tempo (tudo em quadros inteiros: áudio e vídeo nunca se afastam)
     audio, palavras_abs, clipes, inicios, t = [], [], [], [], 0.0
     cursor_ini = cursor_fim = -1.0
+    cues = []
     for n, fa in enumerate(falas):
         x, tempos = itens[n]
         L = quadros[n] / FPS
         inicios.append(t)
+        ini_pa = len(palavras_abs)
         for w, (a, b) in zip(fa["texto"].split(), tempos):
             palavras_abs.append((w, t + a, t + b))
+        if palavras_abs[ini_pa:]:
+            cues += cues_da_fala(palavras_abs[ini_pa:], fa["texto"], fa.get("en", ""))
         audio.append(np.concatenate([x, np.zeros(max(0, int(round(L * SR)) - len(x)), dtype=np.int16)]))
         a, b = float(fa["src_inicio"]), float(fa["src_fim"])
         span = max(b - a, 0.5)
@@ -560,11 +606,12 @@ def renderizar_parte(parte, idx, total_partes, video, vdur, pw, ph, cfg, trab, s
         rp = os.path.join(pasta, "rotulo.png")
         rotulo_png(f"PARTE {idx}/{total_partes}", rp)
         sobrepor(rp, 0, max(py - 230, 60))
-    mp = os.path.join(pasta, "marca.png")
-    dim = marca_png(cfg, mp)
-    if dim:
-        mx, my = posicao_marca((cfg.get("marca") or {}).get("posicao", "painel_dir"), dim[0], dim[1], py)
-        sobrepor(mp, mx, my)
+    for k, pos in enumerate(lista_posicoes((cfg.get("marca") or {}).get("posicao", "painel_dir"))):
+        mp = os.path.join(pasta, f"marca{k}.png")
+        dim = marca_png(cfg, mp, pos)
+        if dim:
+            mx, my = posicao_marca(pos, dim[0], dim[1], py, ph)
+            sobrepor(mp, mx, my)
     filtro.append(f"[{ultimo}]format=yuv420p[vf]")
 
     mix = ["[n]"]
@@ -594,7 +641,209 @@ def renderizar_parte(parte, idx, total_partes, video, vdur, pw, ph, cfg, trab, s
     print(f"RENDERIZADO parte {pid}: {total:.1f}s, {len(falas)} falas, {len(palavras_abs)} palavras", flush=True)
     if total > 175:
         print(f"   AVISO parte {pid} passou de 3 min: não conta como Short. Divida no roteiro.json", flush=True)
-    return total
+    # legendas para subir no YouTube (SRT) em português e inglês
+    n_pt = escrever_srt(cues, "pt", os.path.join(saida, f"parte_{pid}.pt-BR.srt"))
+    com_en = sum(1 for f in falas if f.get("en"))
+    if com_en >= 0.8 * len(falas):
+        escrever_srt(cues, "en", os.path.join(saida, f"parte_{pid}.en.srt"))
+    else:
+        print(f"   AVISO parte {pid}: só {com_en}/{len(falas)} falas têm inglês; sem o .en.srt "
+              "(rode scripts/dub_traduzir.py ou o workflow com etapa=renderizar de novo)", flush=True)
+    print(f"   legendas SRT: {n_pt} (pt-BR){' + en' if com_en >= 0.8 * len(falas) else ''}", flush=True)
+    return {"total": total, "falas": [(f["texto"], f.get("en", "")) for f in falas], "primeira": falas[0]}
+
+
+# ------------------------------------------------------------------ legendas SRT (português e inglês)
+def srt_t(t):
+    ms = int(round(max(t, 0) * 1000))
+    h, ms = divmod(ms, 3600000)
+    m, ms = divmod(ms, 60000)
+    s, ms = divmod(ms, 1000)
+    return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
+
+
+def _melhor_corte(words, alvo):
+    """índice de corte perto de `alvo`: prefere depois de pontuação e nunca separa 'GTA' de '6' nem deixa número/sigla abrindo a legenda."""
+    n = len(words)
+    cand = range(max(1, alvo - 3), min(n - 1, alvo + 3) + 1)
+    if not len(cand):
+        return max(1, min(n - 1, alvo))
+
+    def custo(i):
+        c = abs(i - alvo) * 0.3
+        c += 0 if words[i - 1][-1:] in ",;:.!?" else 1
+        w = words[i].strip(".,;:!?")
+        if w.isdigit() or (w.isupper() and 1 < len(w) <= 5):
+            c += 2.5
+        return c
+    return min(cand, key=custo)
+
+
+def cues_da_fala(ws, texto_pt, texto_en):
+    """Uma fala vira 1 ou 2 legendas de até ~84 caracteres (2 linhas de 42). O inglês é dividido na mesma proporção."""
+    pt_w = [w[0] for w in ws]
+    if len(texto_pt) <= 84 or len(ws) < 6:
+        pedacos = [(0, len(ws))]
+    else:
+        corte = _melhor_corte(pt_w, len(ws) // 2)
+        pedacos = [(0, corte), (corte, len(ws))]
+    en_w = (texto_en or "").split()
+    total_ch = sum(len(w) + 1 for w in pt_w) or 1
+    out, pos_en = [], 0
+    for k, (a, b) in enumerate(pedacos):
+        en = ""
+        if en_w:
+            if k == len(pedacos) - 1:
+                en = " ".join(en_w[pos_en:])
+            else:
+                frac = sum(len(w) + 1 for w in pt_w[:b]) / total_ch
+                corte_en = _melhor_corte(en_w, max(1, round(len(en_w) * frac)))
+                corte_en = max(pos_en + 1, corte_en)
+                en, pos_en = " ".join(en_w[pos_en:corte_en]), corte_en
+        out.append({"pt": " ".join(pt_w[a:b]), "en": en, "t0": ws[a][1], "t1": ws[b - 1][2]})
+    return out
+
+
+def _linhas(txt, largura=42):
+    """1 linha se couber; senão 2 linhas equilibradas (sem palavra solta na segunda)."""
+    if len(txt) <= largura:
+        return txt
+    ps = txt.split()
+    melhor = min(range(1, len(ps)), key=lambda i: abs(len(" ".join(ps[:i])) - len(" ".join(ps[i:]))))
+    a, b = " ".join(ps[:melhor]), " ".join(ps[melhor:])
+    if len(a) <= largura and len(b) <= largura:
+        return a + "\n" + b
+    return "\n".join(textwrap.wrap(txt, largura)[:3])
+
+
+def escrever_srt(cues, chave, arq):
+    """chave = 'pt' ou 'en'. Tempos ajustados: sem sobreposição, mínimo de 0,9 s na tela."""
+    cues = [c for c in cues if c[chave].strip()]
+    linhas = []
+    for i, c in enumerate(cues):
+        ini = max(0.0, c["t0"] - 0.05)
+        fim = max(c["t1"] + 0.25, ini + 0.9)
+        if i + 1 < len(cues):
+            fim = min(fim, max(cues[i + 1]["t0"] - 0.07, ini + 0.4))
+        txt = _linhas(c[chave].strip())
+        linhas.append(f"{i + 1}\n{srt_t(ini)} --> {srt_t(fim)}\n{txt}\n")
+    with open(arq, "w", encoding="utf-8") as f:
+        f.write("\n".join(linhas))
+    return len(cues)
+
+
+# ------------------------------------------------------------------ thumbnails (print do melhor momento + briefing)
+def _nitidez(img):
+    g = np.asarray(img.convert("L").resize((480, max(1, int(480 * img.height / img.width)))), dtype=np.float32)
+    return float(np.var(np.diff(g, axis=1)) + np.var(np.diff(g, axis=0))), float(g.mean()), float(g.std())
+
+
+def melhores_frames(video, centro, vdur, pasta, n=2):
+    """Tira 3 prints por segundo ao redor de `centro` e fica com os mais nítidos (sem tela escura/lisa), separados entre si."""
+    t0 = max(0.0, centro - 3.0)
+    dur = max(1.0, min(6.0, vdur - t0))
+    tmp = os.path.join(pasta, "cand")
+    shutil.rmtree(tmp, ignore_errors=True)
+    os.makedirs(tmp)
+    sh(["ffmpeg", "-y", "-v", "error", "-ss", f"{t0:.2f}", "-t", f"{dur:.2f}", "-i", video, "-vf", "fps=3", "-q:v", "2",
+        os.path.join(tmp, "c_%02d.jpg")])
+    cands = []
+    for i, f in enumerate(sorted(glob.glob(os.path.join(tmp, "c_*.jpg")))):
+        img = Image.open(f)
+        nit, media, desvio = _nitidez(img)
+        ok = 28 < media < 225 and desvio > 14
+        t = t0 + i / 3
+        cands.append((nit * (1.0 if ok else 0.1) * (1 - min(abs(t - centro) / 6, 0.5) * 0.4), t, f))
+    cands.sort(reverse=True)
+    escolhidos = []
+    for nota, t, f in cands:
+        if all(abs(t - e[1]) >= 1.2 for e in escolhidos):
+            escolhidos.append((nota, t, f))
+        if len(escolhidos) >= n:
+            break
+    return escolhidos
+
+
+def gerar_thumb(parte, primeira_fala, video, vdur, pasta_trab, saida):
+    """-> dict com arquivos e briefing da thumbnail desta parte."""
+    pid = parte["id"]
+    th = dict(parte.get("thumb") or {})
+    try:
+        centro = float(th.get("frame_s"))
+        if not (0 <= centro < vdur):
+            raise ValueError
+    except (TypeError, ValueError):
+        centro = float(primeira_fala["src_inicio"]) + 1.5
+    centro = min(max(centro, 0.0), max(vdur - 0.5, 0.0))
+    arqs = []
+    for k, (_, t, f) in enumerate(melhores_frames(video, centro, vdur, pasta_trab)):
+        nome = f"thumb_{pid}_{'ab'[k]}.jpg"
+        shutil.copy(f, os.path.join(saida, nome))
+        arqs.append({"arquivo": nome, "segundo": round(t, 1)})
+    if arqs:  # versão vertical 9:16 (recorte do centro) para Shorts/TikTok/Reels
+        im = Image.open(os.path.join(saida, arqs[0]["arquivo"])).convert("RGB")
+        lw = int(im.height * 9 / 16)
+        x0 = max(0, (im.width - lw) // 2)
+        im.crop((x0, 0, x0 + lw, im.height)).resize((1080, 1920), Image.LANCZOS).save(
+            os.path.join(saida, f"thumb_{pid}_vertical.jpg"), quality=95)
+        arqs.append({"arquivo": f"thumb_{pid}_vertical.jpg", "segundo": arqs[0]["segundo"]})
+    texto = (th.get("texto") or parte.get("gancho_tela") or parte.get("titulo") or "").upper()
+    destaque = (th.get("destaque") or (max(texto.split(), key=len) if texto.split() else "")).upper()
+    elemento = th.get("elemento") or "o objeto, personagem ou cena principal do print"
+    seta = th.get("seta") or "para o elemento principal"
+    th.update({
+        "texto": texto, "destaque": destaque, "elemento": elemento, "seta": seta,
+        "emocao": th.get("emocao") or "curiosidade",
+        "prompt_en": th.get("prompt_en") or (
+            f"YouTube thumbnail, vertical 9:16, based on the attached game screenshot. Focus: {elemento}. Big bold uppercase text "
+            f"'{texto}' in white with thick black outline, the word '{destaque}' in yellow. A red arrow pointing {seta}. Thin yellow "
+            "border, high contrast, vibrant colors, subtle vignette, sharp subject in the center, clean background."),
+        "arquivos": arqs})
+    return th
+
+
+def escrever_thumbnails(rot, partes_ok, thumbs, saida):
+    L = ["# Thumbnails: prints e roteiro para gerar na sua IA de imagens\n",
+         "Para cada vídeo: pegue um dos prints (`thumb_NN_a.jpg`, `_b.jpg` ou o `_vertical.jpg`), envie para a sua IA de imagens "
+         "junto com o prompt abaixo e confira o texto. O robô NÃO coloca logos (use o do jogo/canal por conta própria, se permitido).\n",
+         "**Receita do estilo de referência:** texto grande em 2 a 4 palavras, caixa alta, branco com contorno preto e **uma palavra em "
+         "amarelo**; uma única imagem forte (objeto ou personagem em close); **seta vermelha** apontando para o que importa; borda "
+         "amarela fina; alto contraste. O texto completa o título, não o repete. Sem palavras que firam as regras das plataformas.\n"]
+    for p in partes_ok:
+        th = thumbs.get(p["id"])
+        if not th:
+            continue
+        L.append(f"## Vídeo {p['id']}: {p.get('titulo', '')}\n")
+        L.append("- **Prints:** " + (", ".join(f"`{a['arquivo']}` (≈{a['segundo']} s do original)" for a in th["arquivos"]) or "não foi possível extrair"))
+        L.append(f"- **Texto na thumb:** {th['texto']}  (destaque em amarelo: **{th['destaque']}**)")
+        if th.get("alternativas"):
+            L.append("- **Textos alternativos:** " + " · ".join(th["alternativas"]))
+        L.append(f"- **Elemento principal:** {th['elemento']}")
+        L.append(f"- **Seta vermelha:** aponta {th['seta']}")
+        L.append(f"- **Clima/expressão:** {th['emocao']}")
+        L.append(f"\n**Prompt (inglês, pronto para colar):**\n\n> {th['prompt_en']}\n")
+        L.append("---\n")
+    open(os.path.join(saida, "thumbnails.md"), "w", encoding="utf-8").write("\n".join(L))
+
+
+def escrever_bilingue(rot, partes_ok, resultados, saida):
+    L = ["# Roteiro da dublagem: português e inglês\n",
+         "Para o YouTube: **Studio > Conteúdo > (vídeo) > Legendas > Adicionar idioma > Carregar arquivo > Com tempo (.srt)**. "
+         "Use `parte_NN.pt-BR.srt` no idioma Português (Brasil) e `parte_NN.en.srt` em Inglês. O título e a descrição em inglês "
+         "estão no `publicacao.md` (Configurações > Traduções).\n"]
+    for p in partes_ok:
+        r = resultados.get(p["id"])
+        if not r:
+            continue
+        L.append(f"## Parte {p['id']}: {p.get('titulo', '')}\n")
+        L.append("| # | Português | English |\n|---|---|---|")
+        for i, (pt, en) in enumerate(r["falas"], 1):
+            L.append(f"| {i} | {pt} | {en} |")
+        L.append("\n**Texto corrido (PT):** " + " ".join(pt for pt, _ in r["falas"]))
+        if any(en for _, en in r["falas"]):
+            L.append("\n**Full text (EN):** " + " ".join(en for _, en in r["falas"] if en))
+        L.append("\n---\n")
+    open(os.path.join(saida, "roteiro_bilingue.md"), "w", encoding="utf-8").write("\n".join(L))
 
 
 # ------------------------------------------------------------------ texto para publicar
@@ -616,6 +865,11 @@ def publicacao(rot, partes_ok, saida):
             L.append(f"- Comentário fixado: {p['comentario_fixado']}")
         if p.get("palavras_chave"):
             L.append(f"- Palavras-chave (use no título, na descrição e FALE no vídeo): {', '.join(p['palavras_chave'])}")
+        if p.get("titulo_en"):
+            L.append(f"\n**English** (YouTube > Configurações > Traduções):\n- Title: {p['titulo_en']}\n- Description:\n\n"
+                     f"{p.get('descricao_en', '')}\n\n{cred}\n")
+        L.append(f"\n**Arquivos desta parte:** `parte_{p['id']}.mp4`, legendas `parte_{p['id']}.pt-BR.srt` e `.en.srt`, "
+                 f"thumbnail em `thumbnails.md` (prints `thumb_{p['id']}_*.jpg`).")
         legenda = (p.get("gancho_tela") or p.get("titulo") or "").capitalize()
         tt = " ".join((p.get("hashtags") or [])[:4] + ["#fyp"])
         L.append(f"\n**TikTok** (legenda curta; ative o conteúdo original, sem duetos):\n\n{legenda}. {p.get('comentario_fixado', '')} {tt}\n")
@@ -636,8 +890,11 @@ def main():
     ap.add_argument("--min-parte", type=float, default=None, help="duração mínima de cada vídeo em segundos")
     ap.add_argument("--sfx", default="", choices=["", "off", "leve", "medio", "forte"])
     ap.add_argument("--marca-texto", default="")
-    ap.add_argument("--marca-pos", default="")
+    ap.add_argument("--marca-pos", default="", help="painel_dir | painel_esq | painel_centro | topo_centro | centro (meio do vídeo) | "
+                    "centro_tela; várias com vírgula, ex.: painel_dir,centro")
     ap.add_argument("--marca-opacidade", type=float, default=None)
+    ap.add_argument("--seguranca", default="", choices=["", *seguro.NIVEIS],
+                    help="familia (padrão) | padrao | off: troca termos que ferem as políticas das plataformas")
     ap.add_argument("--saida", default="")
     a = ap.parse_args()
 
@@ -655,6 +912,12 @@ def main():
         cfg["marca"]["posicao"] = a.marca_pos
     if a.marca_opacidade is not None:
         cfg["marca"]["opacidade"] = a.marca_opacidade
+    cfg["seguranca"] = a.seguranca or cfg.get("seguranca") or "familia"
+    n_tr, registro, avisos = seguro.aplicar_roteiro(rot, cfg["seguranca"])  # rede de segurança, também para roteiros editados à mão
+    if n_tr:
+        print(f"SEGURANCA {n_tr} termo(s) trocado(s), ex.: " + "; ".join(sorted({f'{x} -> {y}' for _, x, y in registro})[:8]), flush=True)
+    for av in avisos:
+        print(f"AVISO_SEGURANCA {av}", flush=True)
     saida = a.saida or os.path.join("saida", a.job)
     os.makedirs(saida, exist_ok=True)
     trab = os.path.join("tmp", "dub", a.job)
@@ -670,16 +933,26 @@ def main():
 
     so = {x.strip() for x in a.so.split(",") if x.strip()}
     partes = rot["partes"]
-    ok = []
+    ok, resultados, thumbs = [], {}, {}
     for i, p in enumerate(partes, 1):
         if so and p["id"] not in so:
             continue
         try:
-            renderizar_parte(p, i, len(partes), a.video, vdur, pw, ph, cfg, trab, saida, a.tts)
+            res = renderizar_parte(p, i, len(partes), a.video, vdur, pw, ph, cfg, trab, saida, a.tts)
+            resultados[p["id"]] = res
             ok.append(p)
         except Exception as e:
             print(f"ERRO_DUB parte {p['id']}: {e}", flush=True)
-    publicacao(rot, [p for p in partes if not so or p["id"] in so], saida)
+            continue
+        try:
+            thumbs[p["id"]] = gerar_thumb(p, res["primeira"], a.video, vdur, os.path.join(trab, f"p{p['id']}"), saida)
+            print(f"   thumbnail: {len(thumbs[p['id']]['arquivos'])} arquivo(s)", flush=True)
+        except Exception as e:
+            print(f"   AVISO thumbnail da parte {p['id']} falhou: {str(e)[:120]}", flush=True)
+    sel = [p for p in partes if not so or p["id"] in so]
+    publicacao(rot, sel, saida)
+    escrever_thumbnails(rot, sel, thumbs, saida)
+    escrever_bilingue(rot, sel, resultados, saida)
     if not ok:
         sys.exit("ERRO_DUB nenhuma parte foi renderizada")
 

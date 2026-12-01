@@ -1,0 +1,166 @@
+name: 0 - Cortes automáticos (do link ao corte pronto)
+
+# TUDO num workflow só, sem ninguém escrever o cortes.json:
+#   planejar (divide lives longas em partes) -> analisar (voz + texto, em paralelo) -> baixar o chat (Twitch)
+#   -> escolher os melhores momentos (ranking + IA gratuita) -> renderizar (a edição de sempre) -> legenda automática.
+# Resultado: Release com os cortes + publicacao.md (título, descrição com crédito e hashtags) + selecao.md (por que cada
+# momento foi escolhido ou descartado). Detalhes em CORTES_AUTO.md.
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "Link da live/VOD (Twitch, YouTube, Kick) ou do canal (pega o último VOD)"
+        required: true
+      job:
+        description: "Nome do trabalho (ex.: 2026-11-30-streamer)"
+        required: true
+      quantidade:
+        description: "Quantos cortes: auto (cerca de 1 a cada 5 min de live, mas só os bons) ou um número"
+        required: false
+        default: "auto"
+      legenda:
+        description: "auto (legenda automática) | nenhuma | rascunho (espera a revisão do Claude)"
+        required: false
+        default: "auto"
+      inicio:
+        description: "Opcional: só a partir de (h:mm:ss)"
+        required: false
+        default: ""
+      fim:
+        description: "Opcional: só até (h:mm:ss)"
+        required: false
+        default: ""
+      idioma:
+        description: "auto (detecta), pt, en, es..."
+        required: false
+        default: "auto"
+      modelo:
+        description: "small (melhor) ou base (mais rápido)"
+        required: false
+        default: "small"
+      opcoes:
+        description: 'JSON opcional: {"min_s":25,"max_s":90,"nota_minima":6.5,"llm":"auto","modelo_llm":"","chat":true}'
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  actions: write
+  models: read
+
+jobs:
+  planejar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      partes: ${{ steps.p.outputs.partes }}
+      varias: ${{ steps.p.outputs.varias }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cookies do YouTube (se houver o segredo YT_COOKIES)
+        env:
+          YT_COOKIES: ${{ secrets.YT_COOKIES }}
+        run: |
+          if [ -n "$YT_COOKIES" ]; then
+            printf '%s\n' "$YT_COOKIES" > "$RUNNER_TEMP/cookies.txt"
+            echo "YTDLP_COOKIES=$RUNNER_TEMP/cookies.txt" >> "$GITHUB_ENV"
+          fi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q -U "yt-dlp[default,curl-cffi]"
+      - name: Planejar (live inteira ou em partes)
+        id: p
+        env:
+          URL: ${{ inputs.url }}
+          JOB: ${{ inputs.job }}
+          INI: ${{ inputs.inicio }}
+          FIM: ${{ inputs.fim }}
+        run: python scripts/planejar_live.py "$URL" --job "$JOB" --inicio "$INI" --fim "$FIM"
+
+  analisar:
+    needs: planejar
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: ${{ fromJson(needs.planejar.outputs.partes) }}
+    uses: ./.github/workflows/analisar.yml
+    with:
+      url: ${{ inputs.url }}
+      job: ${{ matrix.parte.job }}
+      inicio: ${{ matrix.parte.inicio }}
+      fim: ${{ matrix.parte.fim }}
+      modelo: ${{ inputs.modelo }}
+      idioma: ${{ inputs.idioma }}
+    secrets: inherit
+
+  selecionar:
+    needs: [planejar, analisar]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    outputs:
+      cortes: ${{ steps.n.outputs.cortes }}
+    env:
+      JOB: ${{ inputs.job }}
+      URL: ${{ inputs.url }}
+      QTD: ${{ inputs.quantidade }}
+      LEGENDA: ${{ inputs.legenda }}
+      INI: ${{ inputs.inicio }}
+      FIM: ${{ inputs.fim }}
+      OPCOES: ${{ inputs.opcoes }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}   # já com as análises que as partes salvaram
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q numpy chat-downloader
+      - name: Ler opções
+        run: |
+          opt() { python3 -c "import json,os;print(json.loads(os.environ.get('OPCOES') or '{}').get('$1','$2'))"; }
+          {
+            echo "MIN_S=$(opt min_s 25)"
+            echo "MAX_S=$(opt max_s 90)"
+            echo "NOTA_MIN=$(opt nota_minima 6.5)"
+            echo "LLM=$(opt llm auto)"
+            echo "MODELO_LLM=$(opt modelo_llm '')"
+            echo "CHAT=$(opt chat true)"
+          } >> "$GITHUB_ENV"
+      - name: Juntar as partes (lives longas)
+        if: needs.planejar.outputs.varias == 'true'
+        run: python scripts/juntar_partes.py --job "$JOB"
+      - name: Baixar o chat do VOD (Twitch; melhor esforço)
+        if: env.CHAT != 'False' && env.CHAT != 'false'
+        run: python scripts/chat_vod.py --job "$JOB" --inicio "$INI" --fim "$FIM" --max-min 25
+      - name: Escolher os melhores momentos
+        run: |
+          python scripts/selecionar_cortes.py --job "$JOB" --quantidade "$QTD" --legenda "$LEGENDA" \
+            --min-s "$MIN_S" --max-s "$MAX_S" --nota-minima "$NOTA_MIN" --llm "$LLM" --modelo-llm "$MODELO_LLM"
+      - name: Resumo da seleção
+        run: cat jobs/"$JOB"/selecao.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Salvar no repositório
+        run: |
+          git config user.name "robo-cortes"
+          git config user.email "robo-cortes@users.noreply.github.com"
+          git add jobs/"$JOB"
+          git commit -m "cortes automáticos: $JOB" || true
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i*5)); done
+      - name: Quantos cortes
+        id: n
+        run: |
+          N=$(python -c "import json;print(len(json.load(open('jobs/$JOB/cortes.json'))['cortes']))")
+          echo "cortes=$N" >> "$GITHUB_OUTPUT"
+          echo "cortes escolhidos: $N"
+
+  renderizar:
+    needs: selecionar
+    if: needs.selecionar.outputs.cortes != '0'
+    uses: ./.github/workflows/renderizar.yml
+    with:
+      job: ${{ inputs.job }}
+    secrets: inherit

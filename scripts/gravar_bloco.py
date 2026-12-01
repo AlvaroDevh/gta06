@@ -98,7 +98,9 @@ def duplicado(canal):
 def disparar_sucessor(url, canal, bloco, espera):
     r = gh("-X", "POST", f"repos/{REPO}/actions/workflows/{WORKFLOW}/dispatches", "-f", "ref=main",
            "-f", f"inputs[url]={url}", "-f", f"inputs[canal]={canal}",
-           "-f", f"inputs[bloco]={bloco}", "-f", f"inputs[espera]={espera}")
+           "-f", f"inputs[bloco]={bloco}", "-f", f"inputs[espera]={espera}",
+           "-f", f"inputs[auto]={os.environ.get('AUTO_CORTES', '1') or '1'}",
+           "-f", f"inputs[quantidade]={os.environ.get('QTD_CORTES', 'auto') or 'auto'}")
     log("próximo bloco disparado" if r.returncode == 0 else f"falha ao disparar próximo bloco: {r.stderr[:200]}")
 
 
@@ -278,10 +280,20 @@ def main():
     json.dump({"etapa": "aguardando_cortes", "desde": time.time()},
               open(os.path.join(jobdir, "status.json"), "w"), indent=1)
     git_salvar(jobdir, f"bloco gravado: {job}")
-    log(f"análise salva em {jobdir}; esperando o Claude escolher os cortes (até {a.espera:.0f} min)")
+    # escolha AUTOMÁTICA dos cortes (ranking + IA gratuita). Desligue com AUTO_CORTES=0 para o Claude escolher à mão.
+    cortes = os.path.join(jobdir, "cortes.json")
+    if os.environ.get("AUTO_CORTES", "1") == "1" and not os.path.exists(cortes):
+        log("escolhendo os cortes automaticamente...")
+        r = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "selecionar_cortes.py"),
+                            "--job", job, "--quantidade", os.environ.get("QTD_CORTES", "auto") or "auto",
+                            "--legenda", os.environ.get("LEGENDA_CORTES", "auto") or "auto"])
+        if r.returncode == 0 and os.path.exists(cortes):
+            git_salvar(jobdir, f"cortes automáticos: {job}")
+        else:
+            log("a escolha automática falhou; esperando o Claude escolher os cortes")
+    log(f"análise salva em {jobdir}; esperando os cortes (até {a.espera:.0f} min)")
 
     limite = time.time() + a.espera * 60
-    cortes = os.path.join(jobdir, "cortes.json")
     while time.time() < limite:
         if not SEM_GIT:
             subprocess.run(["git", "pull", "-q", "--rebase", "--autostash"], capture_output=True)
@@ -319,9 +331,10 @@ def main():
     log("cortes publicados na Release", job)
     # já prepara o rascunho da legenda (uma máquina por corte, em paralelo): quando o Claude chegar, está pronto
     if plano.get("legenda_inteligente", True):
+        etapa = plano.get("legenda_modo", "rascunho")  # "auto" = legenda 100% automática
         r = gh("-X", "POST", f"repos/{REPO}/actions/workflows/legendar.yml/dispatches", "-f", "ref=main",
-               "-f", "inputs[etapa]=rascunho", "-f", f"inputs[job]={job}")
-        log("rascunho da legenda disparado" if r.returncode == 0 else f"falha ao disparar a legenda: {r.stderr[:200]}")
+               "-f", f"inputs[etapa]={etapa}", "-f", f"inputs[job]={job}")
+        log(f"legenda ({etapa}) disparada" if r.returncode == 0 else f"falha ao disparar a legenda: {r.stderr[:200]}")
 
 
 if __name__ == "__main__":

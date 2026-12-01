@@ -13,6 +13,9 @@ Legenda inteligente de um job inteiro (cortes de uma live ou um vídeo avulso), 
       Para cada jobs/J/legendas/<id>.json (que o Claude montou com legenda_inteligente.py montar):
       guarda o vídeo limpo como corte_<id>_limpo.mp4 (uma vez só) e publica o legendado como corte_<id>_vertical.mp4.
 
+  auto --job J [--so 01,03]
+      Fluxo 100% automático: rascunho + revisão automática (legenda_auto.py) + gravação, sem o Claude no meio.
+
   direto --job J [--so] [--video] [--estilo]
       Atalho sem revisão: transcreve e grava direto (para quando ninguém vai revisar).
 
@@ -161,6 +164,44 @@ def cmd_gravar(a, op):
     sys.exit(rc)
 
 
+def cmd_auto(a, op):
+    """Rascunho + revisão AUTOMÁTICA + gravação, tudo na mesma máquina (para o fluxo sem revisão do Claude)."""
+    ids, nomes = ids_do_job(a.job, a.so)
+    if not ids:
+        sys.exit(f"ERRO_LEGENDA nenhum corte na Release {a.job}")
+    pl = plano(a.job)
+    prompt = op.get("prompt") or pl.get("vocabulario", "")
+    lang = op.get("lang") or pl.get("idioma", "pt")
+    pasta = os.path.join("jobs", a.job, "legendas")
+    os.makedirs(pasta, exist_ok=True)
+    rc = 0
+    for cid in ids:
+        video, _ = clipe_limpo(a.job, cid, nomes, "entrada")
+        topo = topo_do_corte(a.job, cid, nomes, op, "entrada")
+        bruto, edit, final = (os.path.join(pasta, f"{cid}{x}") for x in (".bruto.json", ".editado.json", ".json"))
+        cmd = [sys.executable, os.path.join(AQUI, "legenda_inteligente.py"), "transcrever", video, bruto,
+               "--lang", lang, "--topo-jogo", str(topo)]
+        if prompt:
+            cmd += ["--prompt", prompt]
+        if op.get("falantes"):
+            cmd += ["--falantes", str(op["falantes"])]
+        print(f"== corte {cid} (automático; área do jogo a partir de {topo:.2f})", flush=True)
+        if subprocess.run(cmd).returncode != 0:
+            print(f"ERRO_LEGENDA corte {cid}: falhou a transcrição (o vídeo continua na Release sem legenda)")
+            rc = 1
+            continue
+        subprocess.run([sys.executable, os.path.join(AQUI, "legenda_auto.py"), bruto, edit], check=True)
+        if not json.load(open(edit, encoding="utf-8"))["blocos"]:
+            print(f"SEM_FALA {cid}: nenhuma fala em português para legendar (o vídeo continua sem legenda)")
+            continue
+        if subprocess.run([sys.executable, os.path.join(AQUI, "legenda_inteligente.py"), "montar", bruto, edit, final]).returncode != 0:
+            print(f"ERRO_LEGENDA corte {cid}: falhou ao montar a legenda")
+            rc = 1
+            continue
+        rc = gravar_um(a, cid, nomes, ["--palavras", final, "--blocos"]) or rc
+    sys.exit(rc)
+
+
 def cmd_direto(a, op):
     if a.video:
         video_avulso(a.job, a.video)
@@ -200,7 +241,7 @@ def cmd_listar(a, op):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("etapa", choices=["rascunho", "gravar", "direto", "listar"])
+    ap.add_argument("etapa", choices=["rascunho", "gravar", "direto", "auto", "listar"])
     ap.add_argument("--para", default="rascunho", help="com listar: rascunho, gravar ou direto")
     ap.add_argument("--job", required=True)
     ap.add_argument("--so", default="")
@@ -209,7 +250,7 @@ def main():
     ap.add_argument("--opcoes", default="")
     a = ap.parse_args()
     op = json.loads(a.opcoes) if a.opcoes.strip() else {}
-    {"rascunho": cmd_rascunho, "gravar": cmd_gravar, "direto": cmd_direto, "listar": cmd_listar}[a.etapa](a, op)
+    {"rascunho": cmd_rascunho, "gravar": cmd_gravar, "direto": cmd_direto, "auto": cmd_auto, "listar": cmd_listar}[a.etapa](a, op)
 
 
 if __name__ == "__main__":

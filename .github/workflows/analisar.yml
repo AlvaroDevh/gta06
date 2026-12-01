@@ -34,6 +34,39 @@ on:
         required: false
         default: ""
 
+  workflow_call:
+    inputs:
+      url:
+        required: true
+        type: string
+      job:
+        required: true
+        type: string
+      inicio:
+        required: false
+        type: string
+        default: ""
+      fim:
+        required: false
+        type: string
+        default: ""
+      modelo:
+        required: false
+        type: string
+        default: "small"
+      idioma:
+        required: false
+        type: string
+        default: "auto"
+      depois_de:
+        required: false
+        type: string
+        default: ""
+      chat_de:
+        required: false
+        type: string
+        default: ""
+
 permissions:
   contents: write
 

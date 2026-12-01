@@ -15,3 +15,5 @@ Siga `SKILL.md` (fluxo completo) e `LEGENDAR.md` (legenda). O robô já está mo
 Siga `DUBLAR.md`. Fluxo: `dublar.yml` com `etapa=roteiro` → você revisa `jobs/<job>/roteiro.json` (falas em português falado, `src_inicio/src_fim` do vídeo original, partes de ~60 s, nunca mais de 90 s) lendo `fonte_transcricao.txt` → commit/push → `dublar.yml` com `etapa=renderizar`. Sempre manter o crédito do vídeo original no `publicacao.md`.
 
 Ao escrever `roteiro.json` à mão, siga também `GUIA_ROTEIRO.md`: gancho nos 3 primeiros segundos com a palavra-chave, frases curtas, re-gancho a cada 15-20 s, opinião do canal perto do fim, fechamento com CTA de comentar/salvar/seguir (nunca "veja o vídeo completo"), cada parte independente e com mais de 60 s.
+
+Cortes de live: a escolha dos cortes agora é **automática** (`scripts/selecionar_cortes.py`, ver `CORTES_AUTO.md`). Só escreva `cortes.json` à mão se o usuário pedir ou se `selecao.md` mostrar que a IA errou. Títulos, descrições e hashtags precisam passar pelo filtro family friendly (`scripts/seguro.py`).
