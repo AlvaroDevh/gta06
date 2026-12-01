@@ -42,7 +42,7 @@ on:
         required: false
         default: ""
       opcoes:
-        description: 'JSON opcional (ver DUBLAR.md): {"giria":"media","sfx":"medio","marca_texto":"@seucanal","tom":"+0Hz","ritmo":"+8%","min":65,"max":110}'
+        description: 'JSON opcional (ver DUBLAR.md): {"giria":"media","sfx":"medio","marca_texto":"@seucanal","marca_pos":"centro","marca_opacidade":0.3,"seguranca":"familia","tom":"+0Hz","ritmo":"+8%","min":65,"max":110}'
         required: false
         default: ""
 
@@ -128,6 +128,9 @@ jobs:
             echo "SFX=$(opt sfx medio)"
             echo "MARCA_TEXTO=$(opt marca_texto '')"
             echo "MARCA_POS=$(opt marca_pos '')"
+            echo "MARCA_OP=$(opt marca_opacidade '')"
+            echo "SEGURANCA=$(opt seguranca familia)"
+            echo "RETRADUZIR=$(opt retraduzir false)"
           } >> "$GITHUB_ENV"
 
       - name: Baixar o vídeo original
@@ -141,7 +144,7 @@ jobs:
         if: env.ETAPA != 'renderizar'
         run: |
           python scripts/dub_roteiro.py --job "$JOB" --partes "${PARTES:-0}" --alvo "${ALVO:-75}" \
-            --min-parte "$MIN_PARTE" --max-parte "$MAX_PARTE" --giria "$GIRIA" \
+            --min-parte "$MIN_PARTE" --max-parte "$MAX_PARTE" --giria "$GIRIA" --seguranca "$SEGURANCA" \
             --resumo "$RESUMO" --llm "$LLM" --modelo-llm "$MODELO_LLM"
 
       - name: Salvar transcrição e roteiro no repositório
@@ -154,12 +157,25 @@ jobs:
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*5)); done
           exit 1
 
+      - name: Inglês das legendas (completa o que faltar no roteiro)
+        if: env.ETAPA != 'roteiro'
+        continue-on-error: true
+        run: |
+          FORCAR=""; [ "$RETRADUZIR" = "True" ] || [ "$RETRADUZIR" = "true" ] && FORCAR="--forcar"
+          python scripts/dub_traduzir.py --job "$JOB" --llm "$LLM" --modelo-llm "$MODELO_LLM" $FORCAR
+          if ! git diff --quiet -- jobs/"$JOB"/roteiro.json; then
+            git config user.name "robo-cortes"; git config user.email "robo-cortes@users.noreply.github.com"
+            git add jobs/"$JOB"/roteiro.json && git commit -q -m "inglês do roteiro: $JOB" || true
+            for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i*5)); done
+          fi
+
       - name: Dublar e montar as partes
         if: env.ETAPA != 'roteiro'
         run: |
           python scripts/dub_render.py --job "$JOB" --video tmp/dub/"$JOB"/fonte.mp4 \
             --voz "$VOZ" --ritmo "$RITMO" --tom "$TOM" --sfx "$SFX" --so "$SO" \
-            --marca-texto "$MARCA_TEXTO" --marca-pos "$MARCA_POS"
+            --seguranca "$SEGURANCA" --marca-texto "$MARCA_TEXTO" --marca-pos "$MARCA_POS" \
+            ${MARCA_OP:+--marca-opacidade "$MARCA_OP"}
 
       - name: Publicar na Release
         if: env.ETAPA != 'roteiro'

@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       etapa:
-        description: "rascunho (transcreve + vozes + posição) | gravar (usa a revisão) | direto (sem revisão)"
+        description: "rascunho (transcreve + vozes + posição) | gravar (usa a revisão) | auto (rascunho + revisão automática + grava) | direto (sem revisão)"
         required: true
         default: "rascunho"
       job:
@@ -112,20 +112,22 @@ jobs:
             ~/.cache/huggingface
             ~/.cache/ms-playwright
             models
-          key: legenda-${{ inputs.etapa == 'rascunho' && 'rascunho' || 'gravar' }}-v2-${{ hashFiles('scripts/instalar_legendas.sh') }}
+          key: legenda-${{ (inputs.etapa == 'rascunho' && 'rascunho') || (inputs.etapa == 'auto' && 'auto') || 'gravar' }}-v2-${{ hashFiles('scripts/instalar_legendas.sh') }}
 
       - name: Instalar
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
           pip install -q -U "yt-dlp[default,curl-cffi]"
-          if [ "$ETAPA" = "rascunho" ]; then
+          if [ "$ETAPA" = "rascunho" ] || [ "$ETAPA" = "auto" ]; then
             pip install -q faster-whisper sherpa-onnx numpy opencv-python-headless
             mkdir -p models && cd models
             B=https://github.com/k2-fsa/sherpa-onnx/releases/download
             [ -d sherpa-onnx-pyannote-segmentation-3-0 ] || curl -sSL "$B/speaker-segmentation-models/sherpa-onnx-pyannote-segmentation-3-0.tar.bz2" | tar xj
             [ -f nemo_en_titanet_small.onnx ] || curl -sSL -o nemo_en_titanet_small.onnx "$B/speaker-recongition-models/nemo_en_titanet_small.onnx"
             [ -f yolox.onnx ] || curl -sSL -o yolox.onnx "https://github.com/opencv/opencv_zoo/raw/main/models/object_detection_yolox/object_detection_yolox_2022nov.onnx"
-          else
+          fi
+          cd "$GITHUB_WORKSPACE"
+          if [ "$ETAPA" != "rascunho" ]; then
             bash scripts/instalar_legendas.sh
           fi
 
@@ -133,7 +135,7 @@ jobs:
         run: python scripts/legenda_job.py "$ETAPA" --job "$JOB" --so "$SO" --estilo "${ESTILO:-inteligente}" --opcoes "$OPCOES"
 
       - name: Salvar rascunho para a revisão
-        if: always() && env.ETAPA == 'rascunho'
+        if: always() && (env.ETAPA == 'rascunho' || env.ETAPA == 'auto')
         run: |
           [ -d jobs/"$JOB"/legendas ] || exit 0
           git config user.name robo-cortes

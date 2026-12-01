@@ -15,6 +15,9 @@ Grava jobs/J/roteiro.json   (pode ser editado à mão depois; ver DUBLAR.md)
 """
 import argparse, json, math, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import seguro
+
 P = {"wps": 2.7, "alvo": 75.0, "min": 65.0, "max": 110.0, "giria": "media"}
 
 SISTEMA = ("Você é roteirista de vídeos curtos verticais (Shorts, TikTok, Reels) para o público gamer brasileiro. "
@@ -49,7 +52,13 @@ PLAYBOOK = """REGRAS DO ROTEIRO (siga todas):
 7. INDEPENDENTE: quem vê só esta parte entende tudo. Abra com contexto em uma frase. Proibido: "como vimos", "na parte
    anterior", "continuando", "voltando", "como eu falei", "no vídeo passado" (a não ser que seja uma série marcada).
 8. PROIBIDO: palavrão, ofensa, texto formal/rebuscado ("outrossim", "conforme supracitado"), listas e parênteses na fala,
-   emojis na fala. Números como se fala ("cinco mil dólares")."""
+   emojis na fala. Números como se fala ("cinco mil dólares").
+9. FAMILY FRIENDLY (política das plataformas, vale para fala, título, descrição, hashtags, comentário fixado e thumbnail):
+   NUNCA escreva palavras de drogas (cocaína, crack, maconha, heroína, "drogas", "traficante"), sexo explícito, palavrão,
+   automutilação, ódio nem violência gráfica. O jogo é ficção, mas o TEXTO precisa ser seguro para anunciantes. Fale do assunto
+   de forma discreta, sem ensinar como se faz, usando termos neutros: cocaína = "pó branco" ou "pozinho"; drogas = "mercadoria
+   proibida"; traficante = "contrabandista"; matar = "eliminar" ou "derrubar"; morrer = "ser eliminado"; sangue = "machucado";
+   bêbado = "tonto"; palavrão = "caramba", "poxa". Nada de hashtag com esses termos."""
 
 PROIBIDAS = re.compile(r"\b(como (vimos|falei|mencionei|disse)|na parte anterior|parte anterior|continuando|"
                        r"voltando (ao|a|para)|no v[ií]deo (anterior|passado)|como eu (disse|falei)|conforme (visto|dito))\b", re.I)
@@ -271,6 +280,9 @@ TAREFA: resuma este trecho em falas de narração em português do Brasil.
 - Cada fala: UMA frase de no máximo 20 palavras, feita para ser FALADA (sem parênteses, sem emoji, sem listas). Números e valores como se fala ("cinco mil dólares").
 - Não traduza palavra por palavra: reconte as ideias, na ordem do vídeo, mantendo nomes, valores, lugares e passos corretos. Não invente nada que não esteja no trecho.
 - Cada fala deve fazer sentido sozinha (sem "isso", "ele" soltos que dependam de uma frase muito anterior).
+- FAMILY FRIENDLY: nunca escreva cocaína, crack, maconha, drogas, traficante, palavrão, sexo explícito ou violência gráfica. Use termos
+  neutros: cocaína = "pó branco"/"pozinho"; drogas = "mercadoria proibida"; traficante = "contrabandista"; matar = "eliminar";
+  morrer = "ser eliminado". Fale discretamente do assunto, sem ensinar como fazer.
 - Para cada fala, informe src_inicio e src_fim: o intervalo (segundos, usando os tempos abaixo) do vídeo original que ela resume. As imagens desse intervalo vão aparecer enquanto a fala é dita.
 
 Responda: {{"falas":[{{"texto":"...","src_inicio":0.0,"src_fim":0.0}}]}}
@@ -289,7 +301,9 @@ TRANSCRIÇÃO:
             continue
         a = min(max(a, w0), w1)
         b = min(max(b, a + 1.0), w1 + 4.0)
-        out.append({"texto": txt, "src_inicio": round(a, 2), "src_fim": round(b, 2)})
+        if seguro.criticos(txt):
+            continue
+        out.append({"texto": seguro.suavizar(txt, P.get("seguranca", "familia"))[0], "src_inicio": round(a, 2), "src_fim": round(b, 2)})
     if not out:
         raise RuntimeError(f"nenhuma fala válida na janela {w0:.0f}-{w1:.0f}s")
     return out
@@ -398,12 +412,21 @@ TAREFA: reescreva o MATERIAL abaixo como o roteiro final de UM vídeo curto inde
 - hashtags: 3 a 5, relevantes e específicas (jogo, tema, nicho), com #.
 - palavras_chave: 4 a 6 termos que a pessoa buscaria.
 - comentario_fixado: 1 pergunta curta que gera resposta.
+- en: para CADA fala, a tradução para inglês natural (mesma ideia, mesma ordem; vai virar legenda em inglês no YouTube).
+- titulo_en e descricao_en: título (até 60 caracteres) e descrição de 3 linhas em inglês, com a palavra-chave que quem busca em inglês usaria.
+- thumb: briefing da thumbnail (imagem + texto) para um gerador de imagens:
+    frame_s = segundo do vídeo original (entre {s0:.1f} e {s1:.1f}) do momento mais bonito e claro para um print: o objeto, personagem ou cena
+              que combina com o título; nunca menu, loading ou tela escura;
+    texto = 2 a 4 palavras em CAIXA ALTA que completam o título sem repeti-lo; destaque = a palavra do texto que fica em amarelo;
+    elemento = o que aparece grande na imagem; seta = para onde a seta vermelha aponta; emocao = clima (curiosidade, surpresa, urgência);
+    alternativas = 2 textos alternativos; prompt_en = prompt em inglês, detalhado, para gerar a thumbnail (composição, estilo vibrante de
+    thumbnail do YouTube, alto contraste, texto em caixa alta branco com contorno preto e palavra-chave em amarelo, seta vermelha, borda amarela).
 {extra}
-Responda: {{"titulo":"","titulos_alternativos":["",""],"gancho_tela":"","descricao":"","hashtags":[],"palavras_chave":[],"comentario_fixado":"","falas":[{{"texto":"","src_inicio":0.0,"src_fim":0.0}}]}}
+Responda: {{"titulo":"","titulos_alternativos":["",""],"gancho_tela":"","descricao":"","hashtags":[],"palavras_chave":[],"comentario_fixado":"","titulo_en":"","descricao_en":"","thumb":{{"frame_s":0.0,"texto":"","destaque":"","elemento":"","seta":"","emocao":"","alternativas":["",""],"prompt_en":""}},"falas":[{{"texto":"","en":"","src_inicio":0.0,"src_fim":0.0}}]}}
 
 MATERIAL:
 {material}"""
-        return llm.json(prompt, 3500)
+        return llm.json(prompt, 6000)
 
     def limpar(r):
         out = []
@@ -417,7 +440,11 @@ MATERIAL:
                 continue
             a = min(max(a, s0 - 2), s1)
             b = min(max(b, a + 1.0), s1 + 4.0)
-            out.append({"texto": txt, "src_inicio": round(a, 2), "src_fim": round(b, 2)})
+            fala = {"texto": txt, "src_inicio": round(a, 2), "src_fim": round(b, 2)}
+            en = " ".join(str(f.get("en") or "").split())
+            if en:
+                fala["en"] = en
+            out.append(fala)
         return out
 
     melhor, melhor_nota, extra = None, None, ""
@@ -470,9 +497,11 @@ def main():
     ap.add_argument("--resumo", type=float, default=0.0, help="fração das palavras do original que sobra (0 = automático)")
     ap.add_argument("--llm", default="auto", choices=["auto", "github", "gemini"])
     ap.add_argument("--modelo-llm", default="")
+    ap.add_argument("--seguranca", default="familia", choices=list(seguro.NIVEIS),
+                    help="familia (padrão: troca drogas, palavrão e violência por termos discretos) | padrao | off")
     a = ap.parse_args()
     P.update({"wps": a.wps, "alvo": a.alvo, "min": a.min_parte, "max": max(a.max_parte, a.min_parte + 10),
-              "giria": a.giria})
+              "giria": a.giria, "seguranca": a.seguranca})
 
     pasta = os.path.join("jobs", a.job)
     tr = json.load(open(os.path.join(pasta, "fonte_transcricao.json"), encoding="utf-8"))
@@ -507,7 +536,7 @@ def main():
 
     roteiro = {"titulo_original": meta.get("titulo", ""), "canal": meta.get("canal", ""), "url": meta.get("url", ""),
                "titulo_serie": est.get("titulo_serie") or meta.get("titulo", ""),
-               "hashtags_gerais": est.get("hashtags_gerais") or [], "config": {}, "partes": []}
+               "hashtags_gerais": est.get("hashtags_gerais") or [], "config": {"seguranca": a.seguranca}, "partes": []}
     for i, (g, info) in enumerate(partes, 1):
         print(f"   lapidando parte {i}/{len(partes)}: {info.get('titulo_tema', '')}", flush=True)
         viz = "; ".join(t for j, t in enumerate(temas, 1) if j != i)
@@ -527,7 +556,15 @@ def main():
             "gancho_tela": (r.get("gancho_tela") or "").upper(), "gancho": "", "serie": serie,
             "descricao": r.get("descricao") or "", "hashtags": hashtags,
             "palavras_chave": r.get("palavras_chave") or [], "comentario_fixado": r.get("comentario_fixado") or "",
-            "falas": fs})
+            "titulo_en": (r.get("titulo_en") or "").strip(), "descricao_en": r.get("descricao_en") or "",
+            "thumb": r.get("thumb") if isinstance(r.get("thumb"), dict) else {}, "falas": fs})
+    # rede de segurança em código: a IA pode esquecer a regra family friendly
+    n_tr, registro, avisos = seguro.aplicar_roteiro(roteiro, a.seguranca)
+    if n_tr:
+        vistos = sorted({f"{x} -> {y}" for _, x, y in registro})[:12]
+        print(f"SEGURANCA {n_tr} termo(s) trocado(s) por versões discretas, ex.: {'; '.join(vistos)}", flush=True)
+    for av in avisos:
+        print(f"AVISO_SEGURANCA {av}", flush=True)
     with open(os.path.join(pasta, "roteiro.json"), "w", encoding="utf-8") as f:
         json.dump(roteiro, f, ensure_ascii=False, indent=1)
     for p in roteiro["partes"]:
