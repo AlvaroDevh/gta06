@@ -878,6 +878,34 @@ def publicacao(rot, partes_ok, saida):
     open(os.path.join(saida, "publicacao.md"), "w", encoding="utf-8").write("\n".join(L))
 
 
+def escolher_partes(texto, partes):
+    """--so aceita '01', '1', 'parte 1', '1,3', '1-3'. Devolve o conjunto de ids ('01'...) ou vazio (= todas)."""
+    ids = [p["id"] for p in partes]
+    if not (texto or "").strip():
+        return set()
+    achados, estranhos = set(), []
+    for tok in re.split(r"[,;/]+", texto):
+        tok = re.sub(r"(?i)\bpartes?\b", "", tok).strip()
+        if not tok:
+            continue
+        m = re.fullmatch(r"(\d+)\s*(?:-|a|até)\s*(\d+)", tok)
+        nums = range(int(m.group(1)), int(m.group(2)) + 1) if m else ([int(x) for x in re.findall(r"\d+", tok)] or [])
+        casou = False
+        for n in nums:
+            for i in ids:
+                if i.isdigit() and int(i) == n:
+                    achados.add(i)
+                    casou = True
+        if not casou:
+            estranhos.append(tok)
+    if not achados:
+        sys.exit(f"ERRO_DUB o campo `so` ({texto!r}) não casa com nenhuma parte. Partes deste roteiro: {', '.join(ids) or '(nenhuma)'}. "
+                 "Use os números, ex.: 01 ou 1 ou 1,3. Deixe vazio para renderizar todas.")
+    if estranhos:
+        print(f"   AVISO: não entendi {estranhos} no campo `so`; renderizando {sorted(achados)}", flush=True)
+    return achados
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--job", required=True)
@@ -931,8 +959,11 @@ def main():
         ph, pw = 1100, int(round(1100 * vw / vh / 2) * 2)
     print(f"fonte {vw}x{vh} {vdur / 60:.1f} min -> painel {pw}x{ph} | voz {cfg['voz']} {cfg['ritmo']} | efeitos: {cfg['sfx']}", flush=True)
 
-    so = {x.strip() for x in a.so.split(",") if x.strip()}
     partes = rot["partes"]
+    if not partes:
+        sys.exit("ERRO_DUB o roteiro.json não tem nenhuma parte (a etapa do roteiro falhou ou foi apagada). "
+                 "Rode de novo com etapa=roteiro.")
+    so = escolher_partes(a.so, partes)
     ok, resultados, thumbs = [], {}, {}
     for i, p in enumerate(partes, 1):
         if so and p["id"] not in so:

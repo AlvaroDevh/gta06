@@ -72,7 +72,11 @@ jobs:
       GITHUB_TOKEN: ${{ github.token }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
     steps:
+      # ponta mais nova do ramo: sem isto, uma execução que ficou na fila (mesmo nome de trabalho) usa o commit de quando
+      # você clicou em Run, não enxerga o que a anterior salvou e dá conflito no git
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
 
       - name: Cookies do YouTube (se houver o segredo YT_COOKIES)
         env:
@@ -150,12 +154,7 @@ jobs:
       - name: Salvar transcrição e roteiro no repositório
         if: env.ETAPA != 'renderizar'
         run: |
-          git config user.name "robo-cortes"
-          git config user.email "robo-cortes@users.noreply.github.com"
-          git add jobs/"$JOB"
-          git commit -m "roteiro dublado: $JOB" || exit 0
-          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i*5)); done
-          exit 1
+          bash scripts/salvar_git.sh "roteiro dublado: $JOB" jobs/"$JOB"
 
       - name: Inglês das legendas (completa o que faltar no roteiro)
         if: env.ETAPA != 'roteiro'
@@ -163,11 +162,7 @@ jobs:
         run: |
           FORCAR=""; [ "$RETRADUZIR" = "True" ] || [ "$RETRADUZIR" = "true" ] && FORCAR="--forcar"
           python scripts/dub_traduzir.py --job "$JOB" --llm "$LLM" --modelo-llm "$MODELO_LLM" $FORCAR
-          if ! git diff --quiet -- jobs/"$JOB"/roteiro.json; then
-            git config user.name "robo-cortes"; git config user.email "robo-cortes@users.noreply.github.com"
-            git add jobs/"$JOB"/roteiro.json && git commit -q -m "inglês do roteiro: $JOB" || true
-            for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i*5)); done
-          fi
+          bash scripts/salvar_git.sh "inglês do roteiro: $JOB" jobs/"$JOB"/roteiro.json
 
       - name: Dublar e montar as partes
         if: env.ETAPA != 'roteiro'

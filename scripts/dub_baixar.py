@@ -21,6 +21,14 @@ def duracao(arq):
         return None
 
 
+def chave_url(u):
+    """identifica o vídeo mesmo com parâmetros diferentes (&t=, youtu.be, www)."""
+    import re
+    u = (u or "").strip()
+    m = re.search(r"(?:v=|youtu\.be/|/shorts/|/videos/|/video/)([\w-]{6,})", u)
+    return m.group(1) if m else u.rstrip("/")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("fonte")
@@ -32,6 +40,10 @@ def main():
     os.makedirs(os.path.join("jobs", a.job), exist_ok=True)
     meta_arq = os.path.join("jobs", a.job, "meta.json")
     meta = json.load(open(meta_arq, encoding="utf-8")) if os.path.isfile(meta_arq) else {}
+    if meta.get("url") and chave_url(meta["url"]) != chave_url(a.fonte) and not os.environ.get("JOB_SOBRESCREVER"):
+        sys.exit(f"ERRO_JOB_REPETIDO o nome de trabalho '{a.job}' já foi usado para OUTRO vídeo ({meta['url'][:70]}). "
+                 "Use um nome novo no campo `job` (cada vídeo precisa do seu), senão um sobrescreve o outro. "
+                 "Se quiser mesmo substituir, apague a pasta jobs/" + a.job + " no repositório.")
 
     if os.path.isfile(saida) and os.path.getsize(saida) > 1_000_000:
         print("fonte já existe (cache):", saida, flush=True)

@@ -7,7 +7,7 @@ Descobre sozinho os modelos Gemini que a sua chave pode usar, troca de modelo se
   llm = LLM("auto", "")          # auto = Gemini se houver chave, senão GitHub Models
   resposta = llm.json("... responda em JSON ...")
 """
-import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
+import json, os, random, re, sys, time, urllib.error, urllib.parse, urllib.request, zlib
 
 SISTEMA_PADRAO = "Responda SEMPRE e SOMENTE com JSON válido, sem texto antes ou depois."
 
@@ -43,7 +43,7 @@ def http_get_json(url, cab, tentativas=3):
     raise RuntimeError(ultimo)
 
 
-def http_json(url, corpo, cab, tentativas=6):
+def http_json(url, corpo, cab, tentativas=6, rapido=False):
     dados = json.dumps(corpo).encode()
     ultimo, nao_json = "", 0
     for t in range(tentativas):
@@ -62,7 +62,9 @@ def http_json(url, corpo, cab, tentativas=6):
                     time.sleep(6)
                     continue
         except urllib.error.HTTPError as e:
-            ultimo = f"HTTP {e.code}: {e.read().decode('utf-8', 'ignore')[:300]}"
+            ultimo = f"HTTP {e.code}: {e.read().decode('utf-8', 'ignore')[:900]}"
+            if rapido:
+                raise RuntimeError(ultimo)  # quem chama troca de modelo em vez de esperar aqui
             if e.code == 429 and re.search(r"per ?day|PerDay|daily", ultimo, re.I):
                 raise RuntimeError(ultimo)  # cota do dia acabou: esperar não adianta
             if e.code in (429, 500, 502, 503, 504):
@@ -106,6 +108,8 @@ def modelos_gemini(chave, preferido=""):
 class LLM:
     def __init__(self, provedor, modelo, sistema=SISTEMA_PADRAO):
         self.sistema = sistema
+        self.pausa = 13  # o plano grátis aceita poucos pedidos por minuto (~5 nos modelos flash)
+        self.bloqueio = {}  # modelo -> até quando evitar (1e9 = não volta nesta execução)
         gem = os.environ.get("GEMINI_API_KEY", "")
         if provedor == "auto":
             provedor = "gemini" if gem else "github"
@@ -113,10 +117,16 @@ class LLM:
         if provedor == "gemini":
             if not gem:
                 sys.exit("ERRO_ROTEIRO falta o segredo GEMINI_API_KEY")
-            self.candidatos = modelos_gemini(gem, modelo)
-            self.idx = 0
-            self.modelo = self.candidatos[0]
-            print("   modelos Gemini disponíveis (ordem de tentativa):", ", ".join(self.candidatos[:5]), flush=True)
+            cands = modelos_gemini(gem, modelo)
+            seed = os.environ.get("JOB") or os.environ.get("GITHUB_RUN_ID") or ""
+            if seed and not modelo and len(cands) > 2:
+                # cada modelo tem a sua cota: trabalhos rodando juntos começam em modelos diferentes
+                k = zlib.crc32(seed.encode()) % 3
+                topo = cands[:3]
+                cands = topo[k:] + topo[:k] + cands[3:]
+            self.candidatos = cands
+            self.modelo = cands[0]
+            print("   modelos Gemini (ordem de tentativa):", ", ".join(cands[:5]), flush=True)
         else:
             if not os.environ.get("GITHUB_TOKEN"):
                 sys.exit("ERRO_ROTEIRO falta GITHUB_TOKEN (e a permissão `models: read` no workflow)")
@@ -125,14 +135,54 @@ class LLM:
         self.json_mode = True
         print(f"LLM: {self.provedor} / {self.modelo}", flush=True)
 
+    # ---- Gemini: descanso por modelo
+    def _bloquear(self, modelo, msg, segundos=None):
+        m = msg or ""
+        if segundos is None:
+            if re.search(r"HTTP (404|403)|no longer available|not found|limit:\s*0\b|per ?day|PerDay|daily", m, re.I):
+                segundos = 1e9
+            elif "HTTP 429" in m:
+                r = re.search(r'retryDelay"\s*:\s*"(\d+(?:\.\d+)?)s"|retry in (\d+(?:\.\d+)?)s', m, re.I)
+                segundos = float(r.group(1) or r.group(2)) + 3 if r else 65
+            elif re.search(r"HTTP 5\d\d", m):
+                segundos = 45
+            else:
+                segundos = 120
+        self.bloqueio[modelo] = time.time() + segundos
+        return segundos
+
+    def _escolher(self):
+        esperado = 0.0
+        while True:
+            agora = time.time()
+            livres = [m for m in self.candidatos if self.bloqueio.get(m, 0) <= agora]
+            if livres:
+                return livres[0]
+            ativos = [m for m in self.candidatos if self.bloqueio.get(m, 0) < 1e8]
+            if not ativos:
+                raise RuntimeError("todos os modelos Gemini estão sem cota hoje ou indisponíveis. Veja os limites em "
+                                   "aistudio.google.com (Rate limits), rode menos vídeos ao mesmo tempo ou tente mais tarde.")
+            espera = min(min(self.bloqueio[m] for m in ativos) - agora, 90)
+            espera = max(espera, 2)
+            esperado += espera
+            if esperado > 900:
+                raise RuntimeError("esperei 15 min e os modelos Gemini continuam ocupados (cota/sobrecarga do Google)")
+            print(f"   todos os modelos Gemini ocupados; esperando {espera:.0f}s", flush=True)
+            time.sleep(espera)
+
     def json(self, usuario, max_saida=3500):
-        for tentativa in range(3):
+        ultimo = ""
+        for tentativa in range(4):
             txt = self._chamar(usuario if tentativa == 0 else
                                usuario + "\n\nIMPORTANTE: devolva apenas o JSON, sem comentários nem ``` .", max_saida)
             try:
                 return extrair_json(txt)
             except Exception:
-                print("   resposta não era JSON válido, tentando de novo", flush=True)
+                ultimo = txt[:160].replace("\n", " ")
+                print(f"   resposta não era JSON válido (começa com: {ultimo!r}); tentando de novo"
+                      f"{' em outro modelo' if self.provedor == 'gemini' else ''}", flush=True)
+                if self.provedor == "gemini":
+                    self._bloquear(self.modelo, "json inválido", 120)
         raise RuntimeError("o modelo não devolveu JSON válido")
 
     def _chamar(self, usuario, max_saida):
@@ -142,25 +192,35 @@ class LLM:
                      "contents": [{"role": "user", "parts": [{"text": usuario}]}],
                      "generationConfig": {"temperature": 0.4, "responseMimeType": "application/json",
                                           "maxOutputTokens": max_saida + 4000}}
+            falhas = 0
             while True:
+                self.modelo = self._escolher()
                 try:
-                    r = http_json(f"{GEMINI_BASE}/models/{self.modelo}:generateContent", corpo, cab)
+                    r = http_json(f"{GEMINI_BASE}/models/{self.modelo}:generateContent", corpo, cab, rapido=True)
                     if not r.get("candidates"):
                         raise RuntimeError("Gemini sem resposta: " + json.dumps(r, ensure_ascii=False)[:300])
                     txt = "".join(p.get("text", "") for p in r["candidates"][0].get("content", {}).get("parts", []))
+                    corte = r["candidates"][0].get("finishReason") == "MAX_TOKENS"
+                    if corte and corpo["generationConfig"]["maxOutputTokens"] < 16000:
+                        # resposta cortada por falta de espaço: pede de novo com o dobro (consertar o JSON perderia o fim do roteiro)
+                        corpo["generationConfig"]["maxOutputTokens"] *= 2
+                        print(f"   resposta cortada pelo limite de tamanho; pedindo de novo com mais espaço", flush=True)
+                        continue
                     if not txt.strip():
                         raise RuntimeError("Gemini devolveu texto vazio")
-                    time.sleep(13)  # o plano grátis aceita poucos pedidos por minuto (~5 nos modelos flash)
+                    time.sleep(self.pausa + random.uniform(0, 4))
                     return txt
                 except RuntimeError as e:
-                    if "API key not valid" in str(e) or "API_KEY_INVALID" in str(e):
+                    msg = str(e)
+                    if "API key not valid" in msg or "API_KEY_INVALID" in msg:
                         sys.exit("ERRO_ROTEIRO a GEMINI_API_KEY não é válida: gere outra em aistudio.google.com e atualize o segredo")
-                    if self.idx + 1 >= len(self.candidatos):
-                        raise RuntimeError(f"{e}\n   Nenhum modelo Gemini funcionou. Veja os limites da sua chave em "
-                                           "aistudio.google.com (Rate limits) ou tente de novo mais tarde.")
-                    print(f"   modelo {self.modelo} falhou ({str(e)[:180]}); tentando {self.candidatos[self.idx + 1]}", flush=True)
-                    self.idx += 1
-                    self.modelo = self.candidatos[self.idx]
+                    seg = self._bloquear(self.modelo, msg)
+                    falhas += 1
+                    curto = re.sub(r"\s+", " ", msg)[:110]
+                    print(f"   {self.modelo} indisponível ({curto}); "
+                          f"{'fora desta execução' if seg > 1e8 else f'descansando {seg:.0f}s'}", flush=True)
+                    if falhas >= 20:
+                        raise RuntimeError("20 falhas seguidas nos modelos Gemini: " + curto)
         corpo = {"model": self.modelo, "temperature": 0.4, "max_tokens": max_saida,
                  "messages": [{"role": "system", "content": self.sistema}, {"role": "user", "content": usuario}]}
         if self.json_mode:
@@ -187,10 +247,47 @@ class LLM:
         return r["choices"][0]["message"]["content"]
 
 
+
+def _reparar(txt):
+    """JSON cortado no meio (resposta truncada): descarta o item incompleto e fecha colchetes e chaves."""
+    pilha, em_str, esc, pontos = [], False, False, []
+    for i, c in enumerate(txt):
+        if em_str:
+            if esc:
+                esc = False
+            elif c == "\\":
+                esc = True
+            elif c == '"':
+                em_str = False
+            continue
+        if c == '"':
+            em_str = True
+        elif c in "{[":
+            pilha.append("}" if c == "{" else "]")
+        elif c in "}]":
+            if pilha:
+                pilha.pop()
+            pontos.append((i + 1, list(pilha)))
+        elif c == ",":
+            pontos.append((i, list(pilha)))
+    for pos, p in reversed(pontos[-40:]):
+        cand = txt[:pos].rstrip().rstrip(",") + "".join(reversed(p))
+        try:
+            return json.loads(cand)
+        except ValueError:
+            continue
+    raise ValueError("JSON irreparável")
+
+
 def extrair_json(txt):
     txt = re.sub(r"^```(?:json)?\s*|\s*```$", "", txt.strip(), flags=re.M).strip()
-    i, j = txt.find("{"), txt.rfind("}")
-    return json.loads(txt[i:j + 1])
-
-
-
+    i = txt.find("{")
+    if i < 0:
+        raise ValueError("sem JSON")
+    j = txt.rfind("}")
+    for trecho in (txt[i:j + 1], re.sub(r",\s*([}\]])", r"\1", txt[i:j + 1])):
+        try:
+            return json.loads(trecho)
+        except ValueError:
+            pass
+    return _reparar(txt[i:])

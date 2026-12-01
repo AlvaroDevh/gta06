@@ -67,3 +67,11 @@ Fluxo recomendado na primeira vez: `etapa=roteiro` → abra `jobs/<job>/roteiro.
 
 ## Direitos autorais
 Resumir e dublar o vídeo de outro canal usa a imagem e o roteiro dele. Peça autorização ou escolha canais que liberem, mantenha o crédito do `publicacao.md` e saiba que o YouTube pode tratar como "conteúdo reutilizado" (risco de desmonetização/strike). Em repositório público, a transcrição fica visível; o vídeo original **não** é publicado (só as partes prontas).
+
+
+## Rodando vários vídeos ao mesmo tempo
+- Cada vídeo precisa de um **`job` diferente** (ex.: `2026-12-01-arma-rara`). O robô agora **recusa** reaproveitar um nome para outro vídeo (`ERRO_JOB_REPETIDO`), porque um sobrescreveria o outro.
+- O GitHub aceita 20 jobs ao mesmo tempo na conta gratuita, mas o limite de verdade é o **Gemini**: todos usam a mesma chave e a cota do plano grátis é pequena. Rode **2 ou 3 por vez**, com alguns minutos entre eles. Cada trabalho começa num modelo Gemini diferente (cada modelo tem a própria cota), e um modelo que falha descansa e o robô tenta os outros. Se a IA falhar em mais da metade do vídeo, ele para com a mensagem `ERRO_ROTEIRO` em vez de entregar um roteiro furado.
+- Erros `503 high demand` são sobrecarga do Google (não dependem de você). Erros `429` são cota: esperar alguns minutos resolve os de "por minuto"; os "por dia" só voltam no dia seguinte.
+- Campo `so`: aceita `01`, `1`, `parte 1`, `1,3` e `1-3`. Se não casar com nenhuma parte, o log lista as partes que existem.
+- Conflito de git ("could not apply ... unmerged files"): resolvido por `scripts/salvar_git.sh` (a versão da execução vale no próprio trabalho).

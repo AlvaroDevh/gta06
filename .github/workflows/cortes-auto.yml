@@ -145,11 +145,7 @@ jobs:
         run: cat jobs/"$JOB"/selecao.md >> "$GITHUB_STEP_SUMMARY"
       - name: Salvar no repositório
         run: |
-          git config user.name "robo-cortes"
-          git config user.email "robo-cortes@users.noreply.github.com"
-          git add jobs/"$JOB"
-          git commit -m "cortes automáticos: $JOB" || true
-          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((i*5)); done
+          bash scripts/salvar_git.sh "cortes automáticos: $JOB" jobs/"$JOB"
       - name: Quantos cortes
         id: n
         run: |
