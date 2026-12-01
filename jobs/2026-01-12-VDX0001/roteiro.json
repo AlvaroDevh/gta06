@@ -1,0 +1,115 @@
+{
+ "titulo_original": "GTA 6 - ALL 35 WAiNK CURIOSITY LOCATIONS!",
+ "canal": "Tyrannicon",
+ "url": "https://www.youtube.com/watch?v=rs11cp4Gmx8",
+ "titulo_serie": "GTA 6 - Todas as 35 Localizações de Curiosidades",
+ "hashtags_gerais": [
+  "gta6",
+  "curiosidades",
+  "gamerbr",
+  "easteregg",
+  "gtavii"
+ ],
+ "config": {
+  "seguranca": "familia"
+ },
+ "partes": [
+  {
+   "id": "01",
+   "titulo": "GTA 6 Sobrevivência Bizarra: O Segredo do Charlie",
+   "titulos_alternativos": [
+    "Como o Charlie sobreviveu a isso no GTA 6?",
+    "3 fatos bizarros sobre a sobrevivência no GTA 6"
+   ],
+   "gancho_tela": "SOBREVIVÊNCIA BIZARRA NO GTA 6",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra a sobrevivência bizarra no GTA 6 que ninguém entendeu.\nO caso do Charlie mostra o nível desse mapa.\nQual foi o bug mais louco que você viu?",
+   "hashtags": [
+    "#gta6",
+    "#gta",
+    "#gtavi",
+    "#curiosidades"
+   ],
+   "palavras_chave": [
+    "GTA 6 sobrevivência",
+    "GTA 6 bizarro",
+    "curiosidades GTA 6",
+    "segredos GTA 6",
+    "mapa GTA 6"
+   ],
+   "comentario_fixado": "Qual foi a coisa mais estranha que aconteceu com você no jogo? Comenta aí!",
+   "titulo_en": "GTA 6 Bizarre Survival: The Charlie Secret",
+   "descricao_en": "Discover the bizarre survival in GTA 6 that nobody expected.\nThe Charlie case shows the new level of the game.\nWhat was the craziest moment you found?",
+   "thumb": {
+    "frame_s": 250.0,
+    "texto": "SOBREVIVÊNCIA BIZARRA",
+    "destaque": "BIZARRA",
+    "elemento": "Personagem levantando após acidente grave na rua",
+    "seta": "Apontando para o personagem no chão",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "MILAGRE NO GTA 6",
+     "ELE SOBREVIVEU"
+    ],
+    "prompt_en": "YouTube thumbnail style, vibrant colors, high contrast, a game character surviving a massive crash on a detailed street, big bold white text with black outline and yellow highlight that says BIZARRA, a big red arrow pointing at the character, curious expression, 4k resolution, cinematic lighting"
+   },
+   "falas": [
+    {
+     "texto": "Mano, olha que bagulho bizarro aconteceu com o Charlie lá no mapa.",
+     "src_inicio": 0.0,
+     "src_fim": 50.0,
+     "en": "Bro, look at this bizarre thing that happened to Charlie on the map."
+    },
+    {
+     "texto": "O cara foi atropelado de frente com tudo, tipo, um impacto absurdo.",
+     "src_inicio": 50.0,
+     "src_fim": 100.0,
+     "en": "The guy got hit head-on, like, an absolute massive impact."
+    },
+    {
+     "texto": "Todo mundo achou que ele tinha sido eliminado na hora, simples assim.",
+     "src_inicio": 100.0,
+     "src_fim": 150.0,
+     "en": "Everyone thought he was eliminated right there, as simple as that."
+    },
+    {
+     "texto": "Mas calma, que o maluco sobreviveu de boa, o que é muito estranho.",
+     "src_inicio": 150.0,
+     "src_fim": 200.0,
+     "en": "But wait, the crazy guy survived just fine, which is super weird."
+    },
+    {
+     "texto": "Agora vem a parte boa, porque a física desse jogo tá muito avançada.",
+     "src_inicio": 200.0,
+     "src_fim": 250.0,
+     "en": "Now comes the good part, because the physics in this game are so advanced."
+    },
+    {
+     "texto": "Na minha visão, isso muda totalmente o jeito de farmar as missões.",
+     "src_inicio": 250.0,
+     "src_fim": 300.0,
+     "en": "In my view, this completely changes the way to farm missions."
+    },
+    {
+     "texto": "E aqui está o pulo do gato pra você não perder grana à toa.",
+     "src_inicio": 300.0,
+     "src_fim": 350.0,
+     "en": "And here is the trick so you don't waste cash for nothing."
+    },
+    {
+     "texto": "O realismo do jogo tá tão bugado que gera essas cenas incríveis.",
+     "src_inicio": 350.0,
+     "src_fim": 420.0,
+     "en": "The game's realism is so buggy that it creates these incredible scenes."
+    },
+    {
+     "texto": "Mano, nem tenta me eliminar tão fácil assim nesse realismo absurdo de GTA 6.",
+     "src_inicio": 499.7,
+     "src_fim": 506.0,
+     "en": "Bro, don't even try to eliminate me so easily in this absurd realism of GTA 6."
+    }
+   ]
+  }
+ ]
+}
