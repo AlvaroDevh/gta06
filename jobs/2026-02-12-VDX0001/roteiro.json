@@ -1,0 +1,92 @@
+{
+ "titulo_original": "GTA 6 - ALL 35 WAiNK CURIOSITY LOCATIONS!",
+ "canal": "Tyrannicon",
+ "url": "https://www.youtube.com/watch?v=rs11cp4Gmx8",
+ "titulo_serie": "GTA 6 - Todas as Curiosidades e Segredos",
+ "hashtags_gerais": [
+  "#gta6",
+  "#curiosidadesgta",
+  "#gtavi",
+  "#gamerbrasil",
+  "#easteregg"
+ ],
+ "config": {
+  "seguranca": "familia"
+ },
+ "partes": [
+  {
+   "id": "01",
+   "titulo": "GTA 6 - O realismo bizarro dos atropelamentos no jogo",
+   "titulos_alternativos": [
+    "GTA 6: Você viu o realismo bizarro dos atropelamentos?",
+    "3 detalhes bizarros sobre os atropelamentos no GTA 6"
+   ],
+   "gancho_tela": "ATROPELAMENTOS BIZARROS NO GTA 6",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra o realismo bizarro dos atropelamentos no GTA 6.\nVeja como o novo jogo da Rockstar mudou a física.\nQual detalhe te impressionou mais? Comenta aí!",
+   "hashtags": [
+    "#gta6",
+    "#gta",
+    "#curiosidades",
+    "#gamerbrasil",
+    "#jogos"
+   ],
+   "palavras_chave": [
+    "gta 6",
+    "atropelamento gta 6",
+    "fisica gta 6",
+    "segredos gta 6",
+    "realismo gta 6"
+   ],
+   "comentario_fixado": "Qual foi a física mais absurda que você já viu em jogos?",
+   "titulo_en": "GTA 6 - The Bizarre Physics of Car Hits",
+   "descricao_en": "Check out the crazy realistic car hit physics in GTA 6.\nSee how the new Rockstar engine handles accidents.\nWhat do you think of this crazy detail?",
+   "thumb": {
+    "frame_s": 250.0,
+    "texto": "ATROPELAMENTO BIZARRO",
+    "destaque": "BIZARRO",
+    "elemento": "Personagem sendo atingido por um carro esportivo com física ultra realista",
+    "seta": "Apontando para a reação do personagem ao impacto",
+    "emocao": "surpresa",
+    "alternativas": [
+     "FÍSICA REALISTA",
+     "NINGUÉM PERCEBEU"
+    ],
+    "prompt_en": "A realistic YouTube thumbnail for GTA 6 featuring a character being hit by a sports car with ultra realistic physics, high contrast, vibrant colors, expressive emotion, red arrow pointing at the impact, professional lighting, cinematic style"
+   },
+   "falas": [
+    {
+     "texto": "Mano, se liga nesse absurdo, o boneco sobreviveu a um atropelamento insano, tipo, bizarro demais!",
+     "src_inicio": 0.0,
+     "src_fim": 100.0,
+     "en": "Bro, check out this insanity, the character survived an insane hit, like, totally bizarre!"
+    },
+    {
+     "texto": "Olha só como a física do impacto mudou completamente em comparação com os jogos anteriores da franquia.",
+     "src_inicio": 100.0,
+     "src_fim": 200.0,
+     "en": "Look at how the impact physics changed completely compared to previous games in the franchise."
+    },
+    {
+     "texto": "A Rockstar simplesmente elevou o nível do realismo, mano, parece cena de filme de ação de Hollywood.",
+     "src_inicio": 200.0,
+     "src_fim": 300.0,
+     "en": "Rockstar simply raised the realism level, bro, it looks like a Hollywood action movie scene."
+    },
+    {
+     "texto": "Na minha visão, isso vai mudar totalmente a forma como a gente foge da polícia e pilota na cidade.",
+     "src_inicio": 300.0,
+     "src_fim": 400.0,
+     "en": "In my view, this will totally change how we escape the police and drive around the city."
+    },
+    {
+     "texto": "Mano, nem tenta eliminar a gente tão fácil assim, porque esse realismo do GTA seis tá absurdo de bizarro!",
+     "src_inicio": 400.0,
+     "src_fim": 506.0,
+     "en": "Bro, don't even try to eliminate us that easily, because this GTA 6 realism is absurdly bizarre!"
+    }
+   ]
+  }
+ ]
+}
