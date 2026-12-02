@@ -1,0 +1,994 @@
+{
+ "titulo_original": "20+ THINGS In GTA 5 That You CAN’T Do in GTA 6",
+ "canal": "ABTW",
+ "url": "https://www.youtube.com/watch?v=Y7V_pH-kZG4",
+ "titulo_serie": "O Que Mudou do GTA 5 para o GTA 6",
+ "hashtags_gerais": [
+  "gta6",
+  "gta5",
+  "gamerbrasil",
+  "gtav",
+  "curiosidades"
+ ],
+ "config": {
+  "seguranca": "familia"
+ },
+ "partes": [
+  {
+   "id": "01",
+   "titulo": "GTA 6: O Que Muda No Corpo e Sono",
+   "titulos_alternativos": [
+    "Como o GTA 6 Mudou o Corpo e os Relacionamentos",
+    "3 Mudanças Gigantes no Corpo e Sono do GTA 6"
+   ],
+   "gancho_tela": "GTA 6 MUDA TUDO NO CORPO",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra como o corpo, sono e relacionamentos mudam no GTA 6.\nVeja os detalhes que o GTA 5 não tinha sobre os protagonistas.\nQual novidade você quer testar primeiro?",
+   "hashtags": [
+    "#gta6",
+    "#gtav",
+    "#gameplay",
+    "#curiosidades",
+    "#playstation"
+   ],
+   "palavras_chave": [
+    "gta 6 corpo",
+    "gta 6 relogio",
+    "gta 6 novidades",
+    "gta 6 fisica",
+    "gta 6 detalhes"
+   ],
+   "comentario_fixado": "Qual dessas mudanças você achou mais absurda? Comenta aí!",
+   "titulo_en": "GTA 6: Body and Sleep Changes Explained",
+   "descricao_en": "Find out how body, sleep, and relationships change in GTA 6.\nSee details about the new protagonists that GTA 5 lacked.\nWhich feature will you test first?",
+   "thumb": {
+    "frame_s": 68.1,
+    "texto": "MUDOU TUDO NO CORPO",
+    "destaque": "CORPO",
+    "elemento": "Personagem do GTA 6 na academia",
+    "seta": "Apontando para a barra de peso",
+    "emocao": "surpresa",
+    "alternativas": [
+     "GTA 6 CORPO REVELADO",
+     "FIM DO GTA 5"
+    ],
+    "prompt_en": "A high-contrast YouTube thumbnail showing a character working out in GTA 6, vibrant colors, large bold white text with black outline and the word CORPO in bright yellow, red arrow pointing at the character, yellow border."
+   },
+   "falas": [
+    {
+     "texto": "A primeira coisa é passar o jogo inteiro sem comer, sem dormir e sem pisar numa academia.",
+     "src_inicio": 52.9,
+     "src_fim": 68.1,
+     "en": "The first thing is to go through the whole game without eating, sleeping, or stepping into a gym."
+    },
+    {
+     "texto": "No GTA seis, comer besteira vai te engordar e tudo isso altera a aparência dos novos protagonistas.",
+     "src_inicio": 68.1,
+     "src_fim": 84.4,
+     "en": "In GTA 6, eating junk food will make you gain weight and all this alters the appearance of the new protagonists."
+    },
+    {
+     "texto": "Puxar ferro agora buffa sua estamina e seu foco, além de dar pra treinar os dois juntos.",
+     "src_inicio": 84.4,
+     "src_fim": 99.1,
+     "en": "Lifting weights now buffs your stamina and focus, plus you can train both together."
+    },
+    {
+     "texto": "Mano, o sono afeta a recuperação dos atributos, trazendo de volta aquele sistema clássico do San Andreas.",
+     "src_inicio": 99.1,
+     "src_fim": 115.0,
+     "en": "Bro, sleep affects attribute recovery, bringing back that classic San Andreas system."
+    },
+    {
+     "texto": "A segunda parada é que acabou a festa de deixar todo mundo no vácuo nas mensagens.",
+     "src_inicio": 115.0,
+     "src_fim": 127.0,
+     "en": "The second thing is that the party of leaving everyone on read in messages is over."
+    },
+    {
+     "texto": "No novo jogo, Jason e Lucia trocam mensagens rotineiras e dar atenção mexe na química do casal.",
+     "src_inicio": 127.0,
+     "src_fim": 139.8,
+     "en": "In the new game, Jason and Lucia exchange routine messages and paying attention affects the couple chemistry."
+    },
+    {
+     "texto": "Essa relação deles é fundamental, porque a sintonia entre os dois vai impactar o desenrolar da campanha.",
+     "src_inicio": 139.8,
+     "src_fim": 150.0,
+     "en": "This relationship of theirs is crucial, because the tuning between the two will impact how the campaign unfolds."
+    },
+    {
+     "texto": "Tipo assim, fora de controle eles vivem a própria vida e não dá mais pra só ignorar.",
+     "src_inicio": 150.0,
+     "src_fim": 164.8,
+     "en": "Like, out of control they live their own lives and you can't just ignore it anymore."
+    },
+    {
+     "texto": "A terceira mudança bizarra é dirigir infinitamente pelo mapa sem precisar parar pra abastecer nada.",
+     "src_inicio": 164.8,
+     "src_fim": 175.8,
+     "en": "The third bizarre change is driving infinitely across the map without needing to stop to refuel anything."
+    },
+    {
+     "texto": "Agora todo veículo tem marcador de combustível real e painel mostrando a vida útil do motor.",
+     "src_inicio": 175.8,
+     "src_fim": 182.1,
+     "en": "Now every vehicle has a real fuel gauge and dashboard showing engine health."
+    },
+    {
+     "texto": "Se liga, agora os carros gastam combustível e você precisa abastecer nos postos do mapa.",
+     "src_inicio": 182.1,
+     "src_fim": 189.8,
+     "en": "Check it out, cars now use fuel and you need to refuel at gas stations on the map."
+    },
+    {
+     "texto": "Os carros elétricos também entraram no jogo e carregam em estações próprias.",
+     "src_inicio": 191.9,
+     "src_fim": 195.7,
+     "en": "Electric cars also entered the game and charge at their own stations."
+    },
+    {
+     "texto": "O problema vai ser roubar um carro no meio da fuga e descobrir que o tanque tá quase vazio.",
+     "src_inicio": 202.6,
+     "src_fim": 208.3,
+     "en": "The problem will be stealing a car mid-escape and finding out the tank is almost empty."
+    },
+    {
+     "texto": "As partidas completas de tênis e ioga do Michael ficaram de fora do novo jogo.",
+     "src_inicio": 218.6,
+     "src_fim": 224.4,
+     "en": "Michael's full tennis and yoga matches were left out of the new game."
+    },
+    {
+     "texto": "Surf e andar de skate também não vão estar presentes no lançamento.",
+     "src_inicio": 224.7,
+     "src_fim": 233.4,
+     "en": "Surfing and skateboarding won't be present at launch either."
+    },
+    {
+     "texto": "Mas relaxa, porque agora tem basquete, mini golfe, pesca, caça e até luta livre.",
+     "src_inicio": 236.3,
+     "src_fim": 246.6,
+     "en": "But relax, because now there's basketball, mini golf, fishing, hunting, and even wrestling."
+    },
+    {
+     "texto": "Na minha visão, você perde um esporte mas ganha uns dez novos pra curtir no mapa.",
+     "src_inicio": 246.6,
+     "src_fim": 249.1,
+     "en": "In my view, you lose one sport but gain about ten new ones to enjoy on the map."
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "titulo": "GTA 6: O que mudou nos comandos, celular e rádio",
+   "titulos_alternativos": [
+    "Mudanças absurdas nos controles do GTA 6",
+    "3 coisas que sumiram no celular do GTA 6"
+   ],
+   "gancho_tela": "COMANDOS MUDARAM NO GTA 6",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Veja o que mudou no celular, nos controles e na rodinha de rádio do GTA 6.\nDescubra as novas mecânicas que vão fazer todo mundo errar os botões.\nQual dessas mudanças vai te atrapalhar mais no começo?",
+   "hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#gameplay",
+    "#curiosidades",
+    "#gamerbrasil"
+   ],
+   "palavras_chave": [
+    "gta 6 controles",
+    "celular gta 6",
+    "radio gta 6",
+    "mudancas gta 6",
+    "gameplay gta 6"
+   ],
+   "comentario_fixado": "Qual dessas mudanças nos controles vai ser mais difícil de acostumar?",
+   "titulo_en": "GTA 6 Controls, Phone and Radio Changes",
+   "descricao_en": "Check out what changed in the phone, controls, and radio wheel in GTA 6.\nDiscover the new mechanics that will make everyone miss buttons.\nWhich of these changes will bother you the most at first?",
+   "thumb": {
+    "frame_s": 328.9,
+    "texto": "FIM DA RODINHA",
+    "destaque": "FIM",
+    "elemento": "Menu de rádio do jogo",
+    "seta": "Apontando para o rádio",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "CONTROLES MUDARAM",
+     "ADEUS RADIO ANTIGO"
+    ],
+    "prompt_en": "YouTube thumbnail for GTA 6 controls and radio wheel, vibrant colors, high contrast, big white text with black outline and yellow highlight FIM, red arrow pointing at the radio menu, professional gaming style, yellow border"
+   },
+   "falas": [
+    {
+     "texto": "O editor do Rockstar e o Snapmatic sumiram do jogo, mano.",
+     "src_inicio": 258.7,
+     "src_fim": 267.1,
+     "en": "The Rockstar editor and Snapmatic are gone from the game, bro."
+    },
+    {
+     "texto": "Agora você até consegue ver o feed, mas sem criar suas próprias postagens.",
+     "src_inicio": 272.8,
+     "src_fim": 278.7,
+     "en": "Now you can even see the feed, but without making your own posts."
+    },
+    {
+     "texto": "O celular tá bem mais vivo e mostra até transmissões ao vivo, se liga.",
+     "src_inicio": 291.4,
+     "src_fim": 298.3,
+     "en": "The phone is much more alive and even shows live streams, check it out."
+    },
+    {
+     "texto": "Depois de anos, seus dedos tão acostumados, mas vários comandos mudaram de lugar.",
+     "src_inicio": 303.8,
+     "src_fim": 309.6,
+     "en": "After years, your fingers are used to it, but several controls changed places."
+    },
+    {
+     "texto": "A boa notícia é que você finalmente não vai mais precisar esmagar o botão para correr.",
+     "src_inicio": 311.1,
+     "src_fim": 318.1,
+     "en": "The good news is you finally won't have to mash the button to run anymore."
+    },
+    {
+     "texto": "O freio de mão mudou de botão e vai fazer muita gente errar a curva feio.",
+     "src_inicio": 319.1,
+     "src_fim": 328.9,
+     "en": "The handbrake button changed and will make a lot of people miss the turn badly."
+    },
+    {
+     "texto": "A rodinha de rádio sumiu e agora você passa as estações de uma em uma, caramba.",
+     "src_inicio": 328.9,
+     "src_fim": 335.2,
+     "en": "The radio wheel is gone and now you change stations one by one, man."
+    },
+    {
+     "texto": "No GTA cinco você balançava o controle e desvirava o carro capotado facinho.",
+     "src_inicio": 346.4,
+     "src_fim": 355.7,
+     "en": "In GTA 5 you shook the controller and flipped the rolled car easily."
+    },
+    {
+     "texto": "No novo jogo isso acabou, se o carro parar de teto pra baixo, já era.",
+     "src_inicio": 359.2,
+     "src_fim": 366.5,
+     "en": "In the new game that's over, if the car stops upside down, it's done."
+    },
+    {
+     "texto": "Se liga, a física dos carros no GTA seis tá completamente diferente e muito mais pesada.",
+     "src_inicio": 366.5,
+     "src_fim": 371.1,
+     "en": "Look, the car physics in GTA 6 are completely different and much heavier."
+    },
+    {
+     "texto": "Cada carro agora responde de um jeito único dependendo dos pneus e da suspensão, mano.",
+     "src_inicio": 377.9,
+     "src_fim": 382.7,
+     "en": "Every car now responds uniquely depending on the tires and suspension, bro."
+    },
+    {
+     "texto": "As ruas estão bem mais estreitas, então esquece aquela velocidade absurda no trânsito.",
+     "src_inicio": 388.6,
+     "src_fim": 397.9,
+     "en": "The streets are much narrower, so forget about that absurd speed in traffic."
+    },
+    {
+     "texto": "Esquece comer dez lanches no meio do tiroteio para recuperar a vida instantaneamente, parceiro.",
+     "src_inicio": 407.7,
+     "src_fim": 416.6,
+     "en": "Forget eating ten snacks in the middle of a shootout to instantly recover health, buddy."
+    },
+    {
+     "texto": "No GTA seis a comida dá bônus temporários e os remédios perdem o efeito se exagerar.",
+     "src_inicio": 419.9,
+     "src_fim": 433.7,
+     "en": "In GTA 6 food gives temporary buffs and medicine loses effect if you overdo it."
+    },
+    {
+     "texto": "Acabou aquela magia de carregar um arsenal inteiro de armas pesadas no bolso sem explicação.",
+     "src_inicio": 444.1,
+     "src_fim": 456.9,
+     "en": "That magic of carrying an entire heavy weapon arsenal in your pocket without explanation is over."
+    },
+    {
+     "texto": "Agora você só pode carregar duas armas curtas e uma longa nas costas, simples assim.",
+     "src_inicio": 459.8,
+     "src_fim": 471.1,
+     "en": "Now you can only carry two short weapons and one long one on your back, simple as that."
+    },
+    {
+     "texto": "O resto do seu armamento fica guardado no porta-malas do seu veículo, igualzinho no Red Dead.",
+     "src_inicio": 471.1,
+     "src_fim": 484.8,
+     "en": "The rest of your weapons are stored in your vehicle's trunk, just like in Red Dead."
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "titulo": "Como os NPCs mudaram no GTA 6",
+   "titulos_alternativos": [
+    "A polícia do GTA 6 é muito mais esperta?",
+    "3 mudanças insanas na reação dos NPCs do GTA 6"
+   ],
+   "gancho_tela": "POLÍCIA MAIS ESPERTA NO GTA 6",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Veja como a reação dos NPCs e da polícia mudou totalmente no GTA 6.\nA Inteligência Artificial agora testa cada ação sua nas ruas.\nQual mudança você acha mais absurda?",
+   "hashtags": [
+    "#gta6",
+    "#gtav",
+    "#jogos",
+    "#gamerbr"
+   ],
+   "palavras_chave": [
+    "gta 6",
+    "policia gta 6",
+    "npc gta 6",
+    "mudancas gta 6",
+    "gameplay gta 6"
+   ],
+   "comentario_fixado": "Qual dessas novidades da polícia você quer testar primeiro?",
+   "titulo_en": "How NPCs and Police Changed in GTA 6",
+   "descricao_en": "Discover how NPC and police reactions completely changed in GTA 6.\nThe new AI makes every street action much more intense.\nWhich new feature surprised you the most?",
+   "thumb": {
+    "frame_s": 510.0,
+    "texto": "POLICIA DIFERENTE",
+    "destaque": "DIFERENTE",
+    "elemento": "Policial do GTA 6 olhando bravo",
+    "seta": "Apontando para a arma",
+    "emocao": "surpresa",
+    "alternativas": [
+     "NPCs ARMADOS",
+     "ADEUS MIRA FACIL"
+    ],
+    "prompt_en": "YouTube thumbnail, high contrast, vibrant colors, close-up of a strict GTA 6 police officer reacting, big bold white text with black outline and yellow highlight reading POLICIA DIFERENTE, red arrow pointing at the character, yellow border, game graphic style"
+   },
+   "falas": [
+    {
+     "texto": "E se você andar pela rua com uma arma na mão no GTA seis, a galera vai entrar em pânico.",
+     "src_inicio": 509.2,
+     "src_fim": 523.4,
+     "en": "What if you walk down the street with a gun in your hand in GTA 6, people will panic."
+    },
+    {
+     "texto": "Os policiais podem te dar um aviso antes de tudo virar uma confusão total.",
+     "src_inicio": 523.4,
+     "src_fim": 527.9,
+     "en": "Police might give you a warning before everything turns into total chaos."
+    },
+    {
+     "texto": "Lembrando que no GTA seis a polícia só reage se alguém testemunhar o crime ou soar o alarme.",
+     "src_inicio": 533.1,
+     "src_fim": 542.1,
+     "en": "Remember that in GTA 6 the police only react if someone witnesses the crime or sounds the alarm."
+    },
+    {
+     "texto": "Se liga, andar armado em GTA seis faz os pedestres chamarem a polícia rapidinho, mano.",
+     "src_inicio": 542.1,
+     "src_fim": 546.1,
+     "en": "Check this out, walking armed in GTA 6 makes pedestrians call the police really fast, bro."
+    },
+    {
+     "texto": "Agora os NPCs também andam armados e podem puxar a arma pra cima de você.",
+     "src_inicio": 547.1,
+     "src_fim": 552.1,
+     "en": "Now NPCs also walk armed and can pull a weapon on you."
+    },
+    {
+     "texto": "Mas calma, tem mais, porque o sistema de tiro mudou completamente.",
+     "src_inicio": 558.6,
+     "src_fim": 568.0,
+     "en": "But wait, there is more, because the shooting system has completely changed."
+    },
+    {
+     "texto": "Já em GTA seis, a mira automática não vem ligada por padrão, se liga.",
+     "src_inicio": 568.0,
+     "src_fim": 574.4,
+     "en": "In GTA 6, aim assist is not enabled by default, listen up."
+    },
+    {
+     "texto": "Os rifles têm mais recuo, então é melhor atirar em rajadas curtas pra não errar.",
+     "src_inicio": 577.5,
+     "src_fim": 583.0,
+     "en": "Rifles have more recoil, so it is better to shoot in short bursts to not miss."
+    },
+    {
+     "texto": "As habilidades especiais sumiram e agora você tem o foco pra ver pontos fracos dos inimigos.",
+     "src_inicio": 585.7,
+     "src_fim": 595.0,
+     "en": "Special abilities are gone and now you have focus to see enemies weak spots."
+    },
+    {
+     "texto": "A mira avisa o que você fez, ficando branca pra tiro, amarela pra incapacitar e vermelha pra eliminar.",
+     "src_inicio": 595.0,
+     "src_fim": 604.5,
+     "en": "The crosshair warns what you did, turning white for a shot, yellow to disable and red to eliminate."
+    },
+    {
+     "texto": "Agora vem a parte boa, porque roubar carros ficou bem mais realista.",
+     "src_inicio": 613.4,
+     "src_fim": 625.3,
+     "en": "Now comes the good part, because stealing cars got much more realistic."
+    },
+    {
+     "texto": "Os carros mais caros exigem ferramentas como clonadores de chave que você libera na campanha.",
+     "src_inicio": 630.7,
+     "src_fim": 636.1,
+     "en": "The most expensive cars require tools like key cloners that you unlock in the campaign."
+    },
+    {
+     "texto": "Aquela supermáquina do primeiro dia pode ser impossível de pegar logo de cara.",
+     "src_inicio": 636.1,
+     "src_fim": 644.2,
+     "en": "That day one super car might be impossible to grab right away."
+    },
+    {
+     "texto": "Tirar o motorista de dentro exige um evento rápido e alguns vão reagir armados.",
+     "src_inicio": 644.2,
+     "src_fim": 654.8,
+     "en": "Pulling the driver out requires a quick event and some will react armed."
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "titulo": "Como funcionam as garagens e os rastreadores no GTA 6",
+   "titulos_alternativos": [
+    "O que muda nas garagens e rastreadores do GTA 6?",
+    "Três mudanças insanas nas garagens do GTA 6"
+   ],
+   "gancho_tela": "RASTREADOR APITANDO NO GTA 6",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Veja como as garagens e rastreadores mudaram totalmente no GTA 6.\nO sistema de veículos e fuga ficou muito mais realista.\nQual carro você vai roubar primeiro no jogo? Comenta aí.",
+   "hashtags": [
+    "#gta6",
+    "#gta5",
+    "#gtav",
+    "#jogos",
+    "#gamerbrasil"
+   ],
+   "palavras_chave": [
+    "gta 6 garagens",
+    "rastreador gta 6",
+    "carros roubados gta 6",
+    "seguranca gta 6"
+   ],
+   "comentario_fixado": "Você curtiu essa mecânica nova dos rastreadores ou preferia o estilo antigo?",
+   "titulo_en": "How GTA 6 Garages and Trackers Work",
+   "descricao_en": "See how garages and vehicle trackers completely changed in GTA 6.\nThe car theft and escape system got way more realistic.\nWhich car are you stealing first in the game? Let us know.",
+   "thumb": {
+    "frame_s": 671.2,
+    "texto": "RASTREADOR NO CARRO",
+    "destaque": "RASTREADOR",
+    "elemento": "Painel do carro com rastreador apitando",
+    "seta": "Apontando para o display de alerta",
+    "emocao": "Urgência",
+    "alternativas": [
+     "GARAGEM MUDOU TUDO",
+     "FUGIR DA POLICIA"
+    ],
+    "prompt_en": "A realistic YouTube thumbnail for GTA 6 showing a car dashboard with a glowing red tracker warning light, vibrant colors, high contrast, bold white text with black outline and yellow highlight, red arrow pointing at the tracker screen, yellow border."
+   },
+   "falas": [
+    {
+     "texto": "Em GTA cinco, guardar um carro roubado na garagem era simples e resolvido na hora.",
+     "src_inicio": 664.3,
+     "src_fim": 671.2,
+     "en": "In GTA five, storing a stolen car in the garage was simple and instant."
+    },
+    {
+     "texto": "Mas em GTA seis, os carros têm rastreador que começa a apitar se você andar devagar.",
+     "src_inicio": 671.2,
+     "src_fim": 680.2,
+     "en": "But in GTA six, cars have a tracker that starts beeping if you drive too slow."
+    },
+    {
+     "texto": "Os carros roubados somem se você não registrar, transformando o furto num verdadeiro esquema.",
+     "src_inicio": 690.3,
+     "src_fim": 700.0,
+     "en": "Stolen cars vanish if you do not register them, turning theft into a real scheme."
+    },
+    {
+     "texto": "Existe até um aplicativo no celular pra checar a segurança, o rastreador e o valor de revenda.",
+     "src_inicio": 700.0,
+     "src_fim": 707.6,
+     "en": "There is even a phone app to check security, the tracker, and resale value."
+    },
+    {
+     "texto": "Olha só como a garagem ganhou muito mais utilidade agora mano.",
+     "src_inicio": 711.7,
+     "src_fim": 715.8,
+     "en": "Look at how the garage got way more useful now, bro."
+    },
+    {
+     "texto": "No GTA 5 assaltar loja era tudo igual e bem simples.",
+     "src_inicio": 715.8,
+     "src_fim": 722.6,
+     "en": "In GTA 5 robbing stores was all the same and pretty simple."
+    },
+    {
+     "texto": "Agora no GTA 6 você pode invadir praticamente qualquer lojinha de Leonida.",
+     "src_inicio": 726.3,
+     "src_fim": 729.8,
+     "en": "Now in GTA 6 you can break into practically any little shop in Leonida."
+    },
+    {
+     "texto": "Dá pra ir no modo furtivo, arrombar a fechadura e apagar as câmeras.",
+     "src_inicio": 737.4,
+     "src_fim": 743.7,
+     "en": "You can go stealth mode, pick the lock, and disable the cameras."
+    },
+    {
+     "texto": "Até o loot agora é físico e vai direto pra sua bolsa.",
+     "src_inicio": 754.9,
+     "src_fim": 757.8,
+     "en": "Even the loot is physical now and goes straight into your bag."
+    },
+    {
+     "texto": "O tamanho do seu carro define quanta grana você consegue carregar na fuga.",
+     "src_inicio": 757.8,
+     "src_fim": 765.3,
+     "en": "The size of your car defines how much cash you can carry during the escape."
+    },
+    {
+     "texto": "No GTA 5 a grana entrava direto na conta sem nenhum trabalho.",
+     "src_inicio": 770.4,
+     "src_fim": 778.1,
+     "en": "In GTA 5 cash went straight into your account with no effort."
+    },
+    {
+     "texto": "Agora no GTA 6 existem três tipos diferentes de dinheiro e cuidado.",
+     "src_inicio": 782.6,
+     "src_fim": 787.6,
+     "en": "Now in GTA 6 there are three different types of money and be careful."
+    },
+    {
+     "texto": "Mercadoria proibida e itens roubados precisam ser vendidos para receptadores específicos primeiro.",
+     "src_inicio": 789.3,
+     "src_fim": 799.1,
+     "en": "Prohibited goods and stolen items need to be sold to specific fences first."
+    },
+    {
+     "texto": "O dinheiro vivo não tá seguro até você ir fisicamente até um caixa eletrônico.",
+     "src_inicio": 801.1,
+     "src_fim": 807.5,
+     "en": "Cash is not safe until you physically go to an ATM."
+    },
+    {
+     "texto": "Se for eliminado com grana no bolso, você perde tudo, simples assim.",
+     "src_inicio": 807.5,
+     "src_fim": 810.7,
+     "en": "If you get taken down with cash in your pocket, you lose everything, simple as that."
+    },
+    {
+     "texto": "A Rockstar garantiu que a grana realmente importa muito mais neste jogo.",
+     "src_inicio": 810.7,
+     "src_fim": 818.1,
+     "en": "Rockstar ensured that money actually matters a lot more in this game."
+    },
+    {
+     "texto": "Lembra daquele bug do GTA 5 onde você tinha milhões e nada pra comprar?",
+     "src_inicio": 820.5,
+     "src_fim": 825.7,
+     "en": "Remember that GTA 5 bug where you had millions and nothing to buy?"
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "titulo": "O Fim do GTA Online no Lançamento",
+   "titulos_alternativos": [
+    "GTA 6 Chega Sem Modo Online",
+    "Tudo Sobre as Missões Livres do GTA 6"
+   ],
+   "gancho_tela": "FIM DO GTA ONLINE",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra como funcionam as missões livres e o modo online do GTA 6.\nAnalisamos todas as mudanças confirmadas para o lançamento.\nQual parte te deixou mais ansioso para jogar?",
+   "hashtags": [
+    "#gta6",
+    "#gtav",
+    "#gameplay",
+    "#noticias",
+    "#jogos"
+   ],
+   "palavras_chave": [
+    "gta 6 missoes livres",
+    "gta 6 online",
+    "mudancas gta 6",
+    "gta 6 lancamento",
+    "novidades gta"
+   ],
+   "comentario_fixado": "Você prefere jogar focado na campanha ou curte mais o modo online?",
+   "titulo_en": "GTA 6 Free Missions and Online Update",
+   "descricao_en": "Check how free missions and the online mode work in GTA 6.\nWe look at all confirmed changes for the big launch.\nAre you ready for the new open world experience?",
+   "thumb": {
+    "frame_s": 888.6,
+    "texto": "SEM MODO ONLINE",
+    "destaque": "ONLINE",
+    "elemento": "O mapa de Vice City com o logo do jogo",
+    "seta": "Apontando para a data de lançamento",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "CAMPANHA SOLO",
+     "FIM DO MULTIPLAYER"
+    ],
+    "prompt_en": "A vibrant YouTube thumbnail for a gaming video showing Vice City background, bold text SEM MODO ONLINE with ONLINE highlighted in yellow, a red arrow pointing at a release calendar, high contrast, dramatic lighting, professional gaming style"
+   },
+   "falas": [
+    {
+     "texto": "Ainda bem que aquela tela vermelha irritante de missão falhada sumiu, mano.",
+     "src_inicio": 830.0,
+     "src_fim": 842.7,
+     "en": "Good thing that annoying red mission failed screen is finally gone, bro."
+    },
+    {
+     "texto": "Se você fugir da rota sugerida agora, vira apenas uma perseguição policial normal.",
+     "src_inicio": 846.3,
+     "src_fim": 855.5,
+     "en": "If you run away from the suggested route now, it just becomes a normal police chase."
+    },
+    {
+     "texto": "As missões principais continuam épicas, mas o mundo aberto tá muito mais livre, tipo assim.",
+     "src_inicio": 869.3,
+     "src_fim": 877.6,
+     "en": "The main missions are still epic, but the open world is way more free, you know."
+    },
+    {
+     "texto": "Se liga, no dia dezenove de novembro o GTA seis chega focado apenas na campanha solo, mano.",
+     "src_inicio": 888.6,
+     "src_fim": 898.0,
+     "en": "Listen up, on November nineteenth GTA six arrives focused only on the solo campaign, bro."
+    },
+    {
+     "texto": "A Take Two avisou que o modo online vai demorar um pouco mais para aparecer por aí.",
+     "src_inicio": 898.0,
+     "src_fim": 911.3,
+     "en": "Take Two announced that the online mode will take a little longer to show up around here."
+    },
+    {
+     "texto": "Mas relaxa que arquivos da PlayStation Store já deram dicas de que o multiplayer vem com tudo depois.",
+     "src_inicio": 911.3,
+     "src_fim": 921.3,
+     "en": "But relax because PlayStation Store files already hinted that multiplayer is coming strong later."
+    },
+    {
+     "texto": "Para o lançamento isso é ótimo, porque ninguém vai te atrapalhar enquanto você curte a história principal.",
+     "src_inicio": 921.3,
+     "src_fim": 931.6,
+     "en": "For the launch this is great, because nobody will bother you while you enjoy the main story."
+    },
+    {
+     "texto": "Outra mudança absurda é que o GTA seis não tem modo em primeira pessoa logo no lançamento, caramba.",
+     "src_inicio": 934.9,
+     "src_fim": 955.8,
+     "en": "Another absurd change is that GTA six does not have a first person mode right at launch, man."
+    },
+    {
+     "texto": "Você só usa a visão em primeira pessoa em momentos específicos, como na hora de mirar certas armas.",
+     "src_inicio": 955.8,
+     "src_fim": 964.9,
+     "en": "You only use first person view in specific moments, like when aiming certain weapons."
+    },
+    {
+     "texto": "No GTA cinco isso demorou uma geração inteira de consoles para chegar, então bora ver o futuro.",
+     "src_inicio": 964.9,
+     "src_fim": 979.1,
+     "en": "In GTA five that took a whole console generation to arrive, so let us see the future."
+    },
+    {
+     "texto": "Esquece os pontinhos vermelhos e cones de visão dos policiais no minimapa, porque agora o radar está limpo.",
+     "src_inicio": 979.1,
+     "src_fim": 994.4,
+     "en": "Forget the red dots and police vision cones on the minimap, because now the radar is clean."
+    },
+    {
+     "texto": "Para achar os inimigos você vai precisar usar o modo de foco, que mostra tudo através das paredes.",
+     "src_inicio": 994.4,
+     "src_fim": 1005.0,
+     "en": "To find enemies you will need to use the focus mode, which shows everything through walls."
+    },
+    {
+     "texto": "Os policiais estão muito mais inteligentes e perigosos, fechando o cerco com escopetas, cães e bloqueios nas ruas.",
+     "src_inicio": 1005.0,
+     "src_fim": 1017.2,
+     "en": "The cops are much smarter and more dangerous, closing in with shotguns, dogs, and street roadblocks."
+    },
+    {
+     "texto": "Mas se você sumir da vista e trocar de carro comum, dá até para passar pelos bloqueios sem ser visto.",
+     "src_inicio": 1017.2,
+     "src_fim": 1024.4,
+     "en": "Pero if you vanish from sight and swap to a normal car, you can even pass through roadblocks unseen."
+    },
+    {
+     "texto": "No GTA cinco bastava se esconder atrás de uma lixeira para a polícia esquecer o seu crime, simples assim.",
+     "src_inicio": 1029.2,
+     "src_fim": 1046.4,
+     "en": "In GTA five it was enough to hide behind a dumpster for the police to forget your crime, simple as that."
+    },
+    {
+     "texto": "Já no GTA seis os policiais lembram de tudo, mostrando ícones com o seu carro, roupas e armas usadas.",
+     "src_inicio": 1046.4,
+     "src_fim": 1061.0,
+     "en": "Now in GTA six the cops remember everything, showing icons with your car, clothes, and used weapons."
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "titulo": "Como Fugir da Polícia no GTA 6 Mudou Totalmente",
+   "titulos_alternativos": [
+    "Como Fugir da Policia no GTA 6",
+    "Três Coisas que Mudaram na Policia do GTA 6"
+   ],
+   "gancho_tela": "FUGIR DA POLÍCIA MUDOU",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Veja como fugir da polícia no GTA 6 ficou bem mais realista.\nDescubra as novas regras que os tiras usam para te caçar.\nQual foi a pior perseguição que você já teve nos games?",
+   "hashtags": [
+    "#gta6",
+    "#gtav",
+    "#gamesbr",
+    "#jogos"
+   ],
+   "palavras_chave": [
+    "gta 6",
+    "fugir da policia",
+    "policia gta 6",
+    "mapa gta 6"
+   ],
+   "comentario_fixado": "Você acha que essa mudança na polícia vai deixar o jogo muito difícil?",
+   "titulo_en": "How Escaping Police in GTA 6 Completely Changed",
+   "descricao_en": "See how escaping police in GTA 6 got much more realistic.\nDiscover the new rules cops use to hunt you down.\nWhat was your hardest chase in games?",
+   "thumb": {
+    "frame_s": 1081.3,
+    "texto": "FUGIR MUDOU TUDO",
+    "destaque": "MUDOU",
+    "elemento": "Personagem fugindo da viatura",
+    "seta": "Na direção da viatura policial",
+    "emocao": "urgência",
+    "alternativas": [
+     "NOVA POLÍCIA",
+     "FUJA RÁPIDO"
+    ],
+    "prompt_en": "YouTube thumbnail style, high contrast, vibrant colors, close-up of a character escaping from police cars in a modern city street, big white text with black outline saying FUGIR MUDOU TUDO with the word MUDOU in yellow, a big red arrow pointing at the police lights, yellow border."
+   },
+   "falas": [
+    {
+     "texto": "Como fugir da polícia no GTA 6 mudou totalmente, mano.",
+     "src_inicio": 1068.1,
+     "src_fim": 1075.8,
+     "en": "How escaping the police in GTA 6 completely changed, bro."
+    },
+    {
+     "texto": "Agora se a cor do radar muda para vermelho, os policiais continuam procurando na mesma área.",
+     "src_inicio": 1068.1,
+     "src_fim": 1075.8,
+     "en": "Now if the radar color turns red, cops keep searching that same area."
+    },
+    {
+     "texto": "No nível mais alto de alerta, a busca se espalha pelo mapa inteiro.",
+     "src_inicio": 1075.8,
+     "src_fim": 1081.3,
+     "en": "At the highest alert level, the search spreads across the entire map."
+    },
+    {
+     "texto": "Rob Nelson revelou que os policiais lembram da sua roupa.",
+     "src_inicio": 1081.3,
+     "src_fim": 1089.4,
+     "en": "Rob Nelson revealed that the cops remember your outfit."
+    },
+    {
+     "texto": "Isso significa que você precisa trocar o visual urgente para despistar os caras.",
+     "src_inicio": 1081.3,
+     "src_fim": 1089.4,
+     "en": "This means you need to change your look ASAP to shake the guys."
+    },
+    {
+     "texto": "Você pode guardar roupas extras no porta-malas do carro para facilitar a fuga.",
+     "src_inicio": 1089.4,
+     "src_fim": 1090.9,
+     "en": "You can store extra clothes in the car trunk to make escaping easier."
+    },
+    {
+     "texto": "Se liga: vale muito a pena trocar de arma e colocar uma calça nova.",
+     "src_inicio": 1090.9,
+     "src_fim": 1093.9,
+     "en": "Check this out: it is totally worth switching weapons and putting on new pants."
+    },
+    {
+     "texto": "Mudar o corte de cabelo no salão ou usar máscara dificulta demais a sua identificação.",
+     "src_inicio": 1093.9,
+     "src_fim": 1098.6,
+     "en": "Changing your hair at the salon or wearing a mask makes your ID much harder."
+    },
+    {
+     "texto": "Agora vem a parte mais bizarra de todas, presta atenção.",
+     "src_inicio": 1098.6,
+     "src_fim": 1105.1,
+     "en": "Now comes the most bizzare part of all, pay attention."
+    },
+    {
+     "texto": "Se Jason e Lucia se separarem, os policiais precisam dividir o grupo também.",
+     "src_inicio": 1098.6,
+     "src_fim": 1105.1,
+     "en": "If Jason and Lucia split up, the cops have to divide their group too."
+    },
+    {
+     "texto": "Na minha visão, isso traz uma estratégia absurda para o gameplay.",
+     "src_inicio": 1105.1,
+     "src_fim": 1109.3,
+     "en": "In my view, this brings an absurd strategy to the gameplay."
+    },
+    {
+     "texto": "Agora fugir exige habilidade de verdade, não é mais só esperar o tempo passar.",
+     "src_inicio": 1105.1,
+     "src_fim": 1109.3,
+     "en": "Now escaping requires real skill, it is no longer just waiting out the timer."
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "titulo": "O Perfil Criminal do GTA 6 Puni Suas Ações",
+   "titulos_alternativos": [
+    "Como Funciona o Perfil Criminal no GTA 6?",
+    "3 Coisas Sobre o Perfil Criminal do GTA 6"
+   ],
+   "gancho_tela": "PERFIL CRIMINAL DO GTA 6 PUNI SUAS AÇÕESS",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra como o perfil criminal do GTA 6 pune suas ações no jogo.\nVeja o que muda em relação ao GTA 5.\nQual o seu estilo de jogo favorito?",
+   "hashtags": [
+    "#gta6",
+    "#gtav",
+    "#jogos",
+    "#ps5",
+    "#xbox"
+   ],
+   "palavras_chave": [
+    "perfil criminal gta 6",
+    "gta 6 acoes",
+    "gta 6 policial",
+    "diferencas gta 5 e gta 6",
+    "gta 6 desempenho"
+   ],
+   "comentario_fixado": "Você prefere jogar de forma pacata ou causar o caos no jogo?",
+   "titulo_en": "GTA 6 Criminal Profile Punishes Your Actions",
+   "descricao_en": "Learn how the GTA 6 criminal profile punishes your actions in the game.\nSee what changes compared to GTA 5.\nWhat is your favorite playstyle?",
+   "thumb": {
+    "frame_s": 1133.3,
+    "texto": "PERFIL CRIMINAL MUDOU",
+    "destaque": "MUDOU",
+    "elemento": "Menu do perfil criminal na tela",
+    "seta": "Apontando para o icone",
+    "emocao": "surpresa",
+    "alternativas": [
+     "SUAS AÇÕES TÊM PESO",
+     "FIM DA BAGUNÇA"
+    ],
+    "prompt_en": "YouTube thumbnail, vibrant style, high contrast, criminal profile menu in GTA 6, large white text with black outline and yellow highlight word, red arrow pointing at the profile icon, yellow border, game screenshot background."
+   },
+   "falas": [
+    {
+     "texto": "A maior diferença do GTA 5 para o GTA 6 é a bagunça sem consequências.",
+     "src_inicio": 1109.4,
+     "src_fim": 1117.6,
+     "en": "The biggest difference from GTA 5 to GTA 6 is the mess without consequences."
+    },
+    {
+     "texto": "No GTA 5, o jogo esquecia seus crimes assim que os policiais desistiam.",
+     "src_inicio": 1117.6,
+     "src_fim": 1121.2,
+     "en": "In GTA 5, the game forgot your crimes as soon as the cops gave up."
+    },
+    {
+     "texto": "Dava para causar no pier e depois ir fazer ioga como se nada tivesse acontecido.",
+     "src_inicio": 1121.2,
+     "src_fim": 1126.9,
+     "en": "You could cause chaos on the pier and then do yoga like nothing happened."
+    },
+    {
+     "texto": "No GTA 6 existe um perfil criminal que registra como voce comete seus delitos.",
+     "src_inicio": 1126.9,
+     "src_fim": 1133.3,
+     "en": "In GTA 6 there is a criminal profile that records how you commit your crimes."
+    },
+    {
+     "texto": "Isso vai desde profissional até agressivo, violento e psicopata, bizarro demais.",
+     "src_inicio": 1133.3,
+     "src_fim": 1137.8,
+     "en": "This goes from professional to aggressive, violent and psychopath, super bizarre."
+    },
+    {
+     "texto": "Evitar ferir quem nao precisa te mantém no lado profissional da lei.",
+     "src_inicio": 1137.8,
+     "src_fim": 1140.4,
+     "en": "Avoiding hurting those who do not need it keeps you on the professional side of the law."
+    },
+    {
+     "texto": "Atirar nos pneus da policia e guardar a arma em público ajuda muito o seu perfil.",
+     "src_inicio": 1140.4,
+     "src_fim": 1149.0,
+     "en": "Shooting police tires and putting your gun away in public helps your profile a lot."
+    },
+    {
+     "texto": "Cada personagem tem seu próprio perfil criminal separado no jogo.",
+     "src_inicio": 1149.0,
+     "src_fim": 1153.1,
+     "en": "Each character has their own separate criminal profile in the game."
+    },
+    {
+     "texto": "Você pode jogar como um profissional com um e virar totalmente caótico com o outro.",
+     "src_inicio": 1153.1,
+     "src_fim": 1157.9,
+     "en": "You can play as a professional with one and turn totally chaotic with the other."
+    },
+    {
+     "texto": "Rob Nelson confirmou que as pequenas escolhas se somam e passam a significar algo.",
+     "src_inicio": 1157.9,
+     "src_fim": 1162.8,
+     "en": "Rob Nelson confirmed that small choices add up and start to mean something."
+    },
+    {
+     "texto": "Se passar muito do limite, o ícone do perfil racha e quebra de vez.",
+     "src_inicio": 1162.8,
+     "src_fim": 1167.7,
+     "en": "If you cross the line too much, the profile icon cracks and breaks for good."
+    },
+    {
+     "texto": "Depois que o ícone quebra, ele fica travado assim pelo resto da sua campanha.",
+     "src_inicio": 1167.7,
+     "src_fim": 1176.2,
+     "en": "After the icon breaks, it stays locked like that for the rest of your campaign."
+    },
+    {
+     "texto": "Depois de treze anos de GTA 5, já estava na hora das nossas ações terem peso.",
+     "src_inicio": 1176.2,
+     "src_fim": 1187.1,
+     "en": "After thirteen years of GTA 5, it was about time our actions had weight."
+    },
+    {
+     "texto": "Agora bora falar de uma notícia que muita gente não vai curtir sobre desempenho.",
+     "src_inicio": 1187.1,
+     "src_fim": 1197.8,
+     "en": "Now let us talk about news that many people will not like about performance."
+    },
+    {
+     "texto": "O GTA 6 lança rodando a trinta quadros por segundo no PlayStation 5 e Xbox Series.",
+     "src_inicio": 1197.8,
+     "src_fim": 1204.2,
+     "en": "GTA 6 launches running at thirty frames per second on PlayStation 5 and Xbox Series."
+    },
+    {
+     "texto": "A Rockstar ainda não prometeu nenhum modo de desempenho para o lançamento.",
+     "src_inicio": 1204.2,
+     "src_fim": 1210.1,
+     "en": "Rockstar has not promised any performance mode for launch yet."
+    },
+    {
+     "texto": "Novas opções podem chegar no futuro, mas nada foi confirmado para a estreia.",
+     "src_inicio": 1210.1,
+     "src_fim": 1215.4,
+     "en": "New options may arrive in the future, but nothing was confirmed for the debut."
+    },
+    {
+     "texto": "Se você joga no computador, o GTA 6 vai demorar para chegar por lá.",
+     "src_inicio": 1215.4,
+     "src_fim": 1227.5,
+     "en": "If you play on PC, GTA 6 is going to take a while to arrive there."
+    },
+    {
+     "texto": "Se o gráfico for igualzinho aos trailers, eu topo jogar a trinta quadros mesmo.",
+     "src_inicio": 1227.5,
+     "src_fim": 1233.0,
+     "en": "If the graphics are just like the trailers, I am totally fine playing at thirty frames."
+    }
+   ]
+  }
+ ]
+}
