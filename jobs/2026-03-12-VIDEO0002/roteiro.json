@@ -1,0 +1,930 @@
+{
+ "titulo_original": "50 RAREST & UNIQUE Cars In GTA 6!",
+ "canal": "T5G",
+ "url": "//www.youtube.com/watch?v=RMGdwkZ5VFw",
+ "titulo_serie": "50 RAREST & UNIQUE Cars In GTA 6!",
+ "hashtags_gerais": [
+  "gta6",
+  "gtavi",
+  "carrosraros",
+  "easteregg",
+  "gamerbr"
+ ],
+ "config": {
+  "seguranca": "familia"
+ },
+ "partes": [
+  {
+   "id": "01",
+   "titulo": "Carros raros secretos em GTA 6",
+   "titulos_alternativos": [
+    "Onde achar carros raros no GTA 6",
+    "5 carros secretos mais caros do GTA 6"
+   ],
+   "gancho_tela": "CARROS SECRETOS NO GTA 6",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra onde achar carros raros e esportivos secretos em Vice City e Ambrosia.\nVeja os locais exatos para pegar essas naves exclusivas no jogo.\nQual desses bólidos você vai buscar primeiro?",
+   "hashtags": [
+    "#gta6",
+    "#gtavicecity",
+    "#jogos",
+    "#gamersbrasil"
+   ],
+   "palavras_chave": [
+    "carros raros gta 6",
+    "carros secretos gta 6",
+    "vice city carros",
+    "ambrosia gta 6",
+    "esportivos gta 6"
+   ],
+   "comentario_fixado": "Qual desses carros raros você achou mais bonito? Comenta aí",
+   "titulo_en": "Secret Rare Cars in GTA 6",
+   "descricao_en": "Discover where to find rare and secret sports cars in Vice City and Ambrosia.\nCheck out the exact locations to grab these exclusive rides.\nWhich one are you getting first?",
+   "thumb": {
+    "frame_s": 38.8,
+    "texto": "CARRO SECRETO RARO",
+    "destaque": "SECRETO",
+    "elemento": "Progen Emerus vermelho rubi",
+    "seta": "apontando para o carro",
+    "emocao": "surpresa",
+    "alternativas": [
+     "ACHEI O MAIS RARO",
+     "CARRO DE RUA SECRETO"
+    ],
+    "prompt_en": "YouTube Short thumbnail, vibrant GTA 6 gameplay style, high contrast, a rare red sports car parked in Vice City, bold white text with black outline and yellow highlight SECRET, red arrow pointing at the vehicle, yellow border, cinematic lighting"
+   },
+   "falas": [
+    {
+     "texto": "Se liga, o GTA seis está cheio de carros raros secretos com customizações únicas que quase ninguém conhece!",
+     "src_inicio": 0.0,
+     "src_fim": 14.0,
+     "en": "Check it out, GTA 6 is full of rare secret cars with unique customizations almost nobody knows!"
+    },
+    {
+     "texto": "Perto do museu tem essa viatura esportiva baseada em Lamborghini que abre trânsito com a sirene ligada.",
+     "src_inicio": 19.1,
+     "src_fim": 37.2,
+     "en": "Near the museum there is this sports cop car based on a Lamborghini clearing traffic with sirens on."
+    },
+    {
+     "texto": "Lá na mansão vigiada por contrabandistas em Vice City, fica escondido o raríssimo Progen Emerus vermelho rubi.",
+     "src_inicio": 38.8,
+     "src_fim": 49.4,
+     "en": "Over at the smuggler guarded mansion in Vice City, the super rare ruby red Progen Emerus is hidden."
+    },
+    {
+     "texto": "Você pode registrar essa nave insana por vinte e nove mil ou vender por trinta e três mil.",
+     "src_inicio": 49.4,
+     "src_fim": 59.2,
+     "en": "You can register this insane ride for twenty nine thousand or sell it for thirty three thousand."
+    },
+    {
+     "texto": "Mano, dá para farmar de graça esse supercarro inspirado no clássico Need for Speed pulando aquele portão.",
+     "src_inicio": 59.2,
+     "src_fim": 73.8,
+     "en": "Bro, you can farm this classic Need for Speed inspired supercar for free by jumping that gate."
+    },
+    {
+     "texto": "Basta usar o clonador de chaves na garagem para levar essa lenda que corre rápido pra caramba.",
+     "src_inicio": 73.8,
+     "src_fim": 82.4,
+     "en": "Just use the key cloner in the garage to take this legend that runs super fast."
+    },
+    {
+     "texto": "Na área do clube de lama, você encontra esse monster truck bizarro com tema de bebida patriota.",
+     "src_inicio": 82.4,
+     "src_fim": 91.1,
+     "en": "At the mud club area, you will find this bizarre monster truck with a patriotic drink theme."
+    },
+    {
+     "texto": "Descendo até o rio, dá para resgatar esse buggy off-road absurdo para mandar bem nas corridas.",
+     "src_inicio": 95.6,
+     "src_fim": 104.5,
+     "en": "Going down to the river, you can rescue this absurd off-road buggy to do great in races."
+    },
+    {
+     "texto": "Na cidade de Ambrosia, tem um muscle car azul e dourado incrível que parece saído de filme de ação.",
+     "src_inicio": 114.1,
+     "src_fim": 118.1,
+     "en": "In the city of Ambrosia, there is an incredible blue and gold muscle car that looks straight out of an action movie."
+    },
+    {
+     "texto": "Registrar esse bólido custa mais de vinte e oito mil dólares, mas o visual vale totalmente a pena.",
+     "src_inicio": 118.1,
+     "src_fim": 124.2,
+     "en": "Registering this ride costs over twenty eight thousand dollars, but the look is totally worth it."
+    },
+    {
+     "texto": "Se você estiver com pouca grana, procure a moto customizada no galpão que custa só dois mil dólares.",
+     "src_inicio": 127.0,
+     "src_fim": 139.7,
+     "en": "If you are low on cash, look for the custom bike in the shed that costs only two thousand dollars."
+    },
+    {
+     "texto": "Em outra garagem de Ambrosia, você surrupia esse Gauntlet verde e fatura vinte e dois mil na venda.",
+     "src_inicio": 140.6,
+     "src_fim": 151.5,
+     "en": "In another Ambrosia garage, you swipe this green Gauntlet and make twenty two thousand on the sale."
+    },
+    {
+     "texto": "Olha só esse clássico dos anos sessenta que fica destrancado numa garagem nos arredores para você pilotar.",
+     "src_inicio": 153.7,
+     "src_fim": 164.3,
+     "en": "Look at this sixties classic left unlocked in a nearby garage for you to drive."
+    },
+    {
+     "texto": "Por fim, use o clonador para roubar aquele Infernus dourado lendário estacionado bem na entrada da casa.",
+     "src_inicio": 166.7,
+     "src_fim": 177.8,
+     "en": "Finally, use the cloner to steal that legendary gold Infernus parked right at the house entrance."
+    },
+    {
+     "texto": "Dá para lucrar dezessete mil dólares na venda dele ou gastar trinta e quatro mil para guardar.",
+     "src_inicio": 179.1,
+     "src_fim": 185.1,
+     "en": "You can profit seventeen thousand dollars selling it or spend thirty four thousand to keep it."
+    },
+    {
+     "texto": "Mano, esse superesportivo tá com um preço super acessível para o que entrega, tipo, imperdível.",
+     "src_inicio": 185.1,
+     "src_fim": 187.4,
+     "en": "Bro, this supercar has a super affordable price for what it delivers, like, a must-have."
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "titulo": "Carros Raros Customizados de Port Gellhorn no GTA 6",
+   "titulos_alternativos": [
+    "Onde achar carros bizarros no GTA 6?",
+    "Top 3 veículos customizados escondidos em Port Gellhorn"
+   ],
+   "gancho_tela": "CARROS BIZARROS NO GTA 6",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra os carros mais raros e customizados em Port Gellhorn e Capri.\nVeículos secretos e únicos escondidos pelo mapa do jogo.\nQual desses carros você achou mais legal? Comenta aí.",
+   "hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#jogos",
+    "#gameplay",
+    "#easteregg"
+   ],
+   "palavras_chave": [
+    "carros raros gta 6",
+    "veiculos customizados port gellhorn",
+    "carro com fruta gta 6",
+    "hot rod gta 6",
+    "viatura rara gta 6"
+   ],
+   "comentario_fixado": "Qual desses carros bizarros você vai pilotar primeiro no mapa?",
+   "titulo_en": "Rarest Custom Cars in GTA 6 Port Gellhorn",
+   "descricao_en": "Find rare and custom vehicles hidden in Port Gellhorn and Capri.\nDiscover secret unique cars scattered around the game map.\nWhich of these rides is your absolute favorite? Let us know.",
+   "thumb": {
+    "frame_s": 215.8,
+    "texto": "CARRO COM FRUTA",
+    "destaque": "FRUTA",
+    "elemento": "Picape com uma fruta gigante na capota",
+    "seta": "Apontando para a fruta gigante",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "HOT ROD SECRETO",
+     "VIATURA RARA"
+    ],
+    "prompt_en": "YouTube thumbnail, highly detailed, vibrant colors, rare custom car in GTA 6 with a giant fruit on top in Port Gellhorn, bold white text with black outline and yellow highlight, red arrow pointing at the vehicle, yellow border, professional gamer style"
+   },
+   "falas": [
+    {
+     "texto": "Se curte caminhonete, se liga nessa Vapid Caracara exclusiva com estampa patriótica lá em Port Gellhorn.",
+     "src_inicio": 187.4,
+     "src_fim": 198.3,
+     "en": "If you like trucks, check out this exclusive patriotic Vapid Caracara over in Port Gellhorn."
+    },
+    {
+     "texto": "O carro fica num esconderijo de facção, então tá destravado e é super de boa roubar, mano.",
+     "src_inicio": 198.3,
+     "src_fim": 202.8,
+     "en": "The car is in a gang hideout, so it is unlocked and super easy to steal, bro."
+    },
+    {
+     "texto": "Olha só essa bizarrice, perto do mercado tem um carro customizado com uma fruta gigante em cima.",
+     "src_inicio": 202.8,
+     "src_fim": 215.8,
+     "en": "Check out this weirdness, near the market there is a custom car with a giant fruit on top."
+    },
+    {
+     "texto": "Ele foi feito pra trilha, mas qualquer batida leve arranca a fruta fora, que loucura, velho.",
+     "src_inicio": 215.8,
+     "src_fim": 224.6,
+     "en": "It was built for off-roading, but any light crash knocks the fruit right off, crazy stuff, man."
+    },
+    {
+     "texto": "Na base do motel em Port Gellhorn tem uma Vapid Dominator vermelha com motor tunado irada demais.",
+     "src_inicio": 224.6,
+     "src_fim": 238.1,
+     "en": "At the motel base in Port Gellhorn there is an awesome red Vapid Dominator with a tuned engine."
+    },
+    {
+     "texto": "Tem também uma versão totalmente bronzeada dessa mesma Caracara num outro complexo da região, mano.",
+     "src_inicio": 238.1,
+     "src_fim": 251.5,
+     "en": "There is also a fully tanned version of this same Caracara in another complex in the area, bro."
+    },
+    {
+     "texto": "Outro veículo mascote bizarro é essa picape oitentista com uma maçã vermelha gigante na capota.",
+     "src_inicio": 251.5,
+     "src_fim": 263.4,
+     "en": "Another bizarre mascot vehicle is this eighties pickup truck with a giant red apple on the roof."
+    },
+    {
+     "texto": "Ela fica solta na beira da estrada, mas toma cuidado pra não bater e estragar a caranga.",
+     "src_inicio": 263.4,
+     "src_fim": 268.4,
+     "en": "It sits loose by the roadside, but be careful not to crash and wreck the ride."
+    },
+    {
+     "texto": "Na área do lago, a gangue M7 guarda uma Albany Buccaneer clássica verde e dourada absurda.",
+     "src_inicio": 268.4,
+     "src_fim": 281.7,
+     "en": "By the lake area, the M7 gang guards an absurd classic green and gold Albany Buccaneer."
+    },
+    {
+     "texto": "Num clubhouse particular perto do lago, tem um heliponto com um helicóptero exclusivo esperando.",
+     "src_inicio": 281.7,
+     "src_fim": 295.0,
+     "en": "At a private clubhouse near the lake, there is a helipad with an exclusive helicopter waiting."
+    },
+    {
+     "texto": "Tem seguranças lá, então você vai ter que eliminar geral pra garantir essa máquina voadora de graça.",
+     "src_inicio": 295.0,
+     "src_fim": 302.7,
+     "en": "There are guards there, so you will have to take everyone down to secure this flying machine for free."
+    },
+    {
+     "texto": "Fora o carro da polícia comum, olha esse modelo Coquette branco dando sopa lá em Capri.",
+     "src_inicio": 302.7,
+     "src_fim": 312.1,
+     "en": "Aside from the normal police car, check out this white Coquette model hanging out in Capri."
+    },
+    {
+     "texto": "Com um clonador de chave a gente leva essa viatura super rara e veloz sem pagar nada, mano.",
+     "src_inicio": 312.1,
+     "src_fim": 326.8,
+     "en": "With a key cloner we take this super rare and fast police car without paying a dime, bro."
+    },
+    {
+     "texto": "Num estacionamento de hotel em Capri, tem um hot rod pegando fogo que não aparece em mais lugar nenhum.",
+     "src_inicio": 326.8,
+     "src_fim": 337.7,
+     "en": "In a Capri hotel parking lot, there is a flaming hot rod that does not show up anywhere else."
+    },
+    {
+     "texto": "É o Vapid Red Hot Hustler, perfeito pra dar um rolê com estilo bem retrô dos anos trinta.",
+     "src_inicio": 337.7,
+     "src_fim": 342.8,
+     "en": "It is the Vapid Red Hot Hustler, perfect for cruising with a true thirties retro style."
+    },
+    {
+     "texto": "Em Bobcat Key tem uma picape colorida com uma boia de flamingo gigante na caçamba, tipo muito estilosa.",
+     "src_inicio": 342.8,
+     "src_fim": 355.4,
+     "en": "In Bobcat Key there is a colorful pickup with a giant flamingo float in the bed, super stylish."
+    },
+    {
+     "texto": "Só não tenta usar ela na água porque não flutua, mas o visual pra praia é nota dez.",
+     "src_inicio": 355.4,
+     "src_fim": 362.7,
+     "en": "Just do not try to take it in the water because it does not float, but the beach vibe is ten out of ten."
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "titulo": "Como achar o tanque secreto no bunker das montanhas",
+   "titulos_alternativos": [
+    "Onde achar o tanque secreto no GTA 6",
+    "Passo a passo do tanque secreto nas montanhas"
+   ],
+   "gancho_tela": "TANQUE SECRETO NO BUNKER",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra como achar o tanque secreto no bunker das montanhas do GTA 6 passo a passo.\nGuia completo para pegar o veículo exclusivo sem erro.\nQual o seu veículo favorito do jogo? Comenta aí.",
+   "hashtags": [
+    "#gta6",
+    "#gtavicecity",
+    "#gameplay",
+    "#curiosidades"
+   ],
+   "palavras_chave": [
+    "tanque secreto gta 6",
+    "bunker montanhas gta 6",
+    "haunters ridgeway gta 6",
+    "veiculos raros gta 6"
+   ],
+   "comentario_fixado": "Você já tentou achar esse bunker nas montanhas?",
+   "titulo_en": "How to Find the Secret Tank in the Mountain Bunker",
+   "descricao_en": "Learn how to find the secret tank in the mountain bunker in GTA 6.\nStep-by-step guide to get this exclusive vehicle.\nWhat is your favorite vehicle in the game? Comment below.",
+   "thumb": {
+    "frame_s": 416.5,
+    "texto": "TANQUE SECRETO",
+    "destaque": "TANQUE",
+    "elemento": "Tanque militar exclusivo no interior do bunker",
+    "seta": "Apontando para a escotilha e o painel de controle",
+    "emocao": "Curiosidade e surpresa",
+    "alternativas": [
+     "ACHEI O TANQUE",
+     "GUIA DO BUNKER"
+    ],
+    "prompt_en": "YouTube style thumbnail, high contrast, vibrant colors, secret military tank inside a mountain bunker, big white bold text with black outline and yellow highlight, red arrow pointing at the vehicle, gamer style"
+   },
+   "falas": [
+    {
+     "texto": "Se liga mano, bora entrar num bunker secreto lá nas montanhas do mapa.",
+     "src_inicio": 362.7,
+     "src_fim": 365.6,
+     "en": "Listen up bro, let us get into a secret bunker up in the mountains."
+    },
+    {
+     "texto": "Tipo, o segredo tá bem escondido e exige muita atenção aos detalhes.",
+     "src_inicio": 365.6,
+     "src_fim": 369.1,
+     "en": "Like, the secret is well hidden and requires a lot of attention to detail."
+    },
+    {
+     "texto": "Primeiro passo é falar com o veterano de guerra marcado no mapa.",
+     "src_inicio": 369.1,
+     "src_fim": 373.7,
+     "en": "First step is to talk to the war veteran marked on the map."
+    },
+    {
+     "texto": "Depois vai até o apartamento dele em Little Cuba para investigar.",
+     "src_inicio": 373.7,
+     "src_fim": 378.1,
+     "en": "Then go to his apartment in Little Cuba to investigate."
+    },
+    {
+     "texto": "O lugar tá cheio de esquemas e gravações importantes para o plano.",
+     "src_inicio": 378.1,
+     "src_fim": 386.4,
+     "en": "The place is full of schemes and important recordings for the plan."
+    },
+    {
+     "texto": "Agora corre para outro bunker e digita zero um zero três dezessete.",
+     "src_inicio": 386.4,
+     "src_fim": 395.8,
+     "en": "Now run to another bunker and type zero one zero three seventeen."
+    },
+    {
+     "texto": "Liga a energia e ouve a gravação duas vezes para achar o código.",
+     "src_inicio": 395.8,
+     "src_fim": 399.6,
+     "en": "Turn on the power and listen to the recording twice to find the code."
+    },
+    {
+     "texto": "Usa o documento com o número do protocolo para abrir o cofre.",
+     "src_inicio": 399.6,
+     "src_fim": 407.6,
+     "en": "Use the document with the protocol number to open the safe."
+    },
+    {
+     "texto": "Volta lá no bunker secreto original nas montanhas rapidinho agora.",
+     "src_inicio": 407.6,
+     "src_fim": 412.1,
+     "en": "Go back to the original secret bunker in the mountains real quick now."
+    },
+    {
+     "texto": "Digite zero oito cinquenta e cinco no painel da escotilha do local.",
+     "src_inicio": 412.1,
+     "src_fim": 416.5,
+     "en": "Type zero eight fifty five on the hatch panel of the place."
+    },
+    {
+     "texto": "Ativa o controle das portas para pegar sua recompensa insana.",
+     "src_inicio": 416.5,
+     "src_fim": 424.1,
+     "en": "Activate the door controls to get your insane reward."
+    },
+    {
+     "texto": "O prêmio é o Haunters Ridgeway, um tanque super exclusivo e absurdo.",
+     "src_inicio": 424.1,
+     "src_fim": 433.3,
+     "en": "The prize is the Haunters Ridgeway, a super exclusive and absurd tank."
+    },
+    {
+     "texto": "Entra nele sem alarme e acelera para curtir o visual brabo.",
+     "src_inicio": 433.3,
+     "src_fim": 435.9,
+     "en": "Get in it without raising alarms and accelerate to enjoy the awesome view."
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "titulo": "Veículos militares e secretos escondidos no mapa",
+   "titulos_alternativos": [
+    "Onde achar os carros militares secretos",
+    "Esses veículos militares são absurdos"
+   ],
+   "gancho_tela": "VEÍCULOS MILITARES ESCONDIDOS",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra onde achar veículos militares e temáticos escondidos pelo mapa.\nExplore locais secretos em busca de máquinas únicas.\nQual desses carros você quer testar?",
+   "hashtags": [
+    "#gta6",
+    "#gameplay",
+    "#segredos",
+    "#gaming"
+   ],
+   "palavras_chave": [
+    "veiculos militares",
+    "carros secretos",
+    "gta 6",
+    "localizacao",
+    "easter eggs"
+   ],
+   "comentario_fixado": "Qual veículo militar você vai procurar primeiro?",
+   "titulo_en": "Hidden Military Vehicles in the Map",
+   "descricao_en": "Find hidden military and themed vehicles across the map.\nExplore secret locations for unique machines.\nWhich one is your favorite?",
+   "thumb": {
+    "frame_s": 458.3,
+    "texto": "CARRO MILITAR SECRETO",
+    "destaque": "MILITAR",
+    "elemento": "Jipe militar cinza claro em garagem secreta",
+    "seta": "Aponta para o veículo militar",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "ACHEI O TANQUE",
+     "CARRO DE GUERRA"
+    ],
+    "prompt_en": "YouTube short thumbnail style, high contrast, vibrant colors, clear view of a military jeep in a garage, bold white text with black outline and yellow highlight, red arrow pointing at the vehicle, yellow border, photorealistic game graphic."
+   },
+   "falas": [
+    {
+     "texto": "Se liga nos veículos de guerra únicos que estão escondidos pelo mapa.",
+     "src_inicio": 435.9,
+     "src_fim": 439.6,
+     "en": "Check out the unique war vehicles hidden around the map."
+    },
+    {
+     "texto": "No aeroporto de Bobcat Key tem um avião da Segunda Guerra irado.",
+     "src_inicio": 439.6,
+     "src_fim": 444.5,
+     "en": "At the Bobcat Key airport there is an awesome World War Two plane."
+    },
+    {
+     "texto": "Ele não tem armas, mas o barulho do motor é absurdo, mano.",
+     "src_inicio": 444.5,
+     "src_fim": 452.8,
+     "en": "It doesn't have weapons, but the engine sound is insane, bro."
+    },
+    {
+     "texto": "Agora vem a parte boa, olha esse achado militar em Watson Bay.",
+     "src_inicio": 452.8,
+     "src_fim": 458.3,
+     "en": "Now comes the good part, look at this military find in Watson Bay."
+    },
+    {
+     "texto": "Na garagem tem um jipe militar cinza claro simplesmente perfeito.",
+     "src_inicio": 458.3,
+     "src_fim": 470.8,
+     "en": "In the garage there is a simply perfect light gray military jeep."
+    },
+    {
+     "texto": "Fora dali, tem um monstro do asfalto chamado Vapid Driveshaft Marshall.",
+     "src_inicio": 470.8,
+     "src_fim": 479.9,
+     "en": "Outside, there is an asphalt monster called Vapid Driveshaft Marshall."
+    },
+    {
+     "texto": "Ele tem pintura camuflada e dentes pintados igualzinho ao avião.",
+     "src_inicio": 479.9,
+     "src_fim": 485.2,
+     "en": "It has camo paint and painted teeth just like the airplane."
+    },
+    {
+     "texto": "Já em Hamlet, você acha um buggy todo enferrujado chamado Bloodmoon.",
+     "src_inicio": 485.2,
+     "src_fim": 494.4,
+     "en": "Over in Hamlet, you find a rusty buggy called Bloodmoon."
+    },
+    {
+     "texto": "Ele parece feio, mas a direção é muito louca, de verdade.",
+     "src_inicio": 494.4,
+     "src_fim": 501.7,
+     "en": "It looks ugly, but the handling is super crazy, honestly."
+    },
+    {
+     "texto": "Num ferro-velho local tem um lowrider branco com detalhes em ouro.",
+     "src_inicio": 501.7,
+     "src_fim": 510.9,
+     "en": "In a local junkyard there is a white lowrider with gold details."
+    },
+    {
+     "texto": "Em Tola Bay, num armazém, tem uma caminhonete irada da gangue.",
+     "src_inicio": 510.9,
+     "src_fim": 519.2,
+     "en": "In Tola Bay, in a warehouse, there is an awesome gang pickup truck."
+    },
+    {
+     "texto": "Ela tem um design de caveira bem discreto e muito estiloso.",
+     "src_inicio": 519.2,
+     "src_fim": 524.3,
+     "en": "It has a very subtle and stylish skull design."
+    },
+    {
+     "texto": "Mas calma, tem mais essa bizarrice lá em Key Lento.",
+     "src_inicio": 524.3,
+     "src_fim": 532.3,
+     "en": "But wait, there is this other weird thing over in Key Lento."
+    },
+    {
+     "texto": "Tem um trailer com um barco de Natal na entrada da casa.",
+     "src_inicio": 532.3,
+     "src_fim": 537.6,
+     "en": "There is a trailer with a Christmas boat at the house entrance."
+    },
+    {
+     "texto": "Na minha visão, roubar o trailer e jogar o barco na água é essencial.",
+     "src_inicio": 537.6,
+     "src_fim": 546.8,
+     "en": "In my view, stealing the trailer and throwing the boat in the water is essential."
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "titulo": "Carros Raros e a Scooter Secreta no GTA 6",
+   "titulos_alternativos": [
+    "Onde achar a scooter Speedy no GTA 6?",
+    "5 carros exclusivos e raros no mapa do GTA 6"
+   ],
+   "gancho_tela": "SCOOTER SECRETA NO GTA 6",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra onde achar supercarros exclusivos e a famosa scooter Speedy no GTA 6.\nUm guia rápido com os veículos mais raros escondidos pelo mapa.\nQual desses carros você vai buscar primeiro?",
+   "hashtags": [
+    "#gta6",
+    "#gtavicecity",
+    "#gtaonline",
+    "#gamingbr",
+    "#dicagta6"
+   ],
+   "palavras_chave": [
+    "gta 6 carros raros",
+    "scooter speedy gta 6",
+    "supercarros gta 6",
+    "localizacao carros gta 6"
+   ],
+   "comentario_fixado": "Você já achou algum desses carros raros no mapa? Comenta aí!",
+   "titulo_en": "Rare Supercars & Secret Scooter in GTA 6",
+   "descricao_en": "Find exclusive supercars and the famous Speedy scooter in GTA 6.\nA quick guide to the rarest hidden vehicles on the map.\nWhich car are you grabbing first?",
+   "thumb": {
+    "frame_s": 665.0,
+    "texto": "SCOOTER SPEEDY SECRETA",
+    "destaque": "SPEEDY",
+    "elemento": "A scooter elétrica azul e amarela parada em uma rua detalhada de Vice City",
+    "seta": "Apontando direto para a scooter",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "CARRO ROXO VALIOSO",
+     "ZERUSO EXCLUSIVO"
+    ],
+    "prompt_en": "YouTube style gaming thumbnail, high contrast, vibrant colors, close up of a unique electric scooter in GTA 6 map, big bold white text with black outline and yellow highlight 'SPEEDY', red arrow pointing at the vehicle, yellow border"
+   },
+   "falas": [
+    {
+     "texto": "E para fechar, um dos melhores supercarros do jogo todo, mano.",
+     "src_inicio": 546.8,
+     "src_fim": 550.7,
+     "en": "And to wrap it up, one of the best supercars in the whole game, bro."
+    },
+    {
+     "texto": "Se liga nesse Zeruso insano escondido na garagem lá em Peacock Estates.",
+     "src_inicio": 550.7,
+     "src_fim": 557.9,
+     "en": "Check out this insane Zeruso hidden in the garage over at Peacock Estates."
+    },
+    {
+     "texto": "Você vai precisar de um clonador de chave para registrar essa máquina por noventa mil dólares.",
+     "src_inicio": 558.9,
+     "src_fim": 565.8,
+     "en": "You will need a key cloner to register this machine for ninety thousand dollars."
+    },
+    {
+     "texto": "Se quiser só dar uma voltinha rápida, dá pra faturar vinte e três dólares vendendo ele.",
+     "src_inicio": 565.8,
+     "src_fim": 571.8,
+     "en": "If you just want a quick spin, you can make twenty three dollars selling it."
+    },
+    {
+     "texto": "Olha só esse Imponte Phoenix com visual de machucado lá na antiga empresa de reboque em Salton.",
+     "src_inicio": 574.0,
+     "src_fim": 581.8,
+     "en": "Check out this battle-scarred Imponte Phoenix at the old towing company in Salton."
+    },
+    {
+     "texto": "Sai baratinho, apenas três mil dólares para registrar essa belezinha pros fãs de carros clássicos.",
+     "src_inicio": 583.6,
+     "src_fim": 588.0,
+     "en": "It goes cheap, just three thousand dollars to register this beauty for classic car fans."
+    },
+    {
+     "texto": "Bora pra Waxman Island roubar um dos carros mais valiosos guardado num container de navio.",
+     "src_inicio": 591.5,
+     "src_fim": 597.0,
+     "en": "Let's head to Waxman Island to steal one of the most valuable cars kept in a shipping container."
+    },
+    {
+     "texto": "Esse roxo irado vale trinta e três mil dólares, mas foge do rastreador pra não rodar, mano.",
+     "src_inicio": 597.0,
+     "src_fim": 607.4,
+     "en": "This sick purple ride is worth thirty three thousand dollars, but dodge the tracker so you do not get busted, bro."
+    },
+    {
+     "texto": "Quer gastar grana com luxo puro? Se liga nesse estúdio do Sanford Sand Gang.",
+     "src_inicio": 612.0,
+     "src_fim": 618.5,
+     "en": "Want to spend cash on pure luxury? Check out this Sanford Sand Gang studio."
+    },
+    {
+     "texto": "Tem um Buckingham Windsor dourado brilhante parecendo um carro de milionário famoso, tipo assim, bizarro.",
+     "src_inicio": 618.5,
+     "src_fim": 629.2,
+     "en": "There is a shiny golden Buckingham Windsor looking like a famous millionaire's car, like totally bizarre."
+    },
+    {
+     "texto": "O registro custa nove mil dólares para você desfilar com esse luxo todo na rua.",
+     "src_inicio": 629.2,
+     "src_fim": 636.0,
+     "en": "The registration costs nine thousand dollars for you to show off all that luxury on the street."
+    },
+    {
+     "texto": "Na base em La Perle tem um Pegassi Toros com um degradê amarelo e marrom exclusivo.",
+     "src_inicio": 636.0,
+     "src_fim": 654.2,
+     "en": "At the base in La Perle there is a Pegassi Toros with an exclusive yellow and brown gradient."
+    },
+    {
+     "texto": "Agora se segura para ver o veículo mais icônico e raro de todo o mapa do jogo.",
+     "src_inicio": 654.2,
+     "src_fim": 662.6,
+     "en": "Now hold on to see the most iconic and rare vehicle in the entire game map."
+    },
+    {
+     "texto": "Uma scooter elétrica chamada Speedy que é simplesmente única e ainda toca rádio, mano!",
+     "src_inicio": 662.6,
+     "src_fim": 672.3,
+     "en": "An electric scooter called Speedy that is simply unique and even plays the radio, bro!"
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "titulo": "Carros clássicos e raros em Little Cuba",
+   "titulos_alternativos": [
+    "Onde achar carros secretos em Little Cuba",
+    "5 carros raros escondidos em Little Cuba"
+   ],
+   "gancho_tela": "CARROS RAROS EM LITTLE CUBA",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra os carros clássicos e sedãs mais raros escondidos em Little Cuba.\nUm guia rápido para achar veículos secretos e únicos no mapa.\nQual desses carros você vai pilotar primeiro?",
+   "hashtags": [
+    "#gta6",
+    "#gtavicecity",
+    "#carrosraros",
+    "#littlecuba",
+    "#jogos"
+   ],
+   "palavras_chave": [
+    "carros raros gta 6",
+    "little cuba gta 6",
+    "carros secretos gta 6",
+    "veiculos unicos gta 6"
+   ],
+   "comentario_fixado": "Qual carro clássico você mais quer testar no jogo?",
+   "titulo_en": "Rare Classic Cars in Little Cuba",
+   "descricao_en": "Find rare classic cars and secret sedans hidden in Little Cuba.\nA quick guide to discovering unique vehicles on the map.\nWhich of these cars will you drive first?",
+   "thumb": {
+    "frame_s": 686.0,
+    "texto": "CARRO RARISSIMO EM CUBA",
+    "destaque": "RARISSIMO",
+    "elemento": "Mercedes laranja Benefactor Nightlife Schaefer",
+    "seta": "Apontando para o sedã laranja",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "SEDAN SECRETO GTA 6",
+     "ACHEI CLASSE EM CUBA"
+    ],
+    "prompt_en": "YouTube thumbnail style, vibrant colors, high contrast, an orange luxury sedan parked in a detailed neighborhood, big white bold text with black outline saying CARRO RARISSIMO EM CUBA with the word RARISSIMO in yellow, a bright red arrow pointing at the car, yellow border, game screenshot style."
+   },
+   "falas": [
+    {
+     "texto": "Na entrada dos irmãos Guardia em Little Cuba rola roubar um Dundry Chino vermelho clássico.",
+     "src_inicio": 672.3,
+     "src_fim": 679.9,
+     "en": "At the Guardia brothers' entrance in Little Cuba, you can steal a classic red Dundry Chino."
+    },
+    {
+     "texto": "Esse clássico dos anos sessenta vale treze mil dólares se você quiser vender a máquina.",
+     "src_inicio": 679.9,
+     "src_fim": 686.0,
+     "en": "This sixties classic is worth thirteen thousand dollars if you want to sell the machine."
+    },
+    {
+     "texto": "Escondido lá no fundo em Casa Guardia tem um Mercedes laranja chamado Benefactor Nightlife Schaefer.",
+     "src_inicio": 686.0,
+     "src_fim": 693.4,
+     "en": "Hidden deep in Casa Guardia, there is an orange Mercedes called the Benefactor Nightlife Schaefer."
+    },
+    {
+     "texto": "Um sedã super moderno e raro que além de estiloso dirige muito bem, mano.",
+     "src_inicio": 693.4,
+     "src_fim": 704.2,
+     "en": "A super modern and rare sedan that looks stylish and drives really well, bro."
+    },
+    {
+     "texto": "Em Quilento, na frente de uma lojinha de camarão, tem um Vapid Shifter todo magenta bizarro.",
+     "src_inicio": 704.2,
+     "src_fim": 713.6,
+     "en": "In Quilento, in front of a shrimp shop, there is a totally bizarro magenta Vapid Shifter."
+    },
+    {
+     "texto": "O carro tem até uma máscara gigante de camarão com sobretudo no teto, olha isso!",
+     "src_inicio": 713.6,
+     "src_fim": 719.2,
+     "en": "The car even has a giant shrimp mask wearing a trench coat on the roof, look at that!"
+    },
+    {
+     "texto": "Na pizzaria do Cousin Carlos ali perto tem um carrinho clássico usado para entrega de pizza.",
+     "src_inicio": 719.2,
+     "src_fim": 727.4,
+     "en": "At Cousin Carlos's pizzeria nearby, there's a classic little car used for pizza delivery."
+    },
+    {
+     "texto": "Se liga nesse visual único que você pode pegar sem disparar nenhum alarme, mano.",
+     "src_inicio": 727.4,
+     "src_fim": 733.7,
+     "en": "Check out this unique look that you can grab without triggering any alarms, bro."
+    },
+    {
+     "texto": "Olha só essa caminhoneta antiga escondida na sombra de um negócio abandonado dos anos cinquenta.",
+     "src_inicio": 738.9,
+     "src_fim": 747.6,
+     "en": "Check out this old pickup truck hidden in the shadow of an abandoned fifties business."
+    },
+    {
+     "texto": "O ronco desse hot rod antigo é simplesmente bizarro de tão maneiro.",
+     "src_inicio": 749.0,
+     "src_fim": 755.7,
+     "en": "The engine roar of this old hot rod is simply ridiculously cool."
+    },
+    {
+     "texto": "Bora dar um pulo na mansão de Starfish Island para achar uma raridade de respeito.",
+     "src_inicio": 756.6,
+     "src_fim": 759.4,
+     "en": "Let's pop over to the Starfish Island mansion to find a respectable rarity."
+    },
+    {
+     "texto": "Tem um Comet exclusivo na cor verde escuro com detalhes em bronze na garagem.",
+     "src_inicio": 760.8,
+     "src_fim": 770.0,
+     "en": "There's an exclusive dark green Comet with bronze details in the garage."
+    },
+    {
+     "texto": "Para quem curte uma moto de trilha, se liga nessa Western Cliffhanger em Watson Bay.",
+     "src_inicio": 776.9,
+     "src_fim": 784.1,
+     "en": "For those who like a dirt bike, check out this Western Cliffhanger in Watson Bay."
+    },
+    {
+     "texto": "Chega perto sem alarme nenhum e rouba essa belezinha para dar uma banda.",
+     "src_inicio": 784.1,
+     "src_fim": 789.3,
+     "en": "Get close without any alarm and steal this beauty for a ride."
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "titulo": "GTA 6 Achados Absurdos e Easter Eggs Finais",
+   "titulos_alternativos": [
+    "Qual o melhor easter egg secreto do GTA 6",
+    "3 segredos bizarros escondidos no mapa do GTA 6"
+   ],
+   "gancho_tela": "ACHADOS ABSURDOS DO GTA 6",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra os easter eggs e achados mais bizarros escondidos no mapa do GTA 6.\nVeja onde achar veículos secretos e referências escondidas pela Rockstar.\nQual desses easter eggs você vai procurar primeiro no mapa?",
+   "hashtags": [
+    "#gta6",
+    "#gtavicecity",
+    "#easteregg",
+    "#jogos"
+   ],
+   "palavras_chave": [
+    "gta 6 easter eggs",
+    "veiculos raros gta 6",
+    "segredos gta 6",
+    "achados absurdos gta 6"
+   ],
+   "comentario_fixado": "Qual foi o easter egg mais bizarro que você achou no mapa?",
+   "titulo_en": "GTA 6 Rarest Easter Eggs and Secret Vehicles",
+   "descricao_en": "Discover the rarest easter eggs and secret vehicles hidden across the GTA 6 map.\nCheck out where to find weird cars and classic references.\nWhich hidden secret will you find first?",
+   "thumb": {
+    "frame_s": 861.7,
+    "texto": "EASTER EGG SECRETO",
+    "destaque": "SECRETO",
+    "elemento": "casa de halloween e barca misteriosa",
+    "seta": "aponta para a barca",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "ACHADO BIZARRO",
+     "CARRO SECRETO"
+    ],
+    "prompt_en": "YouTube thumbnail style, high contrast, vibrant colors, secret Halloween house and ghost vehicle in GTA 6, bold white text with black outline and yellow highlight on SECRETO, red arrow pointing at the vehicle, yellow border"
+   },
+   "falas": [
+    {
+     "texto": "Em Pork Elhorn você acha o carrinho de golfe mais absurdo com balões em cima, mano.",
+     "src_inicio": 791.4,
+     "src_fim": 799.2,
+     "en": "In Pork Elhorn you find the most absurd golf cart with balloons on top, bro."
+    },
+    {
+     "texto": "E o mais engraçado é que dá para estourar esses balões se você bater o carrinho.",
+     "src_inicio": 799.2,
+     "src_fim": 803.9,
+     "en": "And the funniest thing is you can pop those balloons if you crash the cart."
+    },
+    {
+     "texto": "Subindo até o Monte Kalaga, você cata um quadriciclo de guarda florestal com dirigibilidade insana.",
+     "src_inicio": 807.9,
+     "src_fim": 814.0,
+     "en": "Heading up to Mount Kalaga, you grab a park ranger quad bike with insane handling."
+    },
+    {
+     "texto": "Perto de Finns Diner tem uma picape antiga com uma escultura gigante de peixe na caçamba.",
+     "src_inicio": 820.1,
+     "src_fim": 830.1,
+     "en": "Near Finns Diner there is an old pickup truck with a giant fish sculpture in the back."
+    },
+    {
+     "texto": "O preço para registrar essa raridade vai te chocar, custa sete mil e quinhentos dólares.",
+     "src_inicio": 830.1,
+     "src_fim": 835.1,
+     "en": "The price to register this rarity will shock you, it costs seven thousand five hundred dollars."
+    },
+    {
+     "texto": "No meio da floresta em Bonanza, tem uma estátua gigante segurando uma BMX única, tipo assim.",
+     "src_inicio": 838.6,
+     "src_fim": 846.2,
+     "en": "In the middle of the forest in Bonanza, there is a giant statue holding a unique BMX."
+    },
+    {
+     "texto": "Em Capri tem uma casa toda enfeitada de Halloween e uma barca inspirada nos Caça Fantasmas.",
+     "src_inicio": 861.7,
+     "src_fim": 877.4,
+     "en": "In Capri there is a fully decorated Halloween house and a boat inspired by Ghostbusters."
+    },
+    {
+     "texto": "Perto de Gambit Bay na costa, tem um barco Luan Predator com edição especial colorida.",
+     "src_inicio": 882.5,
+     "src_fim": 889.7,
+     "en": "Near Gambit Bay on the coast, there is a colorful special edition Luan Predator boat."
+    },
+    {
+     "texto": "E para fechar, olha esse carrinho de golfe tunado com chamas azuis na garagem secreta.",
+     "src_inicio": 891.6,
+     "src_fim": 903.0,
+     "en": "And to close it out, look at this tuned golf cart with blue flames in the secret garage."
+    },
+    {
+     "texto": "Mano, invade o local, elimina geral e rouba a barca rosa pink gin tulip.",
+     "src_inicio": 909.3,
+     "src_fim": 915.2,
+     "en": "Bro, raid the place, take everyone down and steal the pink gin tulip boat."
+    },
+    {
+     "texto": "Se liga nesse muscle car brabo para desfilar estilo gangue das antigas, tipo muito bizarro.",
+     "src_inicio": 915.2,
+     "src_fim": 919.3,
+     "en": "Check out this badass muscle car to cruise old-school gang style, super weird."
+    },
+    {
+     "texto": "Na moral, tem um caminhão de sorvete escondido nos rios de grama do mapa que é clássico.",
+     "src_inicio": 924.9,
+     "src_fim": 939.3,
+     "en": "Seriously, there is an ice cream truck hidden in the grass rivers of the map that is a classic."
+    },
+    {
+     "texto": "O nome da van é cherry popper, simples assim, a Rockstar não perde uma piada.",
+     "src_inicio": 939.3,
+     "src_fim": 945.5,
+     "en": "The van name is cherry popper, simple as that, Rockstar never misses a joke."
+    }
+   ]
+  }
+ ]
+}
