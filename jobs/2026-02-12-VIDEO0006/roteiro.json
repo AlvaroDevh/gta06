@@ -1,0 +1,994 @@
+{
+ "titulo_original": "GTA 6: Top 20 Secrets & Easter Eggs",
+ "canal": "gameranx",
+ "url": "https://www.youtube.com/watch?v=Qcs8zj9NPlA",
+ "titulo_serie": "GTA 6: Top 20 Secrets & Easter Eggs",
+ "hashtags_gerais": [
+  "gta6",
+  "eastereggs",
+  "jogos",
+  "curiosidades",
+  "gamerbr"
+ ],
+ "config": {
+  "seguranca": "familia"
+ },
+ "partes": [
+  {
+   "id": "01",
+   "titulo": "GTA 6: O Portal Secreto do Vice City Clássico",
+   "titulos_alternativos": [
+    "Como achar o portal clássico no GTA 6",
+    "O segredo mais maluco do GTA 6 revelado"
+   ],
+   "gancho_tela": "PORTAL SECRETO DO VICE CITY",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra como achar o portal secreto do Vice City clássico no GTA 6.\nUm dos segredos mais absurdos e escondidos do mapa de Leonida.\nVocê teria paciência para fazer essa missão secreta?",
+   "hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#vicecity",
+    "#easteregg",
+    "#jogos"
+   ],
+   "palavras_chave": [
+    "gta 6 portal secreto",
+    "vice city classico gta 6",
+    "kent paul gta 6",
+    "segredos gta 6",
+    "easter eggs gta 6"
+   ],
+   "comentario_fixado": "Você teve paciência de visitar todas as doze estações de energia sem usar viagem rápida? Comenta aí!",
+   "titulo_en": "GTA 6: Secret Classic Vice City Portal Guide",
+   "descricao_en": "Find the secret classic Vice City portal in GTA 6.\nOne of the most hidden and craziest easter eggs in Leonida.\nWould you have the patience to complete this secret mission?",
+   "thumb": {
+    "frame_s": 175.5,
+    "texto": "PORTAL SECRETO VICE CITY",
+    "destaque": "VICE CITY",
+    "elemento": "O personagem na frente do portal brilhante do Malibu Club",
+    "seta": "Apontando para o portal brilhante no reator",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "ACHEI O VICE CITY",
+     "PORTAL DO GTA CLÁSSICO"
+    ],
+    "prompt_en": "YouTube Shorts thumbnail style, vibrant colors, high contrast, a gamer character standing in front of a glowing retro portal inside a nuclear reactor room, bold white text with black outline saying SECRET VICE CITY with VICE CITY in bright yellow, a big red arrow pointing at the portal, yellow border, photorealistic gameplay background."
+   },
+   "falas": [
+    {
+     "texto": "O segredo número vinte é uma loucura completa que te leva pro Vice City original.",
+     "src_inicio": 35.5,
+     "src_fim": 47.4,
+     "en": "Secret number twenty is absolute madness that takes you straight to the original Vice City."
+    },
+    {
+     "texto": "Essa jornada doida começa lá na torre de pesquisa da Badger, na região de Q-Lento.",
+     "src_inicio": 47.4,
+     "src_fim": 60.7,
+     "en": "This crazy journey starts over at the Badger research tower in the Q-Lento region."
+    },
+    {
+     "texto": "Você sobe na torre, liga a energia no painel e ouve um efeito sonoro clássico e nostálgico.",
+     "src_inicio": 60.7,
+     "src_fim": 81.0,
+     "en": "You climb the tower, turn on the power panel and hear a classic nostalgic sound effect."
+    },
+    {
+     "texto": "Tipo, nas paredes existem dois cartazes misteriosos dando dicas bem vagas sobre o que fazer agora.",
+     "src_inicio": 81.0,
+     "src_fim": 95.8,
+     "en": "Like, on the walls there are two mysterious posters giving very vague hints about what to do next."
+    },
+    {
+     "texto": "Caçadores de segredos tiveram que ralar demais pra entender essas pistas de forma absurda.",
+     "src_inicio": 95.8,
+     "src_fim": 105.1,
+     "en": "Secret hunters had to grind so much to figure out these clues in an absurd way."
+    },
+    {
+     "texto": "Você precisa ir em doze estações de energia espalhadas por Leonida na ordem exata, simples assim.",
+     "src_inicio": 105.1,
+     "src_fim": 120.7,
+     "en": "You need to visit twelve power stations scattered across Leonida in the exact order, simple as that."
+    },
+    {
+     "texto": "Não pode usar viagem rápida de jeito nenhum, tem que fazer tudo numa viagem só.",
+     "src_inicio": 120.7,
+     "src_fim": 128.9,
+     "en": "You cannot use fast travel at all, you gotta do the whole thing in a single trip."
+    },
+    {
+     "texto": "Na verdade, esses botões nas estações representam o código clássico de trapaça do jogo original.",
+     "src_inicio": 128.9,
+     "src_fim": 143.3,
+     "en": "Actually, these buttons at the stations represent the classic cheat code from the original game."
+    },
+    {
+     "texto": "O processo é bem longo, demorado e até perigoso por causa dos seguranças no local.",
+     "src_inicio": 143.3,
+     "src_fim": 152.1,
+     "en": "The process is pretty long, time consuming and even dangerous because of the local guards."
+    },
+    {
+     "texto": "Se você acertar tudo, recebe uma mensagem para ir ao reator dois durante a noite.",
+     "src_inicio": 152.1,
+     "src_fim": 165.6,
+     "en": "If you get everything right, you get a message to head to reactor two during the night."
+    },
+    {
+     "texto": "Chegando lá no reator, um portal brilhante surge bem na porta principal pra você entrar.",
+     "src_inicio": 165.6,
+     "src_fim": 172.0,
+     "en": "Arriving there at the reactor, a glowing portal shows up right at the main door for you to enter."
+    },
+    {
+     "texto": "Mano, você é teletransportado direto pro Malibu Club original com aqueles gráficos baixos e antigos.",
+     "src_inicio": 172.0,
+     "src_fim": 178.0,
+     "en": "Bro, you get teleported straight to the original Malibu Club with those low-poly retro graphics."
+    },
+    {
+     "texto": "Dá pra dançar todo duro, tentar tomar uma bebida e encontrar o lendário Kent Paul lá dentro.",
+     "src_inicio": 178.0,
+     "src_fim": 196.4,
+     "en": "You can dance all stiff, try to grab a drink and find the legendary Kent Paul inside."
+    },
+    {
+     "texto": "O dublador original voltou e o Kent Paul é trazido de volta pro mundo novo com você.",
+     "src_inicio": 196.4,
+     "src_fim": 203.6,
+     "en": "The original voice actor came back and Kent Paul is brought back to the new world with you."
+    },
+    {
+     "texto": "Ele inclusive te liga várias vezes no celular impressionado com os gráficos novos do GTA seis.",
+     "src_inicio": 203.6,
+     "src_fim": 213.9,
+     "en": "He even calls you multiple times on the phone amazed by the new graphics of GTA six."
+    },
+    {
+     "texto": "Se liga, ao voltar para Leonida você ganha a icônica camisa de Tommy Vercetti e uma moto estilizada.",
+     "src_inicio": 213.9,
+     "src_fim": 222.2,
+     "en": "Check this out, when you return to Leonida you unlock Tommy Vercetti's iconic shirt and a stylish bike."
+    },
+    {
+     "texto": "Essa viagem nostálgica vale muito a pena se você tiver uma hora livre para correr atrás disso.",
+     "src_inicio": 222.2,
+     "src_fim": 230.2,
+     "en": "This nostalgic trip is totally worth it if you have a free hour to hunt it down."
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "titulo": "Segredos de Red Dead Redemption no mapa do GTA 6",
+   "titulos_alternativos": [
+    "Achou os easter eggs de Red Dead em GTA 6?",
+    "3 referências escondidas de Red Dead Redemption em GTA 6"
+   ],
+   "gancho_tela": "EASTER EGGS DE RED DEAD NO GTA 6",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra as referências escondidas de Red Dead Redemption espalhadas pelo vasto mapa do GTA 6.\nVeja onde achar o chapéu clássico e itens raros explorando o mundo aberto.\nQual desses easter eggs você vai procurar primeiro no jogo? Comenta aqui!",
+   "hashtags": [
+    "#gta6",
+    "#reddeadredemption",
+    "#eastereggs",
+    "#gaming",
+    "#curiosidades"
+   ],
+   "palavras_chave": [
+    "gta 6",
+    "red dead redemption",
+    "easter eggs gta 6",
+    "segredos gta 6",
+    "referencias gta 6"
+   ],
+   "comentario_fixado": "Você já achou algum easter egg escondido no mapa do jogo?",
+   "titulo_en": "Red Dead Redemption Easter Eggs Hidden in GTA 6 Map",
+   "descricao_en": "Discover hidden Red Dead Redemption references scattered across the vast GTA 6 map.\nFind out where to get the classic hat and rare items while exploring.\nWhich easter egg will you look for first? Let us know!",
+   "thumb": {
+    "frame_s": 312.2,
+    "texto": "CHAPEU SECRETO RDR",
+    "destaque": "CHAPEU",
+    "elemento": "Personagem usando o chapéu clássico no bazar em Port Gelem",
+    "seta": "Apontando para o chapéu do personagem",
+    "emocao": "Curiosidade e nostalgia",
+    "alternativas": [
+     "EASTER EGG RED DEAD",
+     "ACHEI O ARTHUR MORGAN"
+    ],
+    "prompt_en": "YouTube thumbnail style, high contrast, vibrant colors, close-up of a video game character wearing a classic cowboy hat in a bazaar setting, large white text with black outline and yellow highlight that says CHAPEU SECRETO RDR, big red arrow pointing at the hat, yellow border, game graphic, cinematic lighting"
+   },
+   "falas": [
+    {
+     "texto": "Já na posição de número dezenove, bora subir aquela torre de rádio gigante em Key Lento para achar um rifle.",
+     "src_inicio": 240.3,
+     "src_fim": 250.8,
+     "en": "Moving to number nineteen, let's climb that giant radio tower in Key Lento to find a rifle."
+    },
+    {
+     "texto": "Ao mirar em um NPC específico lá de cima, ele vai te encarar feio e fazer o gesto cortante no pescoço.",
+     "src_inicio": 255.4,
+     "src_fim": 269.0,
+     "en": "Aiming at a specific NPC up there, he will glare at you and make a throat-slit gesture."
+    },
+    {
+     "texto": "O maluco vai começar a te perseguir sem parar, aparecendo do nada nas suas costas para um ataque surpresa.",
+     "src_inicio": 269.0,
+     "src_fim": 277.2,
+     "en": "The crazy guy will start chasing you endlessly, showing up out of nowhere behind you for a surprise attack."
+    },
+    {
+     "texto": "Dá para vencer o confronto, mas confesso que o susto na primeira vez é absolutamente bizarro.",
+     "src_inicio": 277.2,
+     "src_fim": 287.9,
+     "en": "You can win the fight, but I admit the jump scare the first time is absolutely bizarre."
+    },
+    {
+     "texto": "Na posição de número dezoito temos referências insanas ao clássico Red Dead Redemption.",
+     "src_inicio": 297.2,
+     "src_fim": 305.2,
+     "en": "At number eighteen we have insane references to the classic Red Dead Redemption."
+    },
+    {
+     "texto": "Você pode comprar o chapéu idêntico ao de Arthur Morgan num bazar em Port Gelem por meros cinco dólares.",
+     "src_inicio": 312.2,
+     "src_fim": 323.4,
+     "en": "You can buy a hat identical to Arthur Morgan's at a bazaar in Port Gelem for a mere five dollars."
+    },
+    {
+     "texto": "Ainda melhor é um doguinho miniatura com a roupinha do Arthur escondido no campo de golfe temático.",
+     "src_inicio": 336.3,
+     "src_fim": 354.2,
+     "en": "Even better is a miniature dog with Arthur's outfit hidden in the themed golf course."
+    },
+    {
+     "texto": "O nível de detalhe desse mini golf é absurdo e vale cada segundo de exploração.",
+     "src_inicio": 359.9,
+     "src_fim": 363.8,
+     "en": "The level of detail in this mini golf is absurd and worth every second of exploration."
+    },
+    {
+     "texto": "Indo para o número dezessete, tem o carro clássico de Velozes e Furiosos escondido numa garagem em Vespucci.",
+     "src_inicio": 369.0,
+     "src_fim": 387.2,
+     "en": "Moving to number seventeen, there is the classic Fast and Furious car hidden in a garage in Vespucci."
+    },
+    {
+     "texto": "É um modelo envenenado que traz até a placa lendária fazendo referência ao filme de dois mil e um.",
+     "src_inicio": 387.2,
+     "src_fim": 403.5,
+     "en": "It is a souped-up model that even features the legendary license plate referencing the two thousand and one movie."
+    },
+    {
+     "texto": "Para fechar no número dezesseis, os fãs da série Dexter podem achar o famoso apartamento em Waning Sands.",
+     "src_inicio": 414.4,
+     "src_fim": 438.5,
+     "en": "To close at number sixteen, fans of the series Dexter can find the famous apartment in Waning Sands."
+    },
+    {
+     "texto": "Se liga nesse apartamento no norte de Vice City que parece demais com o de uma série famosa.",
+     "src_inicio": 438.5,
+     "src_fim": 448.7,
+     "en": "Check out this apartment in northern Vice City that looks just like the one from a famous series."
+    },
+    {
+     "texto": "Já em Quilento, mano, tem uma garagem abandonada com um cenário clássico cheio de ferramentas e plástico.",
+     "src_inicio": 454.0,
+     "src_fim": 462.5,
+     "en": "Over in Quilento, man, there is an abandoned garage with a classic setup full of tools and plastic."
+    },
+    {
+     "texto": "Até as seringas e a mesa estão lá para quem lembra da série do famoso especialista em eliminar alvos.",
+     "src_inicio": 471.3,
+     "src_fim": 477.7,
+     "en": "Even the syringes and the table are there for anyone who remembers the series about the famous target elimination expert."
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "titulo": "GTA 6 Base Secreta de Clonagem no Esgoto",
+   "titulos_alternativos": [
+    "Encontrei a Base Secreta de Clonagem no GTA 6",
+    "O Segredo Mais Bizarro do Esgoto de GTA 6"
+   ],
+   "gancho_tela": "BASE SECRETA DE CLONAGEM",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra a base secreta de clonagem no esgoto do GTA 6.\nUm segredo bizarro escondido no mapa.\nQual o easter egg mais maluco que você achou?",
+   "hashtags": [
+    "#gta6",
+    "#gtasecrets",
+    "#eastereggs",
+    "#gaming",
+    "#curiosidades"
+   ],
+   "palavras_chave": [
+    "gta 6 base secreta",
+    "esgoto gta 6",
+    "clonagem gta 6",
+    "easter eggs gta 6",
+    "segredos gta 6"
+   ],
+   "comentario_fixado": "Você teria coragem de pular no vaso sanitário igual na missão?",
+   "titulo_en": "GTA 6 Secret Cloning Base in the Sewers",
+   "descricao_en": "Discover the secret cloning base in the GTA 6 sewers.\nA bizarre hidden secret on the map.\nWhat is the craziest easter egg you found?",
+   "thumb": {
+    "frame_s": 518.6,
+    "texto": "BASE SECRETA CLONAGEM",
+    "destaque": "CLONAGEM",
+    "elemento": "Esgoto escuro com tubulações e luz verde misteriosa",
+    "seta": "Apontando para a entrada secreta no esgoto",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "SEGREDO NO ESGOTO",
+     "EASTER EGG BIZARRO"
+    ],
+    "prompt_en": "YouTube Shorts thumbnail style, dark GTA 6 sewer base with green glowing lights and pipes, high contrast, bold white text with black outline and yellow highlight CLONAGEM, red arrow pointing at the secret entrance, professional gaming style"
+   },
+   "falas": [
+    {
+     "texto": "Banhheiros isolados por Leonidas escondem um folheto bizarro com um código QR.",
+     "src_inicio": 477.7,
+     "src_fim": 487.2,
+     "en": "Bathrooms isolated by Leonidas hide a bizarre flyer with a QR code."
+    },
+    {
+     "texto": "O que parece uma simples brincadeira te joga direto em uma teoria da conspiração maluca, tipo.",
+     "src_inicio": 487.2,
+     "src_fim": 495.9,
+     "en": "What looks like a simple prank throws you right into a crazy conspiracy theory."
+    },
+    {
+     "texto": "Olha só, infiltrando a planta de tratamento de esgoto, você acha uma passagem secreta para uma base de clonagem.",
+     "src_inicio": 506.6,
+     "src_fim": 518.6,
+     "en": "Look, infiltrating the sewage treatment plant, you find a secret passage to a cloning base."
+    },
+    {
+     "texto": "Bizarro demais, mano, você precisa fugir de agentes pulando literalmente dentro de um vaso sanitário gigante.",
+     "src_inicio": 518.6,
+     "src_fim": 529.2,
+     "en": "So bizarre, bro, you gotta escape agents by literally jumping inside a giant toilet."
+    },
+    {
+     "texto": "A missão se chama descarga final e ainda te dá um boost permanente de estamina, simples assim.",
+     "src_inicio": 529.2,
+     "src_fim": 537.3,
+     "en": "The mission is called final flush and it even gives you a permanent stamina boost, simple as that."
+    },
+    {
+     "texto": "Em número catorze temos o Hotel Marbella mal-assombrado bem no centro de Vice City.",
+     "src_inicio": 544.2,
+     "src_fim": 548.7,
+     "en": "At number fourteen we have the haunted Marbella Hotel right in the center of Vice City."
+    },
+    {
+     "texto": "Entrando pelos fundos, vários manequins sinistros deixam claro que o clima vai ficar tenso.",
+     "src_inicio": 553.1,
+     "src_fim": 562.1,
+     "en": "Entering through the back, several sinister mannequins make it clear the mood is gonna get tense."
+    },
+    {
+     "texto": "Um bilhete te avisa para não subir no telhado, então é claro que você vai lá conferir.",
+     "src_inicio": 569.2,
+     "src_fim": 576.8,
+     "en": "A note warns you not to go up to the roof, so of course you go check it out."
+    },
+    {
+     "texto": "A porta abre sozinha, texto vermelho cobre a parede e o mundo inteiro fica tomado por uma névoa densa.",
+     "src_inicio": 577.8,
+     "src_fim": 588.3,
+     "en": "The door opens by itself, red text covers the wall and the whole world gets taken over by a dense fog."
+    },
+    {
+     "texto": "O mistério sobrenatural te dá números vermelhos na parede que servem para salvar o progresso.",
+     "src_inicio": 592.4,
+     "src_fim": 601.1,
+     "en": "The supernatural mystery gives you red numbers on the wall that serve to save progress."
+    },
+    {
+     "texto": "Em número treze, uma estação de pesquisa de caranguejos abandonada rola lá no pântano de Pelican Valley.",
+     "src_inicio": 601.1,
+     "src_fim": 609.5,
+     "en": "At number thirteen, an abandoned crab research station takes place down in the Pelican Valley swamp."
+    },
+    {
+     "texto": "Basta religar a energia para investigar experimentos bem malucos com crustáceos e hackear o computador.",
+     "src_inicio": 609.5,
+     "src_fim": 619.5,
+     "en": "Just turn the power back on to investigate crazy crustacean experiments and hack the computer."
+    },
+    {
+     "texto": "Se liga nesse mistério bizarro do caranguejo gigante escondido em GTA 6, mano.",
+     "src_inicio": 619.5,
+     "src_fim": 630.1,
+     "en": "Check out this bizarre giant crab mystery hidden in GTA 6, bro."
+    },
+    {
+     "texto": "Do nada você é ambunhado por esse monstro e tem que lutar contra ele.",
+     "src_inicio": 630.1,
+     "src_fim": 644.5,
+     "en": "Out of nowhere you get ambushed by this monster and have to fight it."
+    },
+    {
+     "texto": "Depois de espantar a criatura, você ganha a senha de um cofre com uma arma forte.",
+     "src_inicio": 644.5,
+     "src_fim": 661.6,
+     "en": "After scaring off the creature, you get the password to a safe with a strong weapon."
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "titulo": "GTA 6: Navio Fantasma e Abdução Alienígena",
+   "titulos_alternativos": [
+    "O Navio Fantasma e a Abdução em GTA 6",
+    "Como achar a Abdução Alienígena e o Navio Fantasma"
+   ],
+   "gancho_tela": "NAVIO FANTASMA E ABDUÇÃO",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra como achar o navio fantasma e a abdução alienígena no novo mapa de GTA 6.\nSegredos sobrenaturais escondidos que muitos jogadores ainda não encontraram.\nQual outro mistério você quer ver por aqui?",
+   "hashtags": [
+    "#GTA6",
+    "#EasterEgg",
+    "#Gaming",
+    "#Mistrio"
+   ],
+   "palavras_chave": [
+    "gta 6 navio fantasma",
+    "abduao alienigena gta 6",
+    "segredos gta 6",
+    "easter eggs gta 6"
+   ],
+   "comentario_fixado": "Você já achou esse navio no jogo?",
+   "titulo_en": "GTA 6 Ghost Ship & Alien Abduction",
+   "descricao_en": "Find the ghost ship and alien abduction secrets in the new GTA 6 map.\nHidden paranormal events waiting to be explored.\nWhich mystery should we cover next?",
+   "thumb": {
+    "frame_s": 766.5,
+    "texto": "NAVE E FANTASMA",
+    "destaque": "FANTASMA",
+    "elemento": "disco voador abduzindo alguém",
+    "seta": "aponta para a nave",
+    "emocao": "surpresa",
+    "alternativas": [
+     "NAVIO E EXTRATERRESTRE",
+     "SEGREDO SOBRENATURAL"
+    ],
+    "prompt_en": "YouTube thumbnail style, high contrast, vibrant colors, close-up of a glowing UFO abducting a character, a ghostly ship in the background, big bold white text with black outline and yellow highlight, red arrow pointing at the UFO, yellow border"
+   },
+   "falas": [
+    {
+     "texto": "Bora falar do navio fantasma no farol isolado de GTA 6, mano.",
+     "src_inicio": 666.8,
+     "src_fim": 679.2,
+     "en": "Let us talk about the ghost ship at the isolated lighthouse in GTA 6, bro."
+    },
+    {
+     "texto": "Olha só, de noite rola a visão fantasmagórica de dois antigos guardas discutindo no topo.",
+     "src_inicio": 679.2,
+     "src_fim": 687.6,
+     "en": "Look at that, at night you get the ghostly vision of two former guards arguing on top."
+    },
+    {
+     "texto": "Explorando as ruínas perto dali, você acha um diário sobre uma adaga amaldiçoada.",
+     "src_inicio": 700.8,
+     "src_fim": 712.8,
+     "en": "Exploring the ruins nearby, you find a diary about a cursed dagger."
+    },
+    {
+     "texto": "Tem um barco com equipamento de mergulho prontinho para você investigar o fundo do mar.",
+     "src_inicio": 712.8,
+     "src_fim": 723.0,
+     "en": "There is a boat with diving gear ready for you to investigate the seabed."
+    },
+    {
+     "texto": "Com o detector de metais na água, você finalmente acha a faca amaldiçoada, simples assim.",
+     "src_inicio": 727.8,
+     "src_fim": 730.9,
+     "en": "With the metal detector in the water, you finally find the cursed knife, simple as that."
+    },
+    {
+     "texto": "O mar fecha o tempo com uma tempestade sobrenatural e a sua embarcação trava.",
+     "src_inicio": 730.9,
+     "src_fim": 732.7,
+     "en": "The sea closes in with a supernatural storm and your boat gets stuck."
+    },
+    {
+     "texto": "Voltando ao farol na hora certa, dá para ver o navio fantasma navegando longe.",
+     "src_inicio": 732.7,
+     "src_fim": 740.0,
+     "en": "Returning to the lighthouse at the right time, you can see the ghost ship sailing far away."
+    },
+    {
+     "texto": "Seguindo a trilha de roupas, você flagra alguém sendo abduzido por uma nave.",
+     "src_inicio": 775.0,
+     "src_fim": 787.5,
+     "en": "Following the trail of clothes, you catch someone being abducted by a spaceship."
+    },
+    {
+     "texto": "Em GTA 5 era maior sufoco achar disco voador, mas aqui o evento é direto.",
+     "src_inicio": 787.5,
+     "src_fim": 797.8,
+     "en": "In GTA 5 it was a huge hassle to find a UFO, but here the event is direct."
+    },
+    {
+     "texto": "Depois de alguns dias, seu personagem tem um sonho doido com uma torre de rádio.",
+     "src_inicio": 810.4,
+     "src_fim": 820.6,
+     "en": "After a few days, your character has a crazy dream about a radio tower."
+    },
+    {
+     "texto": "Indo até o local ao sul de Port Gellhorn, você acha um elevador secreto descendo.",
+     "src_inicio": 820.6,
+     "src_fim": 829.0,
+     "en": "Going to the location south of Port Gellhorn, you find a secret elevator going down."
+    },
+    {
+     "texto": "Depois de devolver a criatura com ajuda de uma nave, você ganha um bônus permanente.",
+     "src_inicio": 845.7,
+     "src_fim": 851.0,
+     "en": "After returning the creature with the help of a ship, you get a permanent bonus."
+    },
+    {
+     "texto": "Na minha visão, esses segredos mostram que a Rockstar caprichou demais nos detalhes sobrenaturais.",
+     "src_inicio": 851.0,
+     "src_fim": 856.8,
+     "en": "In my view, these secrets show that Rockstar went all out on the supernatural details."
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "titulo": "GTA 6: A Caçada Secreta do Skunk Ape",
+   "titulos_alternativos": [
+    "GTA 6: Como Achar o Skunk Ape na Mina",
+    "GTA 6: O Segredo Mais Bizarro da Mina de Ouro"
+   ],
+   "gancho_tela": "SKUNK APE É REAL",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra os segredos do Skunk Ape e a mina de ouro em GTA 6.\nUm dos mistérios mais bizarros escondidos no mapa.\nQual segredo você quer achar primeiro?",
+   "hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#segredosgta",
+    "#easteregg"
+   ],
+   "palavras_chave": [
+    "gta 6 skunk ape",
+    "mina de ouro gta 6",
+    "segredos gta 6",
+    "easter eggs gta 6"
+   ],
+   "comentario_fixado": "Você teria coragem de deixar o Skunk Ape em paz ou eliminaria ele?",
+   "titulo_en": "GTA 6: The Secret Skunk Ape Hunt",
+   "descricao_en": "Discover the Skunk Ape secrets and the gold mine in GTA 6.\nOne of the most bizarre mysteries hidden on the map.\nWhich secret do you want to find first?",
+   "thumb": {
+    "frame_s": 910.0,
+    "texto": "SKUNK APE SECRETO",
+    "destaque": "SECRETO",
+    "elemento": "Criatura peluda no pântano",
+    "seta": "Apontando para a criatura",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "MINA DE OURO GTA",
+     "MISTERIO NO PANTANO"
+    ],
+    "prompt_en": "YouTube Shorts thumbnail style, high contrast, vibrant colors, close-up of a Bigfoot-like creature in a dark swamp, big bold white text with black outline and yellow highlight SKUNK APE SECRETO, red arrow pointing at the creature, yellow border"
+   },
+   "falas": [
+    {
+     "texto": "O misterioso Skunk Ape é uma criatura parecida com o Pé Grande que vaga pelos pântanos.",
+     "src_inicio": 899.2,
+     "src_fim": 904.4,
+     "en": "The mysterious Skunk Ape is a Bigfoot-like creature roaming the swamps."
+    },
+    {
+     "texto": "Você pode seguir o bicho até um santuário e iniciar missões de caça bem insanas.",
+     "src_inicio": 910.0,
+     "src_fim": 931.3,
+     "en": "You can follow the beast to a sanctuary and start crazy hunting missions."
+    },
+    {
+     "texto": "No fim da caçada, o Jason até tem uma visão bizarra de virar um sapo.",
+     "src_inicio": 943.2,
+     "src_fim": 972.4,
+     "en": "At the end of the hunt, Jason even has a bizarre vision of turning into a frog."
+    },
+    {
+     "texto": "No desfecho, você escolhe se vai eliminar o monstro ou deixar o bicho em paz.",
+     "src_inicio": 991.9,
+     "src_fim": 995.4,
+     "en": "In the end, you choose whether to eliminate the monster or leave the beast in peace."
+    },
+    {
+     "texto": "Na região da mina de ouro, tem um poço cheio de ossos e carcaças que é bizarro.",
+     "src_inicio": 1015.7,
+     "src_fim": 1031.5,
+     "en": "In the gold mine region, there is a pit full of bones and carcasses that is bizarre."
+    },
+    {
+     "texto": "Até agora o mistério não tem explicação, mas lembra os segredos clássicos da franquia.",
+     "src_inicio": 1040.1,
+     "src_fim": 1053.8,
+     "en": "So far the mystery has no explanation, but it reminds of classic franchise secrets."
+    },
+    {
+     "texto": "Se liga nessa referência aos fãs de rock na parte norte da cidade de noite.",
+     "src_inicio": 1064.5,
+     "src_fim": 1081.7,
+     "en": "Check out this rock fan reference in the north part of the city at night."
+    },
+    {
+     "texto": "Ache a garagem com luz vermelha e aceite o convite dos caras para uma viagem louca.",
+     "src_inicio": 1081.7,
+     "src_fim": 1105.6,
+     "en": "Find the garage with red light and accept the guys' invite for a crazy trip."
+    },
+    {
+     "texto": "Depois de encarar o ritual e olhar para o fogo, você vai parar direto no inferno.",
+     "src_inicio": 1105.6,
+     "src_fim": 1123.3,
+     "en": "After facing the ritual and looking at the fire, you will end up right in hell."
+    },
+    {
+     "texto": "Lá você enfrenta inimigos demoníacos e até um chefão com barra de vida na tela.",
+     "src_inicio": 1139.3,
+     "src_fim": 1146.9,
+     "en": "There you face demonic enemies and even a boss with a health bar on screen."
+    },
+    {
+     "texto": "É uma missão secreta absurda que a maioria dos jogadores nunca vai achar naturalmente.",
+     "src_inicio": 1146.9,
+     "src_fim": 1154.3,
+     "en": "It is an absurd secret mission that most players will never find naturally."
+    },
+    {
+     "texto": "Como recompensa por ajudar os caras, você fatura uma escopeta maneira e uma camiseta irada.",
+     "src_inicio": 1169.4,
+     "src_fim": 1177.4,
+     "en": "As a reward for helping the guys, you get a cool shotgun and an awesome t-shirt."
+    },
+    {
+     "texto": "Lembra daquela casa da versão clássica de San Andreas? Ela tá escondida no mapa.",
+     "src_inicio": 1178.1,
+     "src_fim": 1186.2,
+     "en": "Remember that house from the classic San Andreas version? It is hidden on the map."
+    },
+    {
+     "texto": "Vá até o bairro de Belleville, abra a garagem e ache um mural de conspiração bizarro.",
+     "src_inicio": 1196.3,
+     "src_fim": 1209.3,
+     "en": "Go to Belleville, open the garage and find a bizarre conspiracy mural."
+    },
+    {
+     "texto": "As notas tiram sarro de NPCs que somem e questionam o significado do número seis no jogo.",
+     "src_inicio": 1209.3,
+     "src_fim": 1222.4,
+     "en": "The notes make fun of disappearing NPCs and question the meaning of the number six in the game."
+    },
+    {
+     "texto": "O prêmio por achar isso é só um card colecionável, mas a zoeira vale muito a pena.",
+     "src_inicio": 1222.4,
+     "src_fim": 1232.0,
+     "en": "The prize for finding this is just a collectible card, but the joke is totally worth it."
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "titulo": "GTA 6 Instalações Submarinas e Monstro Marinho",
+   "titulos_alternativos": [
+    "O Monstro Marinho Secreto do GTA 6",
+    "3 Segredos Insanos no Fundo do Mar do GTA 6"
+   ],
+   "gancho_tela": "MONSTRO MARINHO SECRETO NO GTA 6",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra as instalações submarinas e o monstro marinho gigante no GTA 6.\nExploramos o fundo do mar e os segredos mais bizarros do mapa.\nQual segredo subaquático te deixou mais curioso? Comenta aí.",
+   "hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#segredosgta",
+    "#eastereggsgta",
+    "#gamerbr"
+   ],
+   "palavras_chave": [
+    "gta 6 instalacoes submarinas",
+    "monstro marinho gta 6",
+    "segredos fundo do mar gta 6",
+    "easter eggs gta 6 submarino",
+    "misterios gta 6"
+   ],
+   "comentario_fixado": "Você teria coragem de mergulhar pra achar esse monstro marinho?",
+   "titulo_en": "GTA 6 Underwater Facilities and Sea Monster Secrets",
+   "descricao_en": "Check out the hidden underwater facilities and giant sea monster in GTA 6.\nWe explore the deepest and weirdest secrets on the map.\nWould you dive into these deep waters? Let us know.",
+   "thumb": {
+    "frame_s": 1279.7,
+    "texto": "MONSTRO NO FUNDO DO MAR",
+    "destaque": "MAR",
+    "elemento": "estátua gigante de monstro marinho",
+    "seta": "apontando para a estátua submarina",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "SEGREDO SUBMARINO GTA 6",
+     "ACHaram ISSO NO FUNDO DO MAR"
+    ],
+    "prompt_en": "YouTube thumbnail for GTA 6, huge sea monster statue underwater, dark blue ocean depth, vibrant colors, high contrast, bold white text with black outline, yellow highlight on MAR, red arrow pointing at the monster, professional gaming thumbnail style"
+   },
+   "falas": [
+    {
+     "texto": "Explorando o fundo do mar, você acha cinco instalações submarinas da Berg com bóias amarelas.",
+     "src_inicio": 1247.9,
+     "src_fim": 1259.0,
+     "en": "Exploring the deep sea, you find five Berg underwater facilities with yellow buoys."
+    },
+    {
+     "texto": "Dá pra entrar nelas por uma escotilha e achar diários e meteorites bem valiosos.",
+     "src_inicio": 1259.0,
+     "src_fim": 1279.7,
+     "en": "You can enter them through a hatch and find diaries and very valuable meteorites."
+    },
+    {
+     "texto": "E o mais estranho de tudo que a galera achou debaixo d'água foi uma estátua gigante de um monstro marinho.",
+     "src_inicio": 1279.7,
+     "src_fim": 1289.9,
+     "en": "And the weirdest thing people found underwater was a giant sea monster statue."
+    },
+    {
+     "texto": "Olha só esse barco bizarro atacando outro no meio do mapa, mano.",
+     "src_inicio": 1289.9,
+     "src_fim": 1292.9,
+     "en": "Check out this bizarre boat attacking another in the middle of the map, bro."
+    },
+    {
+     "texto": "Ninguém sabe o motivo exato disso estar aí, tipo, é muito misterioso.",
+     "src_inicio": 1292.9,
+     "src_fim": 1295.5,
+     "en": "Nobody knows the exact reason this is there, like, it is very mysterious."
+    },
+    {
+     "texto": "A equipe de desenvolvimento só juntou várias peças pra criar essa estátua gigante.",
+     "src_inicio": 1307.2,
+     "src_fim": 1312.9,
+     "en": "The dev team just put various pieces together to create this giant statue."
+    },
+    {
+     "texto": "Na minha visão, esses detalhes escondidos mostram o capricho absurdo da Rockstar no mapa.",
+     "src_inicio": 1312.9,
+     "src_fim": 1317.5,
+     "en": "In my view, these hidden details show Rockstar's absurd attention to detail on the map."
+    },
+    {
+     "texto": "O oco que isso faz na exploração subaquática muda totalmente a forma de farmar grana.",
+     "src_inicio": 1317.5,
+     "src_fim": 1322.5,
+     "en": "The impact this has on underwater exploration totally changes how you farm cash."
+    },
+    {
+     "texto": "Bora ver o sapo que dá barato lá no pântano, se liga nesse visual.",
+     "src_inicio": 1322.5,
+     "src_fim": 1337.9,
+     "en": "Let us check out the trippy toad over at the swamp, check out this look."
+    },
+    {
+     "texto": "Num casebre abandonado tem um cara morto e umas plantas bem suspeitas.",
+     "src_inicio": 1337.8,
+     "src_fim": 1342.6,
+     "en": "In an abandoned shack there is a dead guy and some very suspicious plants."
+    },
+    {
+     "texto": "Se você voltar de noite, dá pra interagir com o bicho, caramba.",
+     "src_inicio": 1342.6,
+     "src_fim": 1346.7,
+     "en": "If you come back at night, you can interact with the beast, damn."
+    },
+    {
+     "texto": "Ele te deixa com efeito de mercadoria proibida por um tempo, simples assim.",
+     "src_inicio": 1346.7,
+     "src_fim": 1350.9,
+     "en": "It leaves you with a prohibited goods effect for a while, simple as that."
+    },
+    {
+     "texto": "É um segredo bem maluco e único no jogo todo, mano.",
+     "src_inicio": 1350.9,
+     "src_fim": 1360.0,
+     "en": "It is a pretty crazy and unique secret in the whole game, bro."
+    },
+    {
+     "texto": "Tem um ritual demoníaco escondido num prédio abandonado perto dos trilhos.",
+     "src_inicio": 1369.5,
+     "src_fim": 1380.5,
+     "en": "There is a demonic ritual hidden in an abandoned building near the tracks."
+    },
+    {
+     "texto": "O círculo no chão pede um sacrifício de alguém desacordado, bizarro demais.",
+     "src_inicio": 1380.5,
+     "src_fim": 1391.2,
+     "en": "The circle on the ground asks for a sacrifice of someone knocked out, super bizarre."
+    },
+    {
+     "texto": "Isso ativa uma visão sinistra com seu personagem pirando na batatinha.",
+     "src_inicio": 1391.2,
+     "src_fim": 1401.4,
+     "en": "This activates a sinister vision with your character losing their mind."
+    },
+    {
+     "texto": "Você não ganha loot nenhum, mas a cena é insana e vale a pena ver.",
+     "src_inicio": 1416.0,
+     "src_fim": 1419.7,
+     "en": "You do not get any loot, but the scene is insane and worth seeing."
+    },
+    {
+     "texto": "Lá no rio Pelican tem uma mulher quase inteira dentro de uma cobra gigante.",
+     "src_inicio": 1433.4,
+     "src_fim": 1454.0,
+     "en": "Over at Pelican river there is a woman almost whole inside a giant snake."
+    },
+    {
+     "texto": "Os dois estão eliminados ali, mas é um easter egg clássico e engraçado.",
+     "src_inicio": 1454.0,
+     "src_fim": 1460.0,
+     "en": "Both are eliminated there, but it is a classic and funny easter egg."
+    },
+    {
+     "texto": "A torre de vigia do monte Calaga guarda um mistério cabuloso, presta atenção.",
+     "src_inicio": 1470.8,
+     "src_fim": 1476.3,
+     "en": "Mount Calaga watchtower holds a sketchy mystery, pay attention."
+    },
+    {
+     "texto": "Lá em cima tem um código para um galpão com um desenho secreto.",
+     "src_inicio": 1476.3,
+     "src_fim": 1489.2,
+     "en": "Up there is a code for a warehouse with a secret drawing."
+    },
+    {
+     "texto": "O rádio fica maluco de noite na outra torre incendiada, se liga.",
+     "src_inicio": 1503.1,
+     "src_fim": 1514.3,
+     "en": "The radio goes crazy at night in the other burned tower, check it out."
+    },
+    {
+     "texto": "Parece muito com aquele mistério clássico do monte Chiliad, absurdo.",
+     "src_inicio": 1516.3,
+     "src_fim": 1521.8,
+     "en": "It looks a lot like that classic Mount Chiliad mystery, absurd."
+    },
+    {
+     "texto": "Agora é com a comunidade para desvendar todo esse mistério, comenta aí.",
+     "src_inicio": 1521.8,
+     "src_fim": 1527.8,
+     "en": "Now it is up to the community to uncover this whole mystery, comment below."
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "titulo": "GTA 6 Easter Egg da Torre e zoeira com a Rockstar",
+   "titulos_alternativos": [
+    "Encontrou o Easter Egg secreto da Torre em GTA 6?",
+    "3 segredos bizarros da Torre e zoeira da Rockstar em GTA 6"
+   ],
+   "gancho_tela": "EASTER EGG SECRETO DA TORRE NO GTA 6",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra o Easter egg da torre e a zoeira da Rockstar em GTA 6.\nVeja onde achar ovos coloridos e referências escondidas no mapa.\nQual easter egg você mais quer testar no jogo?",
+   "hashtags": [
+    "#gta6",
+    "#gta",
+    "#easteregg",
+    "#gaming",
+    "#curiosidades"
+   ],
+   "palavras_chave": [
+    "gta 6",
+    "easter egg gta 6",
+    "torre gta 6",
+    "rockstar gta 6",
+    "segredos gta 6"
+   ],
+   "comentario_fixado": "Você já conhecia essa referência escondida no mapa? Comenta aqui embaixo!",
+   "titulo_en": "GTA 6 Tower Easter Egg & Rockstar Joke",
+   "descricao_en": "Check out the tower Easter egg and Rockstar's own joke in GTA 6.\nFind hidden color eggs and secret references across the map.\nWhat secret are you testing first?",
+   "thumb": {
+    "frame_s": 1554.8,
+    "texto": "EASTER EGG NA TORRE",
+    "destaque": "TORRE",
+    "elemento": "Torre gigante nos campos ao norte de Hamlet",
+    "seta": "Apontando para o ninho no topo da torre",
+    "emocao": "surpresa",
+    "alternativas": [
+     "SEGREDOS DA TORRE",
+     "ZOEIRA DA ROCKSTAR"
+    ],
+    "prompt_en": "YouTube Shorts thumbnail, high contrast, vibrant colors, close-up of a giant transmission tower in GTA 6 fields, huge white bold text with black outline and yellow highlight TORRE, glowing red arrow pointing at the top nest, cinematic lighting, photorealistic, 4k"
+   },
+   "falas": [
+    {
+     "texto": "Olha só esse Easter egg literal e super clássico lá de Vice City.",
+     "src_inicio": 1539.0,
+     "src_fim": 1546.4,
+     "en": "Check out this literal and super classic Vice City Easter egg."
+    },
+    {
+     "texto": "Tem uma torre de transmissão gigante nos campos ao norte de Hamlet que dá pra escalar.",
+     "src_inicio": 1554.8,
+     "src_fim": 1559.5,
+     "en": "There is a giant transmission tower in the fields north of Hamlet that you can climb."
+    },
+    {
+     "texto": "Mano, lá no topo tem um ninho cheio de ovos coloridos de verdade.",
+     "src_inicio": 1561.0,
+     "src_fim": 1567.6,
+     "en": "Bro, right at the top there is a nest full of actual colored eggs."
+    },
+    {
+     "texto": "Se você pegar e jogar um ovo, rola uma cutscene bizarra com um motorista aleatório.",
+     "src_inicio": 1571.6,
+     "src_fim": 1577.7,
+     "en": "If you grab and throw an egg, a bizarre cutscene triggers with a random driver."
+    },
+    {
+     "texto": "Mas calma, tem mais, porque a zoeira com a própria empresa entra em ação.",
+     "src_inicio": 1611.2,
+     "src_fim": 1621.0,
+     "en": "But wait, there is more, because the joke with the company itself kicks in."
+    },
+    {
+     "texto": "No capítulo três, a câmera foca num personagem chamado Little Sam.",
+     "src_inicio": 1621.0,
+     "src_fim": 1625.7,
+     "en": "In chapter three, the camera focuses on a character named Little Sam."
+    },
+    {
+     "texto": "Tipo, se liga no logo da Rockstar na camisa dele, indicando que é o próprio Sam Houser.",
+     "src_inicio": 1625.7,
+     "src_fim": 1629.5,
+     "en": "Like, look at the Rockstar logo on his shirt, indicating it is Sam Houser himself."
+    },
+    {
+     "texto": "Ele virou um zelador esquisito que todo mundo zoa, mostrando que eles tiram sarro de si mesmos.",
+     "src_inicio": 1642.3,
+     "src_fim": 1646.8,
+     "en": "He became a weird janitor everyone makes fun of, showing they poke fun at themselves."
+    },
+    {
+     "texto": "E para fechar, existe uma missão secreta de conspiração que começa num monumento em downtown Vice City.",
+     "src_inicio": 1651.5,
+     "src_fim": 1660.3,
+     "en": "And to wrap up, there is a secret conspiracy mission starting at a monument in downtown Vice City."
+    },
+    {
+     "texto": "Um maluco fala que foi o perseguidor do presidente Russo no universo do jogo.",
+     "src_inicio": 1660.3,
+     "src_fim": 1667.0,
+     "en": "A crazy guy says he was the stalker of the Russian president in the game universe."
+    },
+    {
+     "texto": "Investigando o apartamento dele, você acha pistas que levam a bunkers secretos do governo.",
+     "src_inicio": 1670.0,
+     "src_fim": 1677.0,
+     "en": "Investigating his apartment, you find clues leading to secret government bunkers."
+    },
+    {
+     "texto": "No fim dessa jornada louca, você garante armas únicas e o retorno do clássico tanque Rhino.",
+     "src_inicio": 1677.0,
+     "src_fim": 1683.6,
+     "en": "At the end of this crazy journey, you secure unique weapons and the return of the classic Rhino tank."
+    },
+    {
+     "texto": "O tanque é uma verdadeira máquina imparável e fica liberado para você pegar no bunker sempre que quiser.",
+     "src_inicio": 1694.2,
+     "src_fim": 1703.5,
+     "en": "The tank is a true unstoppable machine and gets unlocked for you to grab at the bunker whenever you want."
+    }
+   ]
+  }
+ ]
+}
