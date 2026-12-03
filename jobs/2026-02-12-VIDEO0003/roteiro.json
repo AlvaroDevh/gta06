@@ -1,0 +1,755 @@
+{
+ "titulo_original": "50 INSANE Details In GTA 6",
+ "canal": "T5G",
+ "url": "//www.youtube.com/watch?v=jdaixJMV7L8",
+ "titulo_serie": "50 INSANE Details In GTA 6",
+ "hashtags_gerais": [
+  "gta6",
+  "gtavi",
+  "curiosidades",
+  "gamerbr",
+  "jogos"
+ ],
+ "config": {
+  "seguranca": "familia"
+ },
+ "partes": [
+  {
+   "id": "01",
+   "titulo": "GTA 6 Detalhes Absurdos e NPCs Inteligentes",
+   "titulos_alternativos": [
+    "Por que os NPCs de GTA 6 lembram de você?",
+    "3 detalhes bizarros dos NPCs em GTA 6"
+   ],
+   "gancho_tela": "NPCS DE GTA 6 LEMBRAM DE TUDO",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra os detalhes mais bizarros e reações dos NPCs em GTA 6.\nO nível de interação com o mundo aberto está surreal.\nQual detalhe você quer testar primeiro? Comenta aí.",
+   "hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#jogos",
+    "#playstation",
+    "#xbox"
+   ],
+   "palavras_chave": [
+    "gta 6 detalhes",
+    "npcs gta 6",
+    "interacao npcs gta 6",
+    "segredos gta 6",
+    "mundo aberto gta 6"
+   ],
+   "comentario_fixado": "Qual desses detalhes dos NPCs te impressionou mais? Comenta aí",
+   "titulo_en": "GTA 6 Insane NPC Details You Need to Know",
+   "descricao_en": "Check out these crazy NPC details and reactions in GTA 6.\nThe open world immersion is on another level.\nWhich detail are you most hyped to try?",
+   "thumb": {
+    "frame_s": 128.0,
+    "texto": "NPCs LEMBRAM DE VOCÊ",
+    "destaque": "LEMBRAM",
+    "elemento": "Close em um NPC olhando desconfiado com expressão séria",
+    "seta": "Aponta direto para o rosto do NPC",
+    "emocao": "surpresa",
+    "alternativas": [
+     "DETALHES BIZARROS NO GTA 6",
+     "ELES LEMBRAM DE TUDO"
+    ],
+    "prompt_en": "Close up of a highly detailed realistic NPC in GTA 6 looking suspiciously at the camera, vibrant YouTube thumbnail style, high contrast, bold white text with black outline and yellow highlight on LEMBRAM, red arrow pointing at the NPC face, cinematic lighting, 4k"
+   },
+   "falas": [
+    {
+     "texto": "Se liga nesses detalhes bizarros de GTA 6 que a Rockstar colocou no jogo mano.",
+     "src_inicio": 0.0,
+     "src_fim": 4.3,
+     "en": "Check out these crazy GTA 6 details that Rockstar put in the game, bro."
+    },
+    {
+     "texto": "Se você demorar pra tomar banho no esconderijo, a Lucia vai reclamar do seu cheiro.",
+     "src_inicio": 4.3,
+     "src_fim": 9.0,
+     "en": "If you take too long to shower in the hideout, Lucia is going to complain about your smell."
+    },
+    {
+     "texto": "Pilotar aeronaves tá bem mais suave, mas voar direto nas nuvens traz turbulência e chuva forte.",
+     "src_inicio": 13.0,
+     "src_fim": 25.7,
+     "en": "Flying aircraft is much smoother, but flying straight into clouds brings turbulence and heavy rain."
+    },
+    {
+     "texto": "Cuidado pra não jogar basquete em cima do seu carro caro, porque a física é realista demais.",
+     "src_inicio": 25.7,
+     "src_fim": 39.5,
+     "en": "Be careful not to play basketball on top of your expensive car, because the physics are way too realistic."
+    },
+    {
+     "texto": "A famosa zoeira de colocar pessoas nos trilhos do trem continua firme e forte no GTA 6.",
+     "src_inicio": 39.5,
+     "src_fim": 51.7,
+     "en": "The famous joke of putting people on the train tracks is still going strong in GTA 6."
+    },
+    {
+     "texto": "Assim como na vida real, as lixeiras precisam ficar trancadas para os ursos não invadirem.",
+     "src_inicio": 52.7,
+     "src_fim": 63.8,
+     "en": "Just like in real life, trash cans need to be locked so bears don't break in."
+    },
+    {
+     "texto": "A Rockstar caprichou tanto que até mostrou o motivo exato pra você manter tudo trancado.",
+     "src_inicio": 63.8,
+     "src_fim": 75.1,
+     "en": "Rockstar went all out and even showed the exact reason why you should keep everything locked."
+    },
+    {
+     "texto": "Se você atirar nas cintas de carga dos caminhões na estrada, as caixas caem do veículo.",
+     "src_inicio": 75.1,
+     "src_fim": 97.5,
+     "en": "If you shoot the cargo straps on trucks on the road, the boxes fall off the vehicle."
+    },
+    {
+     "texto": "O nível de detalhe é absurdo e os NPCs conversam o tempo todo pela cidade.",
+     "src_inicio": 97.5,
+     "src_fim": 103.9,
+     "en": "The level of detail is insane and NPCs talk all the time around the city."
+    },
+    {
+     "texto": "Mas fica esperto, porque ficar escutando conversas alheias por muito tempo pode te trazer problemas.",
+     "src_inicio": 106.4,
+     "src_fim": 113.3,
+     "en": "But watch out, because eavesdropping on other people's conversations for too long can get you into trouble."
+    },
+    {
+     "texto": "Os NPCs vão perceber que você tá sendo estranho e podem espalhar a fofoca.",
+     "src_inicio": 113.3,
+     "src_fim": 120.8,
+     "en": "The NPCs will notice you're being weird and might spread the gossip."
+    },
+    {
+     "texto": "Se insistir na brincadeira, a situação vai ficar bem feia rapidinho.",
+     "src_inicio": 120.8,
+     "src_fim": 128.0,
+     "en": "If you keep messing around, the situation is going to get really ugly real fast."
+    },
+    {
+     "texto": "O mais insano é que se você voltar dias depois, eles ainda vão lembrar de você.",
+     "src_inicio": 128.0,
+     "src_fim": 141.6,
+     "en": "The craziest part is that if you come back days later, they will still remember you."
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "titulo": "GTA 6 Segredos Absurdos do Mapa e Pedágios",
+   "titulos_alternativos": [
+    "Sabia que tem pedágio no GTA 6?",
+    "5 segredos insanos do mapa do GTA 6"
+   ],
+   "gancho_tela": "PEDAGIOS E SEGREDOS DO GTA 6",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra os detalhes escondidos e pedágios realistas do mapa de GTA 6.\nUm mergulho nas rotinas e segredos que a Rockstar preparou.\nQual segredo do mapa você quer testar primeiro?",
+   "hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#rockstargames",
+    "#gaming",
+    "#segredos"
+   ],
+   "palavras_chave": [
+    "gta 6 pedagios",
+    "gta 6 segredos do mapa",
+    "gta 6 rotinas",
+    "gta 6 detalhes",
+    "gta 6 mundo aberto"
+   ],
+   "comentario_fixado": "Você vai pagar os pedágios ou passar direto? Comenta aí!",
+   "titulo_en": "GTA 6 Insane Map Secrets and Tolls",
+   "descricao_en": "Discover hidden details and realistic tolls on the GTA 6 map.\nA deep dive into the routines prepared by Rockstar.\nWhich map secret do you want to test first?",
+   "thumb": {
+    "frame_s": 163.4,
+    "texto": "SEGREDOS DO MAPA",
+    "destaque": "MAPA",
+    "elemento": "Personagem saindo para o serviço comunitário",
+    "seta": "Aponta para o detalhe da rotina",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "PEDAGIOS REAIS",
+     "ROTINAS INCRIVEIS"
+    ],
+    "prompt_en": "YouTube gaming thumbnail style, high contrast, vibrant colors, close up of character morning routine in GTA 6 style, big white text with black outline and yellow highlight 'SEGREDOS DO MAPA', red arrow pointing at details, yellow border"
+   },
+   "falas": [
+    {
+     "texto": "Se liga nesses detalhes insanos sobre os pedágios e segredos do mapa de GTA 6 que você precisa saber.",
+     "src_inicio": 141.6,
+     "src_fim": 145.0,
+     "en": "Check out these insane details about tolls and map secrets in GTA 6 that you need to know."
+    },
+    {
+     "texto": "O jogo trouxe os famosos pedágios da Flórida para o mapa, mano, e isso muda o gameplay.",
+     "src_inicio": 145.0,
+     "src_fim": 148.2,
+     "en": "The game brought famous Florida tolls to the map, bro, and this changes the gameplay."
+    },
+    {
+     "texto": "Você precisa pagar cinco dólares ao passar por eles, igualzinho na vida real, simples assim.",
+     "src_inicio": 148.2,
+     "src_fim": 155.0,
+     "en": "You need to pay five dollars to pass through them, just like in real life, simple as that."
+    },
+    {
+     "texto": "Mas calma, tem mais, porque se você estiver numa missão, a passagem é totalmente de graça.",
+     "src_inicio": 155.05,
+     "src_fim": 163.4,
+     "en": "But wait, there is more, because if you are on a mission, the passage is totally free."
+    },
+    {
+     "texto": "Olha só essa bizarrice, no capítulo um a Lucia sai para o serviço comunitário às oito da manhã.",
+     "src_inicio": 163.4,
+     "src_fim": 170.6,
+     "en": "Check out this weird detail, in chapter one Lucia goes out for community service at eight in the morning."
+    },
+    {
+     "texto": "Se você seguir ela, vai ver que a Rockstar animou toda a rotina matinal da personagem.",
+     "src_inicio": 170.6,
+     "src_fim": 188.7,
+     "en": "If you follow her, you will see that Rockstar animated the whole morning routine of the character."
+    },
+    {
+     "texto": "A direção noturna tá linda demais graças à iluminação ultra realista do jogo.",
+     "src_inicio": 188.7,
+     "src_fim": 197.2,
+     "en": "Night driving looks way too good thanks to the ultra realistic lighting of the game."
+    },
+    {
+     "texto": "Os carros acendem o farol alto sozinhos e abaixam a luz quando vem alguém na direção oposta.",
+     "src_inicio": 197.2,
+     "src_fim": 207.3,
+     "en": "Cars turn on the high beams by themselves and dim the lights when someone comes from the opposite direction."
+    },
+    {
+     "texto": "Num parque de diversões abandonado no mapa, existem detalhes bem tristes e pesados espalhados.",
+     "src_inicio": 207.3,
+     "src_fim": 216.2,
+     "en": "In an abandoned amusement park on the map, there are some sad and heavy details spread around."
+    },
+    {
+     "texto": "Mensagens contam histórias trágicas de pessoas que perderam a vida em brinquedos com defeito.",
+     "src_inicio": 216.2,
+     "src_fim": 229.3,
+     "en": "Messages tell tragic stories of people who lost their lives on defective rides."
+    },
+    {
+     "texto": "Agora vem a parte boa, se liga nesse cachorro que fica te seguindo por todo lado no mapa.",
+     "src_inicio": 229.3,
+     "src_fim": 235.0,
+     "en": "Now comes the good part, check out this dog that follows you everywhere on the map."
+    },
+    {
+     "texto": "Tipo aquele do GTA cinco, ele parece estar esperando o dono voltar, o que é bem tocante.",
+     "src_inicio": 235.0,
+     "src_fim": 243.4,
+     "en": "Just like that one from GTA five, it looks like it is waiting for the owner to return, which is quite touching."
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "titulo": "GTA 6 Tem Física Realista de Veículos e Combate",
+   "titulos_alternativos": [
+    "Como funciona a física realista de veículos em GTA 6?",
+    "3 detalhes insanos sobre combate e carros em GTA 6"
+   ],
+   "gancho_tela": "FÍSICA REALISTA EM GTA 6",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra como a física de carros e combate em GTA 6 vai mudar tudo no jogo.\nAprenda detalhes incríveis sobre a movimentação dos personagens e veículos.\nQual carro você quer testar primeiro no lançamento?",
+   "hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#jogos",
+    "#gamerbrasil",
+    "#playstation"
+   ],
+   "palavras_chave": [
+    "gta 6 fisica",
+    "combate gta 6",
+    "carros gta 6",
+    "detalhes gta 6",
+    "jogabilidade gta"
+   ],
+   "comentario_fixado": "Qual detalhe de veículo você mais quer testar no jogo?",
+   "titulo_en": "GTA 6 Realistic Vehicle Physics and Combat",
+   "descricao_en": "Check out the insane vehicle and combat physics details in GTA 6.\nLearn about realistic driving, crashes, and tactical animations.\nWhich vehicle will you drive first?",
+   "thumb": {
+    "frame_s": 249.8,
+    "texto": "FÍSICA REALISTA",
+    "destaque": "REALISTA",
+    "elemento": "Jason fazendo recarga tática com arma longa",
+    "seta": "Aponta para o personagem",
+    "emocao": "surpresa",
+    "alternativas": [
+     "CARROS BIZARROS",
+     "DETALHES INSANOS"
+    ],
+    "prompt_en": "YouTube thumbnail style, GTA 6 tactical reload, realistic character animation, vibrant colors, high contrast, white bold text with black outline and yellow highlight, red arrow pointing at the character, yellow border"
+   },
+   "falas": [
+    {
+     "texto": "Se liga na postura do Jason com uma arma longa, o passado militar dele brilha demais.",
+     "src_inicio": 245.3,
+     "src_fim": 249.8,
+     "en": "Look at Jason's posture with a long gun, his military past really shines through."
+    },
+    {
+     "texto": "O maluco faz recarga tática guardando o pente certinho se ainda tiver bala, mano.",
+     "src_inicio": 249.8,
+     "src_fim": 258.9,
+     "en": "The guy does a tactical reload keeping the magazine if there are still bullets."
+    },
+    {
+     "texto": "Se estacionar colado num obstáculo, a Rockstar meteu animação nova pra entrar no possante.",
+     "src_inicio": 266.2,
+     "src_fim": 288.7,
+     "en": "If you park right next to an obstacle, Rockstar added a new animation to get in."
+    },
+    {
+     "texto": "Bater de carro deixa marcas leves, mas cair de moto é bizarro de real, caramba.",
+     "src_inicio": 288.7,
+     "src_fim": 310.5,
+     "en": "Car crashes leave minor marks, but falling off a motorcycle is crazily realistic."
+    },
+    {
+     "texto": "Achou um QR code na rua e escaneou? O governo apreendeu o site, mano.",
+     "src_inicio": 316.1,
+     "src_fim": 330.1,
+     "en": "Found a QR code on the street and scanned it? The government seized the site."
+    },
+    {
+     "texto": "Encalhou o barco na praia? Dá pra empurrar de volta, mas é pesadão.",
+     "src_inicio": 330.1,
+     "src_fim": 350.0,
+     "en": "Stranded the boat on the beach? You can push it back, but it is heavy."
+    },
+    {
+     "texto": "No caiaque é mais leve e você nem precisa sair de dentro da água.",
+     "src_inicio": 350.0,
+     "src_fim": 359.6,
+     "en": "In the kayak it is lighter and you do not even need to get out."
+    },
+    {
+     "texto": "Além de poder fazer carinho nos cães, tem gatos nas lojas de conveniência.",
+     "src_inicio": 359.6,
+     "src_fim": 370.0,
+     "en": "Besides petting dogs, there are cats in the convenience stores."
+    },
+    {
+     "texto": "Cuidado ao xingar alguém na rua porque o cãozinho deles te ataca, mano.",
+     "src_inicio": 370.0,
+     "src_fim": 380.7,
+     "en": "Be careful yelling at someone on the street because their little dog will attack you."
+    },
+    {
+     "texto": "As máquinas de construção funcionam de verdade e os guindastes pegam carros.",
+     "src_inicio": 380.7,
+     "src_fim": 402.4,
+     "en": "Construction machines actually work and cranes pick up cars."
+    },
+    {
+     "texto": "Os caminhões têm física real e as escavadeiras fazem coisas absurdas no mapa.",
+     "src_inicio": 402.4,
+     "src_fim": 415.1,
+     "en": "Trucks have real physics and excavators do absurd things on the map."
+    },
+    {
+     "texto": "Acelerar muito o pneu faz ele explodir por superaquecimento, simples assim.",
+     "src_inicio": 415.1,
+     "src_fim": 426.0,
+     "en": "Revving the tire too much makes it explode from overheating, simple as that."
+    },
+    {
+     "texto": "As pontes da cidade levantam de verdade para passar barcos, mó chato pra dirigir.",
+     "src_inicio": 436.8,
+     "src_fim": 446.2,
+     "en": "City bridges actually raise for boats to pass, super annoying for driving."
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "titulo": "GTA 6 Tem Primeira Pessoa e Ônibus Funcional",
+   "titulos_alternativos": [
+    "Como Funciona a Primeira Pessoa e o Ônibus no GTA 6?",
+    "5 Segredos da Primeira Pessoa e do Oceano no GTA 6"
+   ],
+   "gancho_tela": "PRIMEIRA PESSOA E OCEANO NO GTA 6",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra os detalhes da primeira pessoa e do transporte no GTA 6.\nUm mergulho nos segredos e na imersão do mapa.\nQual detalhe você vai testar primeiro?",
+   "hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#jogos",
+    "#gamerbr",
+    "#playstation"
+   ],
+   "palavras_chave": [
+    "gta 6 primeira pessoa",
+    "gta 6 oceano",
+    "gta 6 onibus",
+    "gta 6 segredos",
+    "gtavi mapa"
+   ],
+   "comentario_fixado": "Você vai andar de ônibus ou prefere roubar um carro no GTA 6?",
+   "titulo_en": "GTA 6 First Person and Working Bus System",
+   "descricao_en": "Check out the first person mode and public transit in GTA 6.\nExplore the ocean secrets and immersive world details.\nWhat feature are you testing first?",
+   "thumb": {
+    "frame_s": 450.0,
+    "texto": "PRIMEIRA PESSOA REAL",
+    "destaque": "REAL",
+    "elemento": "Personagem jogando em primeira pessoa com o oceano ao fundo",
+    "seta": "Aponta para o modo primeira pessoa na tela",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "ONIBUS FUNCIONAL NO GTA",
+     "SEGREDO DO OCEANO GTA 6"
+    ],
+    "prompt_en": "YouTube thumbnail style, vibrant colors, first person view in GTA 6 with deep ocean, big bold white text with black outline and yellow highlight REAL, red arrow pointing at the gameplay, high contrast, 4k"
+   },
+   "falas": [
+    {
+     "texto": "Mano, a Rockstar meteu um modo primeira pessoa totalmente jogável e funcional no GTA 6.",
+     "src_inicio": 446.2,
+     "src_fim": 458.6,
+     "en": "Bro, Rockstar put a fully playable and functional first-person mode in GTA 6."
+    },
+    {
+     "texto": "Se liga nesse truque para travar a câmera e curtir todo o mapa assim.",
+     "src_inicio": 465.1,
+     "src_fim": 476.1,
+     "en": "Check out this trick to lock the camera and enjoy the whole map like this."
+    },
+    {
+     "texto": "Até o fundo do oceano está absurdo de detalhado e cheio de segredos escondidos.",
+     "src_inicio": 483.9,
+     "src_fim": 491.7,
+     "en": "Even the ocean floor is insanely detailed and full of hidden secrets."
+    },
+    {
+     "texto": "Indo de barco perto da cidade, você consegue mergulhar e achar um naufrágio bizarro.",
+     "src_inicio": 491.7,
+     "src_fim": 499.8,
+     "en": "Taking a boat near the city, you can dive and find a bizarre shipwreck."
+    },
+    {
+     "texto": "O mais louco é que esse navio foi totalmente engolido por um polvo gigante.",
+     "src_inicio": 499.8,
+     "src_fim": 508.9,
+     "en": "The craziest part is that this ship was completely swallowed by a giant octopus."
+    },
+    {
+     "texto": "Agora vem a parte boa, se um cachorro bravo te perseguir, nem precisa apelar, mano.",
+     "src_inicio": 508.9,
+     "src_fim": 514.2,
+     "en": "Now comes the good part, if an aggressive dog chases you, you don't even need to fight, bro."
+    },
+    {
+     "texto": "Basta disparar perto dele que o som do tiro já espanta o animal na hora.",
+     "src_inicio": 514.2,
+     "src_fim": 517.3,
+     "en": "Just shoot near it and the sound of the shot will scare the animal away instantly."
+    },
+    {
+     "texto": "Isso também funciona com os jacarés para limpar a área rapidinho.",
+     "src_inicio": 519.1,
+     "src_fim": 530.8,
+     "en": "This also works with alligators to clear the area real quick."
+    },
+    {
+     "texto": "Mas se quiser usar os bichos a seu favor, pega os corpos e joga no rio pros jacarés.",
+     "src_inicio": 530.8,
+     "src_fim": 542.8,
+     "en": "But if you want to use the beasts to your advantage, grab bodies and throw them in the river for the gators."
+    },
+    {
+     "texto": "Se o ícone da câmera de segurança estiver limpo, dá para apagar sua identidade ali.",
+     "src_inicio": 542.8,
+     "src_fim": 551.6,
+     "en": "If the security camera icon is clean, you can erase your identity right there."
+    },
+    {
+     "texto": "Se tiver uma nuvem atrás, nem perde tempo porque os dados estão salvos em outro lugar.",
+     "src_inicio": 551.6,
+     "src_fim": 560.0,
+     "en": "If there is a cloud behind it, don't even waste time because the data is saved elsewhere."
+    },
+    {
+     "texto": "E aqui está o pulo do gato, você pode ir até um ponto de ônibus e esperar a condução chegar.",
+     "src_inicio": 560.0,
+     "src_fim": 573.1,
+     "en": "And here is the kicker, you can go to a bus stop and wait for the ride to arrive."
+    },
+    {
+     "texto": "Simples assim, dá para entrar no busão, curtir a viagem e descer onde quiser.",
+     "src_inicio": 573.1,
+     "src_fim": 582.3,
+     "en": "Simple as that, you can hop on the bus, enjoy the trip and get off wherever you want."
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "titulo": "GTA 6: Detalhes absurdos de animais e trânsito",
+   "titulos_alternativos": [
+    "Você viu esses detalhes escondidos no GTA 6?",
+    "3 segredos insanos sobre animais e trânsito no GTA 6"
+   ],
+   "gancho_tela": "ANIMAIS E TRÂNSITO BIZARROS NO GTA 6",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra os detalhes mais insanos de animais e trânsito no GTA 6.\nVeja como o mundo reage de forma realista às suas ações.\nQual detalhe você achou mais absurdo? Comenta aí.",
+   "hashtags": [
+    "#gta6",
+    "#gtav",
+    "#gaming",
+    "#curiosidades"
+   ],
+   "palavras_chave": [
+    "gta 6 animais",
+    "gta 6 trânsito",
+    "gta 6 detalhes",
+    "gta 6 segredos",
+    "gameplay gta 6"
+   ],
+   "comentario_fixado": "Qual desses detalhes você quer testar primeiro no jogo?",
+   "titulo_en": "GTA 6 Crazy Animal And Traffic Details",
+   "descricao_en": "Discover the most insane animal and traffic details in GTA 6.\nSee how the world realistically reacts to your actions.\nWhich detail surprised you the most? Let us know.",
+   "thumb": {
+    "frame_s": 591.0,
+    "texto": "DETALHES INSANOS NO GTA 6",
+    "destaque": "INSANOS",
+    "elemento": "Cobra protegendo filhotes embaixo da escada",
+    "seta": "Apontando para a cobra",
+    "emocao": "surpresa",
+    "alternativas": [
+     "ANIMAIS BIZARROS NO GTA 6",
+     "TRÂNSITO REALISTA NO GTA 6"
+    ],
+    "prompt_en": "YouTube thumbnail style, GTA 6 gameplay scene, a snake hiding under stairs protecting little ones, vibrant colors, high contrast, big bold white text with black outline and yellow highlight 'INSANOS', red arrow pointing at the subject, yellow border, photorealistic, 4k."
+   },
+   "falas": [
+    {
+     "texto": "Olha só esse detalhe absurdo dos animais no GTA 6, mano.",
+     "src_inicio": 582.3,
+     "src_fim": 591.0,
+     "en": "Check out this absurd animal detail in GTA 6, bro."
+    },
+    {
+     "texto": "Voltando no esconderijo do Jason, a cobrinha de estimação ainda tá lá embaixo protegendo os filhotes.",
+     "src_inicio": 591.0,
+     "src_fim": 594.8,
+     "en": "Going back to Jason's hideout, the pet snake is still down there protecting its newborns."
+    },
+    {
+     "texto": "Tipo, é um nível de imersão bizarro que a Rockstar colocou no mapa, simples assim.",
+     "src_inicio": 594.8,
+     "src_fim": 604.5,
+     "en": "Like, it is a bizarre level of immersion Rockstar put on the map, as simple as that."
+    },
+    {
+     "texto": "E se bobear, explorando o mundo você acha até uma influenciadora sendo engolida por uma cobra.",
+     "src_inicio": 604.5,
+     "src_fim": 611.3,
+     "en": "And if you look around, exploring the world you might even find an influencer being swallowed by a snake."
+    },
+    {
+     "texto": "O celular dela fica no chão gravando tudo, um detalhe bem pesado e realista na minha visão.",
+     "src_inicio": 611.3,
+     "src_fim": 624.6,
+     "en": "Her cell phone stays on the ground recording everything, a heavy and realistic detail in my view."
+    },
+    {
+     "texto": "Olhando pro céu, dá para ver aviões e helicópteros deixando rastro realista nas nuvens.",
+     "src_inicio": 628.1,
+     "src_fim": 634.0,
+     "en": "Looking up at the sky, you can see planes and helicopters leaving realistic trails in the clouds."
+    },
+    {
+     "texto": "Para recuperar energia rapidinho, o jogo finalmente adicionou drive-thrus funcionais, bora ver como funciona.",
+     "src_inicio": 634.0,
+     "src_fim": 644.0,
+     "en": "To recover energy quickly, the game finally added functional drive-thrus, let's see how it works."
+    },
+    {
+     "texto": "É só pedir no alto-falante, passar na janela e pegar seu refri de boa.",
+     "src_inicio": 644.0,
+     "src_fim": 652.4,
+     "en": "Just order at the speaker, drive by the window and grab your soda easily."
+    },
+    {
+     "texto": "Agora se liga nesse detalhe absurdo do trânsito reativo que muda tudo.",
+     "src_inicio": 652.4,
+     "src_fim": 662.5,
+     "en": "Now check out this absurd reactive traffic detail that changes everything."
+    },
+    {
+     "texto": "Se você fechar alguém na rua, o motorista pode piscar o farol para te dar passagem.",
+     "src_inicio": 662.5,
+     "src_fim": 668.6,
+     "en": "If you cut someone off on the street, the driver might flash their lights to let you pass."
+    },
+    {
+     "texto": "Durante os assaltos, o Jason aponta a arma para o alto para não acertar a Lúcia, muito inteligente.",
+     "src_inicio": 677.6,
+     "src_fim": 683.2,
+     "en": "During robberies, Jason points his gun up so he does not hit Lucia, very smart."
+    },
+    {
+     "texto": "Depois de uma briga feia, você pode ver seu personagem arrumando o cabelo de volta, comenta aí qual você testaria.",
+     "src_inicio": 683.2,
+     "src_fim": 692.4,
+     "en": "After a bad fight, you can see your character fixing their hair back, comment which one you would test."
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "titulo": "GTA 6 Detalhes Secretos de Imersão e Física",
+   "titulos_alternativos": [
+    "Você Viu Esses 10 Detalhes Escondidos em GTA 6?",
+    "O Nível de Detalhes em GTA 6 É Absurdo"
+   ],
+   "gancho_tela": "DETALHES ABSURDOS EM GTA 6",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra os detalhes mais insanos de imersão e física no GTA 6.\nVeja como o mundo reage a cada detalhe do jogador.\nQual detalhe você mais quer testar no jogo?",
+   "hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#gamerbrasil",
+    "#curiosidadesgames",
+    "#playstation5"
+   ],
+   "palavras_chave": [
+    "gta 6 detalhes",
+    "gta 6 imersao",
+    "fisica gta 6",
+    "segredos gta 6",
+    "gameplay gta 6"
+   ],
+   "comentario_fixado": "Qual desses detalhes você achou mais impressionante? Comenta aí!",
+   "titulo_en": "GTA 6 Insane Immersion and Physics Details",
+   "descricao_en": "Check out the most insane immersion and physics details in GTA 6.\nSee how the game world reacts to every tiny action.\nWhich detail are you most excited to test?",
+   "thumb": {
+    "frame_s": 738.1,
+    "texto": "DETALHES SURPREENDENTES",
+    "destaque": "SURPREENDENTES",
+    "elemento": "Interior de carro detalhado com retrovisor e porta-malas aberto",
+    "seta": "Apontando para o porta-malas do carro",
+    "emocao": "surpresa",
+    "alternativas": [
+     "FÍSICA REALISTA",
+     "GRAVADOS NO MAPA"
+    ],
+    "prompt_en": "YouTube thumbnail for GTA 6 details, ultra realistic game graphics, close up on car interior with open trunk and mirrors, high contrast, vibrant lighting, professional cinematic look, bold white text SURPREENDENTES with yellow highlight, red arrow pointing at the car detail, yellow border frame"
+   },
+   "falas": [
+    {
+     "texto": "Se liga nesses detalhes bizarros de imersão que a Rockstar colocou no GTA 6.",
+     "src_inicio": 692.4,
+     "src_fim": 703.2,
+     "en": "Check out these wild immersion details Rockstar put in GTA 6."
+    },
+    {
+     "texto": "Andando pelo mapa, mano, você vai achar até animais atropelados pelas ruas.",
+     "src_inicio": 692.4,
+     "src_fim": 703.2,
+     "en": "Walking around the map, bro, you will even find roadkill on the streets."
+    },
+    {
+     "texto": "O jogo zoa marcas reais, tipo uma loja de roupas com imitações de Crocs.",
+     "src_inicio": 703.2,
+     "src_fim": 710.0,
+     "en": "The game pokes fun at real brands, like a clothing store with Crocs knockoffs."
+    },
+    {
+     "texto": "Até caixas de móveis estilo IKEA aparecem com o nome trocado para Crapia.",
+     "src_inicio": 710.0,
+     "src_fim": 715.2,
+     "en": "Even IKEA-style furniture boxes show up with the name changed to Crapia."
+    },
+    {
+     "texto": "E se roubar um carro, cuidado para não ter nenhum pet de pelúcia no banco de trás.",
+     "src_inicio": 715.2,
+     "src_fim": 723.6,
+     "en": "And if you steal a car, watch out so you don't crush any plush pets in the back seat."
+    },
+    {
+     "texto": "Mas calma, que o controle dos veículos tá absurdo de realista agora.",
+     "src_inicio": 723.6,
+     "src_fim": 738.1,
+     "en": "But wait, vehicle controls are absurdly realistic now."
+    },
+    {
+     "texto": "Dá para mexer nos retrovisores e abrir o porta-malas do jeito que você quiser.",
+     "src_inicio": 723.6,
+     "src_fim": 738.1,
+     "en": "You can adjust the mirrors and open the trunk however you want."
+    },
+    {
+     "texto": "Olha só isso: quando você atira num pneu, ele não explode do nada, ele murcha em tempo real.",
+     "src_inicio": 738.1,
+     "src_fim": 747.2,
+     "en": "Look at this: when you shoot a tire, it doesn't just pop, it deflates in real time."
+    },
+    {
+     "texto": "Até uma simples bola de pilates reage de verdade quando você atira nela.",
+     "src_inicio": 747.2,
+     "src_fim": 752.8,
+     "en": "Even a simple pilates ball reacts for real when you shoot it."
+    },
+    {
+     "texto": "E na água, as boias afundam de verdade com o peso do seu personagem.",
+     "src_inicio": 752.8,
+     "src_fim": 766.0,
+     "en": "And in the water, buoys actually sink with the weight of your character."
+    },
+    {
+     "texto": "Bebendo algo no jogo, dá até para ver o líquido descendo com cada gole.",
+     "src_inicio": 766.0,
+     "src_fim": 770.6,
+     "en": "Drinking something in the game, you can even see the liquid going down with every sip."
+    },
+    {
+     "texto": "Se você largar o controle, o jogo ativa uma câmera cinematográfica irada.",
+     "src_inicio": 770.6,
+     "src_fim": 779.6,
+     "en": "If you put the controller down, the game activates an awesome cinematic camera."
+    },
+    {
+     "texto": "Agora dá para segurar dois itens ao mesmo tempo e trocar usando o direcional.",
+     "src_inicio": 779.6,
+     "src_fim": 788.4,
+     "en": "Now you can hold two items at the same time and switch using the D-pad."
+    },
+    {
+     "texto": "E jogando em casal, tem até um botão dedicado para dar beijo, simples assim.",
+     "src_inicio": 792.0,
+     "src_fim": 802.5,
+     "en": "And playing as a couple, there is even a dedicated button to kiss, simple as that."
+    },
+    {
+     "texto": "Na minha visão, esse nível de detalhe muda tudo na experiência de mundo aberto.",
+     "src_inicio": 792.0,
+     "src_fim": 802.5,
+     "en": "In my view, this level of detail changes everything in the open-world experience."
+    },
+    {
+     "texto": "Salva o vídeo pra lembrar e comenta qual detalhe você mais quer testar.",
+     "src_inicio": 792.0,
+     "src_fim": 802.5,
+     "en": "Save the video to remember and comment which detail you want to test most."
+    }
+   ]
+  }
+ ]
+}
