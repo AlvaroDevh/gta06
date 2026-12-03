@@ -1,0 +1,766 @@
+{
+ "titulo_original": "GTA 6: 20 Things We NEVER Expected to Do",
+ "canal": "gameranx",
+ "url": "https://www.youtube.com/watch?v=2TX-P0OVzV4",
+ "titulo_serie": "GTA 6: 20 Things We NEVER Expected to Do",
+ "hashtags_gerais": [
+  "gta6",
+  "gtavii",
+  "easteregg",
+  "gamesbr",
+  "curiosidades"
+ ],
+ "config": {
+  "seguranca": "familia"
+ },
+ "partes": [
+  {
+   "id": "01",
+   "titulo": "GTA 6: A Caçada Mortal na Ilha Hyde",
+   "titulos_alternativos": [
+    "GTA 6: Como Funciona a Caçada Humana?",
+    "GTA 6: 3 Segredos da Ilha Secreta"
+   ],
+   "gancho_tela": "CAÇADA MORTAL NA ILHA",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra os segredos mais bizarros da ilha secreta de GTA 6.\nUm desafio de sobrevivência insano que pouca gente conhece.\nQual o seu segredo favorito do jogo? Comenta aí.",
+   "hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#jogos",
+    "#curiosidades",
+    "#gamerbrasil"
+   ],
+   "palavras_chave": [
+    "gta 6 ilha hyde",
+    "segredos gta 6",
+    "caçada mortal gta 6",
+    "missao secreta gta 6"
+   ],
+   "comentario_fixado": "Você teria coragem de encarar essa ilha sozinho?",
+   "titulo_en": "GTA 6: The Deadly Hyde Island Hunt",
+   "descricao_en": "Discover the weirdest secrets of the secret island in GTA 6.\nAn insane survival challenge most players don't know about.\nWhat is your favorite game secret? Comment below.",
+   "thumb": {
+    "frame_s": 252.3,
+    "texto": "ILHA MORTAL GTA 6",
+    "destaque": "MORTAL",
+    "elemento": "Personagem acordando em um contêiner escuro",
+    "seta": "Aponte para a tela da TV com o homem misterioso",
+    "emocao": "suspense",
+    "alternativas": [
+     "CAÇADA HUMANA GTA 6",
+     "SEGREDO DA ILHA GTA 6"
+    ],
+    "prompt_en": "YouTube thumbnail style, high contrast, vibrant colors, close-up of a character waking up inside a dark shipping container looking at a mystery TV screen, bold white text with black outline and yellow highlight text MORTAL, red arrow pointing at the TV, yellow border, 4k"
+   },
+   "falas": [
+    {
+     "texto": "Mano, você consegue uma grana absurda caçando urso polar no jogo!",
+     "src_inicio": 203.9,
+     "src_fim": 210.4,
+     "en": "Bro, you can make crazy money hunting polar bears in the game!"
+    },
+    {
+     "texto": "Dá pra faturar até dezessete mil dólares com uma única eliminação, bizarro.",
+     "src_inicio": 206.5,
+     "src_fim": 213.3,
+     "en": "You can cash in up to seventeen thousand dollars with a single takedown, bizarre."
+    },
+    {
+     "texto": "Já na ilha Hyde, lá ao norte, tem um segredo bem sombrio esperando por você.",
+     "src_inicio": 229.6,
+     "src_fim": 241.9,
+     "en": "Over at Hyde Island, up north, there is a pretty dark secret waiting for you."
+    },
+    {
+     "texto": "Você tem que ir sozinho com o Jason ou a Lucia, se for junto nada acontece.",
+     "src_inicio": 243.8,
+     "src_fim": 252.3,
+     "en": "You gotta go alone with Jason or Lucia, if you go together nothing happens."
+    },
+    {
+     "texto": "Do nada você leva um dardo tranquilizante e acorda dentro de um contêiner.",
+     "src_inicio": 252.3,
+     "src_fim": 258.4,
+     "en": "Out of nowhere you take a tranquilizer dart and wake up inside a container."
+    },
+    {
+     "texto": "Um cara misterioso na TV avisa que vai te caçar igualzinho a um animal.",
+     "src_inicio": 258.4,
+     "src_fim": 266.5,
+     "en": "A mysterious guy on TV warns he is gonna hunt you just like an animal."
+    },
+    {
+     "texto": "Eles levam todos os seus itens e te dão só dez segundos de vantagem.",
+     "src_inicio": 282.7,
+     "src_fim": 288.4,
+     "en": "They take all your items and give you only ten seconds of head start."
+    },
+    {
+     "texto": "Um maluco blindado com visão noturna, rifle de precisão e cão de caça vem atrás de você.",
+     "src_inicio": 288.4,
+     "src_fim": 294.5,
+     "en": "An armored maniac with night vision, sniper rifle, and hunting dog comes after you."
+    },
+    {
+     "texto": "A ilha tem armas espalhadas, mas você só acha uma pistola com pouquíssima munição.",
+     "src_inicio": 296.3,
+     "src_fim": 305.9,
+     "en": "The island has weapons scattered around, but you only find a pistol with very little ammo."
+    },
+    {
+     "texto": "Ficar escondido no mesmo lugar faz explodir a coleira bomba no seu pescoço.",
+     "src_inicio": 316.2,
+     "src_fim": 322.6,
+     "en": "Staying hidden in the same spot makes the bomb collar on your neck explode."
+    },
+    {
+     "texto": "Se você for eliminado, não tem save automático e precisa voltar pra ilha do zero.",
+     "src_inicio": 325.3,
+     "src_fim": 331.2,
+     "en": "If you get eliminated, there is no auto-save and you gotta return to the island from scratch."
+    },
+    {
+     "texto": "Se tiver paciência e eliminar o cara, ganha o rifle tunado dele e muita grana.",
+     "src_inicio": 333.4,
+     "src_fim": 340.3,
+     "en": "If you are patient and take the guy down, you win his modded rifle and lots of cash."
+    },
+    {
+     "texto": "Outro detalhe é que você pode agarrar os inimigos a qualquer momento no combate corpo a corpo.",
+     "src_inicio": 348.7,
+     "src_fim": 370.7,
+     "en": "Another detail is you can grab enemies at any time in close quarters combat."
+    },
+    {
+     "texto": "Basta arrastar os caras por aí e usar o cenário pra eliminar eles, tipo afogar na água.",
+     "src_inicio": 377.9,
+     "src_fim": 388.8,
+     "en": "Just drag the guys around and use the environment to eliminate them, like drowning in water."
+    },
+    {
+     "texto": "Se você arrastar os inimigos perto dos carros, dá para usar o capô para eliminar geral.",
+     "src_inicio": 388.8,
+     "src_fim": 401.2,
+     "en": "If you drag enemies near cars, you can use the hood to take everyone down."
+    },
+    {
+     "texto": "Mano, você pode assaltar bancos bem antes do jogo liberar essa opção, tipo no capítulo um.",
+     "src_inicio": 404.1,
+     "src_fim": 451.7,
+     "en": "Bro, you can rob banks way before the game unlocks that option, like in chapter one."
+    },
+    {
+     "texto": "Só que cuidado, porque se o alarme disparar, a grana fica manchada e a polícia te acha fácil.",
+     "src_inicio": 461.1,
+     "src_fim": 477.8,
+     "en": "Just be careful, because if the alarm goes off, the cash gets stained and cops find you easily."
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "titulo": "GTA 6: O segredo dos manequins e a briga dos caçadores",
+   "titulos_alternativos": [
+    "GTA 6: Você já viu a briga dos caçadores no mapa?",
+    "GTA 6: 2 detalhes escondidos que ninguém reparou"
+   ],
+   "gancho_tela": "MANEQUINS BIZARROS E CAÇADORES EM GTA 6",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra o segredo dos manequins macabros e a briga maluca entre caçadores em GTA 6.\nUm detalhe escondido que mostra o nível de loucura do mundo aberto do jogo.\nQual outro evento aleatório você quer ver por aqui?",
+   "hashtags": [
+    "#gta6",
+    "#gtavicecity",
+    "#curiosidadesgames",
+    "#jogos"
+   ],
+   "palavras_chave": [
+    "gta 6 manequins",
+    "gta 6 briga caçadores",
+    "gta 6 segredos",
+    "gta 6 eventos aleatorios"
+   ],
+   "comentario_fixado": "Você teria paciência pra seguir esses caçadores no mapa? Comenta aí!",
+   "titulo_en": "GTA 6: Creepy Mannequins and Hunter Fights",
+   "descricao_en": "Check out this creepy mannequin secret and the crazy hunter fight in GTA 6.\nA wild random event showing the crazy world design of the new game.\nWhat other hidden details do you want to see?",
+   "thumb": {
+    "frame_s": 516.1,
+    "texto": "MANEQUIM ROBÔ SINISTRO",
+    "destaque": "ROBÔ",
+    "elemento": "Manequim com rosto robótico olhando pra câmera",
+    "seta": "Apontando para o rosto do manequim",
+    "emocao": "medo e surpresa",
+    "alternativas": [
+     "BRIGA DE CAÇADORES NO MAPA",
+     "SEGREDO MACABRO EM GTA 6"
+    ],
+    "prompt_en": "YouTube thumbnail style, creepy mannequin with robotic face looking at the player inside a shipping container, dramatic lighting, vibrant colors, high contrast, bold white text with black outline and yellow highlight on ROBÔ, red arrow pointing at the mannequin face, yellow border."
+   },
+   "falas": [
+    {
+     "texto": "Olha só que bizarro, numa missão em Port Vice City, tem um contêiner cheio de manequins.",
+     "src_inicio": 485.3,
+     "src_fim": 516.1,
+     "en": "Check out this weird thing, during a mission in Port Vice City, there is a container full of mannequins."
+    },
+    {
+     "texto": "Um deles tem um rosto robótico e ainda vira para te encarar, sinistro demais.",
+     "src_inicio": 516.1,
+     "src_fim": 524.1,
+     "en": "One of them has a robotic face and actually turns to stare at you, super creepy."
+    },
+    {
+     "texto": "No mato, você pode achar um caçador que sem querer atirou no amigo fantasiado de veado.",
+     "src_inicio": 526.1,
+     "src_fim": 551.4,
+     "en": "In the woods, you can find a hunter who accidentally shot his friend dressed as a deer."
+    },
+    {
+     "texto": "Bora levar eles pro hospital enquanto os dois continuam discutindo no banco de trás.",
+     "src_inicio": 559.3,
+     "src_fim": 566.0,
+     "en": "Let us take them to the hospital while the two keep arguing in the back seat."
+    },
+    {
+     "texto": "Se liga nessa viagem de carro onde dois caçadores começam a brigar no banco de trás.",
+     "src_inicio": 570.5,
+     "src_fim": 583.5,
+     "en": "Check out this car ride where two hunters start fighting in the back seat."
+    },
+    {
+     "texto": "Mano, a confusão escala tanto que o cara de roupa de cervo toma a arma e elimina o parceiro.",
+     "src_inicio": 588.1,
+     "src_fim": 598.8,
+     "en": "Bro, the fight escalates so much that the guy in the deer suit takes the gun and takes down his partner."
+    },
+    {
+     "texto": "Isso rola no automático enquanto você dirige, mas dá para perder tudo se você não focar a câmera.",
+     "src_inicio": 606.2,
+     "src_fim": 616.7,
+     "en": "This happens automatically while you drive, but you can miss it all if you do not focus the camera."
+    },
+    {
+     "texto": "Bora falar de guincho, que agora tem uma utilidade muito mais insana e lucrativa.",
+     "src_inicio": 625.0,
+     "src_fim": 642.4,
+     "en": "Let us talk about tow trucks, which now have a much more insane and profitable use."
+    },
+    {
+     "texto": "Você pode roubar um guincho, engatar num caixa eletrônico de parede e puxar com tudo.",
+     "src_inicio": 643.5,
+     "src_fim": 663.4,
+     "en": "You can steal a tow truck, hook it up to a wall ATM and pull it with everything."
+    },
+    {
+     "texto": "Depois é só arrastar a máquina na fuga para coletar a grana que cai na rua.",
+     "src_inicio": 665.5,
+     "src_fim": 679.8,
+     "en": "Then just drag the machine while escaping to collect the cash falling on the street."
+    },
+    {
+     "texto": "Usar o caixa eletrônico igual a uma bola de demolição na fuga é absurdo.",
+     "src_inicio": 679.8,
+     "src_fim": 706.5,
+     "en": "Using the ATM like a wrecking ball during the escape is absurd."
+    },
+    {
+     "texto": "Diferente dos jogos antigos, você não pode simplesmente jogar bola em qualquer NPC aleatório.",
+     "src_inicio": 709.1,
+     "src_fim": 720.5,
+     "en": "Unlike the older games, you cannot just throw a ball at any random NPC."
+    },
+    {
+     "texto": "Mas perto de Port Gellhorn, você acha um cara chamado Beef Slap com um carro quebrado.",
+     "src_inicio": 734.9,
+     "src_fim": 740.3,
+     "en": "Pero perto de Port Gellhorn, you find a guy named Beef Slap with a broken car."
+    },
+    {
+     "texto": "Ele vive uma treta com o ex-parceiro dele e você precisa ajudar numa disputa de arremesso.",
+     "src_inicio": 744.1,
+     "src_fim": 758.2,
+     "en": "He has beef with his ex-partner and you need to help in a throwing contest."
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "titulo": "GTA 6: Fantasmas, Zoológico e Roubo de Carro no Mapa",
+   "titulos_alternativos": [
+    "GTA 6 tem navio mal-assolado e zoológico secreto?",
+    "3 coisas insanas sobre o mapa de GTA 6"
+   ],
+   "gancho_tela": "FANTASMA E ZOOLÓGICO EM GTA 6",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra o navio mal-assolado, o zoológico de Vice City e o roubo de carro inédito em GTA 6.\nDetalhes direto do mundo aberto do jogo.\nQual desses segredos você vai testar primeiro?",
+   "hashtags": [
+    "#GTA6",
+    "#ViceCity",
+    "#GamersBrasil",
+    "#PlayStation5",
+    "#XboxSeriesX"
+   ],
+   "palavras_chave": [
+    "GTA 6 fantasma",
+    "zoológico GTA 6",
+    "roubo de carro GTA 6",
+    "mapa GTA 6",
+    "segredos GTA 6"
+   ],
+   "comentario_fixado": "Você teria coragem de explorar o navio mal-assolado à noite no jogo?",
+   "titulo_en": "GTA 6 Ghosts, Zoo and Car Stealing Secrets",
+   "descricao_en": "Discover the haunted ship, the Vice City zoo and the new car-jacking mechanic in GTA 6.\nExplore the open world secrets.\nWhich one will you check out first?",
+   "thumb": {
+    "frame_s": 842.3,
+    "texto": "ZOOLÓGICO SECRETO",
+    "destaque": "ZOOLÓGICO",
+    "elemento": "Entrada do zoológico de Vice City com Jason e Lucia",
+    "seta": "Apontando para a placa do zoológico",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "NAVIO FANTASMA",
+     "NPC ROUBA CARRO"
+    ],
+    "prompt_en": "YouTube thumbnail, bright vibrant colors, high contrast, close up of Vice City zoo entrance in GTA 6, bold white text with black outline and yellow highlight ZOOLÓGICO, red arrow pointing at the zoo gate, yellow border"
+   },
+   "falas": [
+    {
+     "texto": "Indo para o norte de Leonida, no farol em Hardin Island, rola um mistério de fantasma à noite.",
+     "src_inicio": 777.8,
+     "src_fim": 793.2,
+     "en": "Heading to northern Leonida, at the lighthouse on Hardin Island, a ghost mystery happens at night."
+    },
+    {
+     "texto": "Mano, tem uma história de fantasma sinistra com um navio mal-assolado em Leonida que parece jogo de terror.",
+     "src_inicio": 812.3,
+     "src_fim": 825.0,
+     "en": "Bro, there is a creepy ghost story with a haunted ship in Leonida that feels like a horror game."
+    },
+    {
+     "texto": "Se liga, você pode pagar cem dólares para visitar o zoológico completo lá em Vice City.",
+     "src_inicio": 842.3,
+     "src_fim": 858.0,
+     "en": "Check this out, you can pay one hundred dollars to visit the full zoo over in Vice City."
+    },
+    {
+     "texto": "Indo com Jason e Lucia, rola uns diálogos únicos zombando dos animais bizarros expostos no parque.",
+     "src_inicio": 858.0,
+     "src_fim": 883.6,
+     "en": "Going with Jason and Lucia, unique dialogs happen mocking the bizarre animals on display at the park."
+    },
+    {
+     "texto": "O zoológico não tem missão nem recompensa, é só um rolê maneiro para explorar com calma.",
+     "src_inicio": 896.7,
+     "src_fim": 909.7,
+     "en": "The zoo has no mission or reward, it is just a cool ride to explore calmly."
+    },
+    {
+     "texto": "O mais absurdo é que agora NPC pode te render na rua e roubar o seu carro.",
+     "src_inicio": 926.3,
+     "src_fim": 947.4,
+     "en": "The most absurd thing is that now NPCs can hold you up on the street and steal your car."
+    },
+    {
+     "texto": "Depois de décadas roubando carros, é muito louco ver alguém puxando você para fora do veículo.",
+     "src_inicio": 960.7,
+     "src_fim": 973.4,
+     "en": "After decades of stealing cars, it is crazy to see someone pulling you out of the vehicle."
+    },
+    {
+     "texto": "Achei um evento doido onde um trator tonto na rodovia quer se vingar da esposa do chefe.",
+     "src_inicio": 984.2,
+     "src_fim": 994.6,
+     "en": "I found a crazy event where a wacky tractor on the highway wants revenge on the boss's wife."
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "titulo": "GTA 6: A Missão Mais Bizarra de Vingança e Roubo",
+   "titulos_alternativos": [
+    "GTA 6: Como Funciona a Nova Missão de Vingança",
+    "GTA 6: 3 Detalhes Incríveis sobre Policiais e Vingança"
+   ],
+   "gancho_tela": "MISSAO MAIS BIZARRA DO GTA 6",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra os detalhes da missão mais bizarra de vingança e roubo no GTA 6.\nVeja como a polícia age no novo mapa do jogo.\nQual o seu limite de zoeira nos games? Comenta aqui!",
+   "hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#jogos",
+    "#gameplay"
+   ],
+   "palavras_chave": [
+    "gta 6 missao bizarra",
+    "vinganca gta 6",
+    "policia gta 6",
+    "grana escondida gta 6"
+   ],
+   "comentario_fixado": "Você teria coragem de fazer essa missão no jogo? Deixa a resposta!",
+   "titulo_en": "GTA 6: The Weirdest Revenge Mission",
+   "descricao_en": "Check out the weirdest revenge mission and police action in GTA 6.\nSee how cops handle contraband and hideouts.\nWhat is your limit for in-game fun? Leave a comment!",
+   "thumb": {
+    "frame_s": 1021.1,
+    "texto": "VINGANCA BIZARRA",
+    "destaque": "BIZARRA",
+    "elemento": "Personagem usando pulverizador na frente de uma casa luxuosa",
+    "seta": "Aponta para a casa manchada",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "ROUBO DA POLICIA",
+     "GRANA ESCONDIDA"
+    ],
+    "prompt_en": "YouTube thumbnail, high contrast, vibrant gaming style, character spraying a mansion, huge bold white text with black outline and yellow highlight VINGANCA BIZARRA, red arrow pointing at the house, yellow border, 4k"
+   },
+   "falas": [
+    {
+     "texto": "Mano, tem uma missão bizarra onde você precisa sujar a casa de alguém usando um pulverizador.",
+     "src_inicio": 994.6,
+     "src_fim": 1000.0,
+     "en": "Bro, there is a weird mission where you need to mess up someone's house using a sprayer."
+    },
+    {
+     "texto": "É muito satisfatório espalhar material fecal por toda a fachada da casa do maluco.",
+     "src_inicio": 1011.6,
+     "src_fim": 1018.4,
+     "en": "It is very satisfying to spread mess all over the facade of the guy's house."
+    },
+    {
+     "texto": "Só cuidado pra não gastar todo o suprimento limitado antes de cobrir o lugar inteiro.",
+     "src_inicio": 1021.1,
+     "src_fim": 1029.4,
+     "en": "Just be careful not to waste all the limited supply before covering the whole place."
+    },
+    {
+     "texto": "Quando a esposa dele abre a porta pra ver o caos, você manda bala nela, simples assim.",
+     "src_inicio": 1029.4,
+     "src_fim": 1034.0,
+     "en": "When his wife opens the door to see the chaos, you take her down, simple as that."
+    },
+    {
+     "texto": "Apesar de infantil, é bom ver que o jogo ainda mantém essa zoeira clássica.",
+     "src_inicio": 1034.0,
+     "src_fim": 1046.3,
+     "en": "Despite being childish, it is good to see the game still keeps this classic joke."
+    },
+    {
+     "texto": "Se liga nessa: dá pra assistir a uma operação policial e roubar a grana que sobra.",
+     "src_inicio": 1050.6,
+     "src_fim": 1055.4,
+     "en": "Check this out: you can watch a police operation and steal the leftover cash."
+    },
+    {
+     "texto": "Os policiais tão sempre ativos pelas ruas, fazendo abordagem e invadindo esconderijos.",
+     "src_inicio": 1055.4,
+     "src_fim": 1067.4,
+     "en": "The cops are always active on the streets, doing stops and raiding hideouts."
+    },
+    {
+     "texto": "Às vezes você chega pra assaltar um lugar e descobre que a polícia já chegou primeiro.",
+     "src_inicio": 1067.0,
+     "src_fim": 1072.1,
+     "en": "Sometimes you arrive to rob a place and find out the police got there first."
+    },
+    {
+     "texto": "Num prédio abandonado, você pode usar binóculos pra ver o bote do time tático de longe.",
+     "src_inicio": 1083.3,
+     "src_fim": 1092.0,
+     "en": "In an abandoned building, you can use binoculars to see the tactical team strike from afar."
+    },
+    {
+     "texto": "Eles tiram a mercadoria proibida do local, mas deixam alguns guardas pra vigiar a área.",
+     "src_inicio": 1097.5,
+     "src_fim": 1106.3,
+     "en": "They remove the forbidden goods from the location, but leave some guards to watch the area."
+    },
+    {
+     "texto": "É aí que você entra de fininho pra farmar a grana escondida atrás da ventilação.",
+     "src_inicio": 1106.3,
+     "src_fim": 1112.2,
+     "en": "That is when you sneak in to farm the hidden cash behind the ventilation."
+    },
+    {
+     "texto": "Isso te faz sentir como um criminoso profissional descolando uma grana extra por fora.",
+     "src_inicio": 1119.4,
+     "src_fim": 1123.7,
+     "en": "This makes you feel like a pro criminal making some extra cash on the side."
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "titulo": "GTA 6: Os Segredos Mais Bizarros e Escondidos",
+   "titulos_alternativos": [
+    "GTA 6: 3 Coisas Escondidas no Mapa",
+    "GTA 6: O Hotel Assombrado e os Mascotes"
+   ],
+   "gancho_tela": "HOTEL ASSOMBRADO EM GTA 6",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra os segredos mais bizarros escondidos no mapa de GTA 6.\nUm hotel com mistérios sobrenaturais e missões secretas.\nQual evento aleatório você quer testar primeiro?",
+   "hashtags": [
+    "#gta6",
+    "#gtavii",
+    "#jogos",
+    "#easteregg",
+    "#ps5"
+   ],
+   "palavras_chave": [
+    "gta 6 hotel assombrado",
+    "gta 6 segredos",
+    "gta 6 easter eggs",
+    "gta 6 mascotes"
+   ],
+   "comentario_fixado": "Qual segredo bizarro de GTA 6 você achou mais legal? Comenta aí!",
+   "titulo_en": "GTA 6: The Creepiest Haunted Hotel Secrets",
+   "descricao_en": "Discover the most bizarre hidden secrets in the map of GTA 6.\nA haunted hotel with supernatural mysteries and secret missions.\nWhich random event will you test first?",
+   "thumb": {
+    "frame_s": 1215.0,
+    "texto": "HOTEL ASSOMBRADO",
+    "destaque": "ASSOMBRADO",
+    "elemento": "Personagem em frente a um hotel escuro com neblina vermelha",
+    "seta": "Aponte para o cofre aberto",
+    "emocao": "surpresa",
+    "alternativas": [
+     "MISTÉRIO NO HOTEL",
+     "SEGREDOS DE VICE CITY"
+    ],
+    "prompt_en": "YouTube thumbnail style, vibrant colors, high contrast, a gamer character standing in front of a spooky haunted hotel with red fog and a glowing safe, large white text with black outline and yellow highlight reading HOTEL ASSOMBRADO, red arrow pointing at the safe, yellow border, 4k"
+   },
+   "falas": [
+    {
+     "texto": "Mano, você pode virar simplesmente um combatente da liberdade pelos mascotes em GTA 6.",
+     "src_inicio": 1123.7,
+     "src_fim": 1127.5,
+     "en": "Bro, you can literally become a freedom fighter for mascots in GTA 6."
+    },
+    {
+     "texto": "Tudo começa salvando um cara fantasiado de bicho que tá fugindo de helicóptero.",
+     "src_inicio": 1134.5,
+     "src_fim": 1140.8,
+     "en": "It all starts by saving a guy in an animal costume fleeing in a helicopter."
+    },
+    {
+     "texto": "Em vez de acabar por aí, o evento aleatório continua e fica muito mais absurdo.",
+     "src_inicio": 1149.9,
+     "src_fim": 1155.2,
+     "en": "Instead of ending there, the random event keeps going and gets much more absurd."
+    },
+    {
+     "texto": "Você encontra mais gente fantasiada numa van e descobre a resistência contra as leis locais.",
+     "src_inicio": 1155.2,
+     "src_fim": 1165.4,
+     "en": "You find more people dressed up in a van and discover the resistance against local laws."
+    },
+    {
+     "texto": "Os caras têm armas e esconderijos próprios, tudo isso tratado com total seriedade para comédia.",
+     "src_inicio": 1165.4,
+     "src_fim": 1174.4,
+     "en": "The guys have their own weapons and hideouts, all treated with total deadpan comedy."
+    },
+    {
+     "texto": "Mas calma, tem mais, porque olha só esse encontro aleatório bizarro de outro planeta.",
+     "src_inicio": 1185.8,
+     "src_fim": 1191.7,
+     "en": "But wait, there is more, because check out this bizarre out of this world random encounter."
+    },
+    {
+     "texto": "Se liga nesse hotel assombrado bem no coração de Vice City, mano.",
+     "src_inicio": 1192.7,
+     "src_fim": 1198.3,
+     "en": "Check out this haunted hotel right in the heart of Vice City, bro."
+    },
+    {
+     "texto": "Você acha um cofre trancado nos fundos, mas o segredo tá no telhado.",
+     "src_inicio": 1203.7,
+     "src_fim": 1209.0,
+     "en": "You find a locked safe in the back, but the secret is on the roof."
+    },
+    {
+     "texto": "A porta abre sozinha, as paredes ficam vermelhas e o mapa enche de neblina.",
+     "src_inicio": 1213.7,
+     "src_fim": 1225.1,
+     "en": "The door opens by itself, the walls turn red and the map fills with fog."
+    },
+    {
+     "texto": "O código tá na parede, mas o jogo te obriga a pular do parapeito.",
+     "src_inicio": 1230.0,
+     "src_fim": 1248.6,
+     "en": "The code is on the wall, but the game forces you to jump off the ledge."
+    },
+    {
+     "texto": "A recompensa do cofre é fraca, mas a exploração é memorável demais.",
+     "src_inicio": 1248.6,
+     "src_fim": 1256.6,
+     "en": "The safe reward is weak, but the exploration is way too memorable."
+    },
+    {
+     "texto": "Na minha visão, esse tipo de detalhe escondido é o que faz o mundo do jogo valer cada centavo.",
+     "src_inicio": 1256.6,
+     "src_fim": 1271.1,
+     "en": "In my view, this kind of hidden detail is what makes the game world worth every penny."
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "titulo": "GTA 6 e a Teoria da Terra Oca",
+   "titulos_alternativos": [
+    "O Segredo Mais Bizarro do GTA 6",
+    "Você Viu a Terra Oca no GTA 6?"
+   ],
+   "gancho_tela": "TERRA OCA NO GTA 6",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra a teoria da terra oca e o processo bizarro do GTA 6.\nSegredos insanos escondidos no mapa do jogo.\nQual easter egg te surpreendeu mais?",
+   "hashtags": [
+    "#gta6",
+    "#easteregg",
+    "#gamerbr",
+    "#curiosidades"
+   ],
+   "palavras_chave": [
+    "gta 6 terra oca",
+    "easter egg gta 6",
+    "segredos gta 6",
+    "teoria gta 6"
+   ],
+   "comentario_fixado": "Você já achou algum easter egg bizarro no mapa? Comenta aí!",
+   "titulo_en": "GTA 6 Hollow Earth Theory & Weird Secrets",
+   "descricao_en": "Discover the hollow earth theory and weird secrets in GTA 6.\nInsane details hidden across the map.\nWhich easter egg surprised you most?",
+   "thumb": {
+    "frame_s": 1430.0,
+    "texto": "TERRA OCA NO MAPA",
+    "destaque": "TERRA OCA",
+    "elemento": "Cratera gigante no chão com NPC maluco",
+    "seta": "Apontando para o buraco gigante",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "SEGREDO BIZARRO NO GTA",
+     "O MAIOR MISTÉRIO DO JOGAÇO"
+    ],
+    "prompt_en": "YouTube Shorts thumbnail, vibrant game style, high contrast, giant crater in the ground, crazy NPC nearby, large white bold text with black outline and yellow highlight, red arrow pointing at the hole, yellow border, cinematic lighting"
+   },
+   "falas": [
+    {
+     "texto": "Indo pra número três, bora descobrir a verdade sobre a teoria da terra oca.",
+     "src_inicio": 1378.2,
+     "src_fim": 1382.6,
+     "en": "Moving on to number three, let us uncover the truth about the hollow earth theory."
+    },
+    {
+     "texto": "Numa cabana perto de Port Gellhorn, um maluco promete te revelar tudo.",
+     "src_inicio": 1382.6,
+     "src_fim": 1391.5,
+     "en": "In a cabin near Port Gellhorn, a crazy guy promises to reveal everything to you."
+    },
+    {
+     "texto": "Mano, olha só esse maluco pirado falando sobre a Terra oca na rua.",
+     "src_inicio": 1391.5,
+     "src_fim": 1399.8,
+     "en": "Bro, just look at this wild guy talking about the hollow Earth on the street."
+    },
+    {
+     "texto": "O cara tanka teorias bizarras sobre controle mental e o planeta ser oco.",
+     "src_inicio": 1399.8,
+     "src_fim": 1414.9,
+     "en": "The guy handles bizarre theories about mind control and the planet being hollow."
+    },
+    {
+     "texto": "Você pode doar grana, zoar o cara ou até eliminar ele ali mesmo.",
+     "src_inicio": 1414.9,
+     "src_fim": 1419.1,
+     "en": "You can donate cash, mess with the guy, or even eliminate him right there."
+    },
+    {
+     "texto": "Mas se liga, se você voltar bem depois, a área inteira sumiu num buraco gigante.",
+     "src_inicio": 1422.1,
+     "src_fim": 1430.0,
+     "en": "But get this, if you return much later, the entire area vanished into a giant hole."
+    },
+    {
+     "texto": "Bizarro pensar que o maluco tava certo sobre ter um buraco embaixo dele.",
+     "src_inicio": 1430.0,
+     "src_fim": 1436.7,
+     "en": "Bizarre to think the guy was right about having a hole beneath him."
+    },
+    {
+     "texto": "A Rockstar colocou esse detalhe absurdo só de zoeira no mapa.",
+     "src_inicio": 1436.7,
+     "src_fim": 1444.7,
+     "en": "Rockstar put this absurd detail just for fun on the map."
+    },
+    {
+     "texto": "E a pira da Terra oca continua com uma convenção num lobby de hotel.",
+     "src_inicio": 1457.8,
+     "src_fim": 1469.6,
+     "en": "And the hollow Earth obsession continues with a convention in a hotel lobby."
+    },
+    {
+     "texto": "Em Belleville, você acha um caminhão da Sahara batido pegando fogo na pista.",
+     "src_inicio": 1472.5,
+     "src_fim": 1490.3,
+     "en": "In Belleville, you find a crashed Sahara truck on fire on the track."
+    },
+    {
+     "texto": "Dá para pagar de herói, correr até lá e salvar o motorista.",
+     "src_inicio": 1494.8,
+     "src_fim": 1501.0,
+     "en": "You can play the hero, run over there, and save the driver."
+    },
+    {
+     "texto": "Só que o maluco descobre que foi atingido por um caminhão multibilionário.",
+     "src_inicio": 1511.2,
+     "src_fim": 1525.0,
+     "en": "Only for the guy to realize he was hit by a multi-billion dollar truck."
+    },
+    {
+     "texto": "Para farmar mais grana no processo, ele volta pro carro em chamas pra se machucar mais.",
+     "src_inicio": 1525.0,
+     "src_fim": 1536.4,
+     "en": "To farm more cash from the lawsuit, he jumps back into the burning car to get hurt more."
+    },
+    {
+     "texto": "O nível de desespero desse NPC por processo judicial é tankável?",
+     "src_inicio": 1547.4,
+     "src_fim": 1551.1,
+     "en": "Is this NPC's desperation for a lawsuit even acceptable?"
+    },
+    {
+     "texto": "Para fechar, bem no fundo do oceano em Vice City tem uma lula gigante.",
+     "src_inicio": 1555.1,
+     "src_fim": 1562.5,
+     "en": "To wrap up, deep at the bottom of the ocean in Vice City there is a giant squid."
+    },
+    {
+     "texto": "Parece uma escultura mecânica enferrujada atacando um barco afundado.",
+     "src_inicio": 1585.6,
+     "src_fim": 1589.6,
+     "en": "It looks like a rusty mechanical sculpture attacking a sunken boat."
+    },
+    {
+     "texto": "Ninguém sabe o que é exatamente, mas é um easter egg gigante e memorável.",
+     "src_inicio": 1589.6,
+     "src_fim": 1608.1,
+     "en": "No one knows exactly what it is, but it is a giant and memorable easter egg."
+    },
+    {
+     "texto": "Mano, achar uma criatura gigante no fundo do mar é bizarro demais!",
+     "src_inicio": 1608.1,
+     "src_fim": 1618.6,
+     "en": "Bro, finding a giant creature at the bottom of the sea is way too bizarre!"
+    },
+    {
+     "texto": "Essas foram vinte loucuras do jogo, mas com certeza tem muito mais segredo escondido por aí.",
+     "src_inicio": 1618.6,
+     "src_fim": 1629.1,
+     "en": "These were twenty crazy things in the game, but for sure there are many more secrets hidden out there."
+    }
+   ]
+  }
+ ]
+}
