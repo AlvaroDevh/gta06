@@ -1,0 +1,987 @@
+{
+ "titulo_original": "GTA 6 - How to Become a PROFESSIONAL! Ultimate Criminal Profile Guide",
+ "canal": "Arekkz Gaming",
+ "url": "https://www.youtube.com/watch?v=IES4jGu-FVs",
+ "titulo_serie": "GTA 6 - Como Virar um Profissional (Guia do Perfil Criminal)",
+ "hashtags_gerais": [
+  "gta6",
+  "gtavi",
+  "gamerbrasil",
+  "dicasgta",
+  "playstation5",
+  "xboxseriesx"
+ ],
+ "config": {
+  "seguranca": "familia"
+ },
+ "partes": [
+  {
+   "id": "01",
+   "titulo": "GTA 6 Como Funciona o Novo Perfil Criminal",
+   "titulos_alternativos": [
+    "O Segredo do Perfil Criminal no GTA 6",
+    "5 Coisas Sobre o Perfil Criminal no GTA 6"
+   ],
+   "gancho_tela": "NOVO PERFIL CRIMINAL DO GTA 6",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra como funciona o sistema de perfil criminal em GTA 6 e os impactos disso no jogo.\nEntenda todos os detalhes e niveis revelados pelo Arekkz Gaming.\nQual perfil voce pretende usar primeiro na campanha",
+   "hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#arekkzgaming",
+    "#jogos"
+   ],
+   "palavras_chave": [
+    "gta 6",
+    "perfil criminal gta 6",
+    "como ser profissional gta 6",
+    "novidades gta 6",
+    "guia gta 6"
+   ],
+   "comentario_fixado": "Qual perfil criminal voce vai escolher para o Jason e a Lucia? Comenta ai!",
+   "titulo_en": "GTA 6 Criminal Profile System Guide",
+   "descricao_en": "Learn how the criminal profile system works in GTA 6 and how it affects your gameplay.\nDiscover all levels and bonuses revealed by Arekkz Gaming.\nWhich profile will you use first?",
+   "thumb": {
+    "frame_s": 45.2,
+    "texto": "PERFIL CRIMINAL",
+    "destaque": "CRIMINAL",
+    "elemento": "menu do perfil criminal na tela com os niveis dos personagens",
+    "seta": "apontando para o icone de profissional",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "SISTEMA DE GTA 6",
+     "COMO SER PROFISSIONAL"
+    ],
+    "prompt_en": "YouTube thumbnail for GTA 6, criminal profile menu on screen, vibrant gaming style, high contrast, white bold text with black outline and yellow highlight on CRIMINAL, red arrow pointing at professional level, yellow border, professional lighting."
+   },
+   "falas": [
+    {
+     "texto": "Uma das maiores novidades de GTA seis é o novo sistema de perfil criminal do seu personagem.",
+     "src_inicio": 0.0,
+     "src_fim": 11.9,
+     "en": "One of the biggest new features in GTA 6 is the new criminal profile system for your character."
+    },
+    {
+     "texto": "Virar um profissional garante bônus insanos na jogabilidade e rende muita grana.",
+     "src_inicio": 11.9,
+     "src_fim": 21.0,
+     "en": "Becoming a professional guarantees insane gameplay bonuses and yields a lot of cash."
+    },
+    {
+     "texto": "Se liga, porque entender como as abordagens funcionam vai mudar totalmente a sua gameplay.",
+     "src_inicio": 26.3,
+     "src_fim": 35.4,
+     "en": "Listen up, because understanding how approaches work is going to totally change your gameplay."
+    },
+    {
+     "texto": "Mano, esse sistema lembra muito o nível de honra do Red Dead dois.",
+     "src_inicio": 35.4,
+     "src_fim": 45.2,
+     "en": "Bro, this system feels a lot like the honor level from Red Dead 2."
+    },
+    {
+     "texto": "O jogo tem cinco perfis, indo de profissional e calejado até violento e psicopata.",
+     "src_inicio": 45.2,
+     "src_fim": 57.8,
+     "en": "The game has five profiles, ranging from professional and seasoned all the way to violent and psychopath."
+    },
+    {
+     "texto": "O Jason e a Lucia possuem perfis totalmente individuais durante toda a campanha.",
+     "src_inicio": 57.8,
+     "src_fim": 65.7,
+     "en": "Jason and Lucia have completely individual profiles throughout the entire campaign."
+    },
+    {
+     "texto": "Tipo assim, esse status muda até a fala e o comportamento deles pelo mapa.",
+     "src_inicio": 65.7,
+     "src_fim": 70.6,
+     "en": "Like, this status even changes their dialogue and behavior around the map."
+    },
+    {
+     "texto": "Para checar seu perfil atual, basta segurar a seta direita no direcional do controle.",
+     "src_inicio": 70.6,
+     "src_fim": 77.3,
+     "en": "To check your current profile, just hold the right directional arrow on your controller."
+    },
+    {
+     "texto": "Você também pode verificar as estatísticas completas dos dois direto no menu do mapa.",
+     "src_inicio": 77.3,
+     "src_fim": 85.1,
+     "en": "You can also check the complete stats for both of them right from the map menu."
+    },
+    {
+     "texto": "Esse perfil afeta diretamente como você recarrega a sua habilidade especial de foco em câmera lenta.",
+     "src_inicio": 85.1,
+     "src_fim": 95.0,
+     "en": "This profile directly affects how you recharge your slow-motion focus special ability."
+    },
+    {
+     "texto": "Como profissional, você ganha foco ao fazer eliminações não letais com tiros nas pernas.",
+     "src_inicio": 95.0,
+     "src_fim": 107.2,
+     "en": "As a professional, you gain focus by performing non-lethal takedowns with shots to the legs."
+    },
+    {
+     "texto": "Agora, nos níveis mais violentos, o jogo só recompensa foco se você mandar tiros letais na cabeça.",
+     "src_inicio": 107.2,
+     "src_fim": 115.3,
+     "en": "Now, on the more violent levels, the game only rewards focus if you land lethal headshots."
+    },
+    {
+     "texto": "No nível psicopata, a polícia fica absurda de agressiva e atira direto sem te deixar render.",
+     "src_inicio": 115.3,
+     "src_fim": 123.7,
+     "en": "At the psychopath level, the police get absurdly aggressive and shoot right away without letting you surrender."
+    },
+    {
+     "texto": "Se aparecerem rachaduras no ícone de psicopata, aviso bizarro, você está perto de virar irremediável.",
+     "src_inicio": 123.7,
+     "src_fim": 130.2,
+     "en": "If cracks appear on the psychopath icon, weird warning, you are close to turning irredeemable."
+    },
+    {
+     "texto": "Diferente dos outros perfis, a mudança para irremediável é permanente e não tem volta.",
+     "src_inicio": 130.2,
+     "src_fim": 141.6,
+     "en": "Unlike the other profiles, the change to irredeemable is permanent and cannot be undone."
+    },
+    {
+     "texto": "O perfil dos personagens e o dinheiro guardado influenciam diretamente o final do game.",
+     "src_inicio": 141.6,
+     "src_fim": 158.8,
+     "en": "The characters' profile and saved cash directly influence the game's ending."
+    },
+    {
+     "texto": "O meta para zerar com o melhor final é farmar perfil profissional com ambos e salvar manualmente.",
+     "src_inicio": 158.8,
+     "src_fim": 167.2,
+     "en": "The meta to beat the game with the best ending is to farm a professional profile with both and save manually."
+    },
+    {
+     "texto": "Ligue as notificações de perfil na interface para saber na hora se o jogo te premiou ou puniu.",
+     "src_inicio": 167.2,
+     "src_fim": 186.0,
+     "en": "Turn on profile notifications in the HUD to instantly know if the game rewarded or punished you."
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "titulo": "GTA 6 Como Subir de Nivel Sem Violencia",
+   "titulos_alternativos": [
+    "Como subir de nivel sem eliminar no GTA 6?",
+    "3 regras para subir de nivel sem violencia no GTA 6"
+   ],
+   "gancho_tela": "SUBIR DE NIVEL SEM ELIMINAR",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra como subir de nivel sem violencia no GTA 6.\nGuia rapido para melhorar seu perfil criminal no jogo.\nQual sua estrategia favorita para evitar confusoes no jogo?",
+   "hashtags": [
+    "#GTA6",
+    "#GuiaGTA6",
+    "#Jogos",
+    "#DicasGTA",
+    "#GamingBR"
+   ],
+   "palavras_chave": [
+    "GTA 6 perfil criminal",
+    "subir de nivel GTA 6",
+    "como ser profissional GTA 6",
+    "guia GTA 6"
+   ],
+   "comentario_fixado": "Voce prefere jogar na base da furtividade ou na pressao?",
+   "titulo_en": "GTA 6 How to Level Up Without Violence",
+   "descricao_en": "Learn how to level up without violence in GTA 6.\nQuick guide to improve your criminal profile.\nWhat is your favorite strategy to avoid trouble?",
+   "thumb": {
+    "frame_s": 213.0,
+    "texto": "SUBIR SEM ELIMINAR",
+    "destaque": "ELIMINAR",
+    "elemento": "Personagem usando mira precisa sem armas letais",
+    "seta": "Na mira focada no alvo",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "FUGIR DA POLICIA",
+     "PERFIL PROFISSIONAL"
+    ],
+    "prompt_en": "YouTube thumbnail, vibrant style, high contrast, character aiming with focus mode, no lethal weapons, red arrow pointing at target, bold white text with black outline and yellow highlight, yellow border"
+   },
+   "falas": [
+    {
+     "texto": "Mano, esquece dar tiro na cabeca igual nos jogos antigos, agora o esquema e outro.",
+     "src_inicio": 190.2,
+     "src_fim": 195.6,
+     "en": "Bro, forget headshots like in old games, now the deal is different."
+    },
+    {
+     "texto": "Se liga, voce precisa mirar nas zonas amarelas pra incapacitar os inimigos sem eliminar geral.",
+     "src_inicio": 200.3,
+     "src_fim": 206.3,
+     "en": "Look, you need to aim at the yellow zones to incapacitate enemies without eliminating everyone."
+    },
+    {
+     "texto": "Continuar atacando quem ja se rendeu vai estragar totalmente o seu perfil criminal, mano.",
+     "src_inicio": 206.3,
+     "src_fim": 213.0,
+     "en": "Continuing to attack those who already surrendered will totally ruin your criminal profile, bro."
+    },
+    {
+     "texto": "Usa o sistema de foco pra acertar os bracos e as pernas de boa, sem erro.",
+     "src_inicio": 213.0,
+     "src_fim": 217.9,
+     "en": "Use the focus system to hit arms and legs easily, no mistakes."
+    },
+    {
+     "texto": "Ate a furtividade e ataques corpo a corpo entram na jogada pra te ajudar, mano.",
+     "src_inicio": 217.9,
+     "src_fim": 223.0,
+     "en": "Even stealth and melee attacks come into play to help you out, bro."
+    },
+    {
+     "texto": "Acoes na historia como legitima defesa nao afetam em nada o seu progresso, relaxa.",
+     "src_inicio": 223.0,
+     "src_fim": 232.7,
+     "en": "Story actions like self-defense do not affect your progress at all, relax."
+    },
+    {
+     "texto": "Violencia desnecessaria no mundo aberto e contra civis ou animais e o que voce deve evitar.",
+     "src_inicio": 232.7,
+     "src_fim": 245.5,
+     "en": "Unnecessary violence in the open world and against civilians or animals is what you should avoid."
+    },
+    {
+     "texto": "Ate com a policia e a mesma coisa, pegar nivel de procurado nao estraga seu perfil.",
+     "src_inicio": 245.5,
+     "src_fim": 255.1,
+     "en": "Even with the police it is the same thing, getting a wanted level does not ruin your profile."
+    },
+    {
+     "texto": "Roubar um lugar sem machucar ninguem aumenta sua reputacao de profissional, mesmo com a policia atras.",
+     "src_inicio": 257.0,
+     "src_fim": 264.4,
+     "en": "Robbing a place without hurting anyone increases your professional reputation, even with the cops behind you."
+    },
+    {
+     "texto": "Resolver missoes de forma pacifica na historia tambem ajuda muito nessa caminhada, mano.",
+     "src_inicio": 264.4,
+     "src_fim": 270.7,
+     "en": "Solving missions peacefully in the story also helps a lot on this journey, bro."
+    },
+    {
+     "texto": "As melhores chances de virar um profissional estao nas atividades de mundo aberto fazendo uma grana.",
+     "src_inicio": 270.7,
+     "src_fim": 280.4,
+     "en": "The best chances to become a professional are in open world activities making cash."
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "titulo": "GTA 6 Como Virar um Profissional com Estilo",
+   "titulos_alternativos": [
+    "Qual o melhor loadout furtivo no GTA 6?",
+    "Como usar armas silenciadas e estilo no GTA 6"
+   ],
+   "gancho_tela": "ESTILO E ARMAS SILENCIADAS",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Veja como montar um perfil profissional com estilo e armas silenciadas.\nGuia prático para dominar os furtivos sem chamar atenção.\nQual arma você vai usar primeiro? Comenta aí!",
+   "hashtags": [
+    "#GTA6",
+    "#GuiaGTA6",
+    "#Gameplay",
+    "#DicasGTA",
+    "#Gaming"
+   ],
+   "palavras_chave": [
+    "GTA 6",
+    "perfil criminal",
+    "armas silenciadas",
+    "estilo",
+    "furtivo"
+   ],
+   "comentario_fixado": "Qual arma silenciada é a sua favorita no jogo?",
+   "titulo_en": "GTA 6 How to Become a Professional With Style",
+   "descricao_en": "Check out how to build a professional profile with stealth weapons.\nPractical guide to master quiet moves without police.\nWhich weapon will you use? Comment below!",
+   "thumb": {
+    "frame_s": 345.8,
+    "texto": "ARMA SECRETA",
+    "destaque": "SECRETA",
+    "elemento": "Pistola com silenciador",
+    "seta": "Na arma equipada",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "ESTILO PRO",
+     "LOADOUT PERFEITO"
+    ],
+    "prompt_en": "YouTube thumbnail, GTA 6 style, close up of a silenced pistol with gold customization, vibrant colors, high contrast, white text with black outline and yellow highlight, red arrow pointing at the weapon, yellow border, photorealistic game graphic"
+   },
+   "falas": [
+    {
+     "texto": "Mas pra ser um verdadeiro profissional, você precisa estar bem vestido, estilo é tudo.",
+     "src_inicio": 280.4,
+     "src_fim": 285.1,
+     "en": "To be a true professional, you need to look sharp, style is everything."
+    },
+    {
+     "texto": "Cola na loja Tucci em Ocean Beach pra garantir um terno insano pro Jason e pra Lucia.",
+     "src_inicio": 285.1,
+     "src_fim": 300.5,
+     "en": "Head to the Tucci store in Ocean Beach to get an insane suit for Jason and Lucia."
+    },
+    {
+     "texto": "Tem um visual pronto que já facilita muito, ou você pode montar as peças do seu jeito.",
+     "src_inicio": 306.1,
+     "src_fim": 322.8,
+     "en": "There is a ready outfit that makes it easy, or you can mix and match pieces your own way."
+    },
+    {
+     "texto": "Joga as roupas no porta-malas do carro pra trocar antes dos assaltos e despistar a polícia.",
+     "src_inicio": 322.8,
+     "src_fim": 336.1,
+     "en": "Throw the clothes in the car trunk to change before heists and shake off the cops."
+    },
+    {
+     "texto": "Antes de começar, monte um loadout bolado com armas silenciadas pra facilitar sua vida, mano.",
+     "src_inicio": 336.1,
+     "src_fim": 345.8,
+     "en": "Before starting, build a solid loadout with silenced weapons to make your life easier, bro."
+    },
+    {
+     "texto": "Passa em uma das lojas Ammu-Nation espalhadas pelo mapa pra garantir seus equipamentos.",
+     "src_inicio": 345.8,
+     "src_fim": 351.0,
+     "en": "Stop by one of the Ammu-Nation stores spread across the map to get your gear."
+    },
+    {
+     "texto": "A pistola ES 9 é umas das primeiras que você libera e é muito boa.",
+     "src_inicio": 355.0,
+     "src_fim": 362.9,
+     "en": "The ES 9 pistol is one of the first you unlock and it is really good."
+    },
+    {
+     "texto": "Coloca o silenciador número seis nele, conhecido como Aftermath, que é o melhor de todos.",
+     "src_inicio": 362.9,
+     "src_fim": 370.0,
+     "en": "Put silencer number six on it, known as Aftermath, which is the absolute best."
+    },
+    {
+     "texto": "Mano, seja sempre furtivo nos assaltos para a polícia não brotar rápido demais.",
+     "src_inicio": 371.9,
+     "src_fim": 376.2,
+     "en": "Bro, always be stealthy during heists so the police do not show up too fast."
+    },
+    {
+     "texto": "Curto muito colocar um pente maior para caber trinta tiros sem precisar recarregar.",
+     "src_inicio": 376.2,
+     "src_fim": 381.4,
+     "en": "I really like adding an extended mag to hold thirty shots without reloading."
+    },
+    {
+     "texto": "Olha só, as escopetas são incrivelmente boas quando você quer eliminações não letais.",
+     "src_inicio": 381.4,
+     "src_fim": 387.0,
+     "en": "Check this out, shotguns are incredibly good when you want non-lethal take downs."
+    },
+    {
+     "texto": "Você pode colocar silenciador e tirar a coronha para facilitar os desmaios.",
+     "src_inicio": 390.1,
+     "src_fim": 399.2,
+     "en": "You can attach a silencer and remove the stock to make knockouts easier."
+    },
+    {
+     "texto": "Recomendo pegar uma arma longa com pente estendido e silenciador, tipo a Duke quinhentos e cinquenta e seis.",
+     "src_inicio": 404.1,
+     "src_fim": 408.8,
+     "en": "I recommend grabbing a long gun with extended mag and silencer, like the Duke 556."
+    },
+    {
+     "texto": "Dá para comprar logo cedo com grana ou liberando sua conta no banco.",
+     "src_inicio": 408.8,
+     "src_fim": 416.3,
+     "en": "You can buy it early with cash or by unlocking your bank account."
+    },
+    {
+     "texto": "Você pode até personalizar ela deixando com visual dourado.",
+     "src_inicio": 418.4,
+     "src_fim": 422.4,
+     "en": "You can even customize it to give it a gold finish."
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "titulo": "GTA 6 - Onde Achar Armas Secretas de Graça no Mapa",
+   "titulos_alternativos": [
+    "GTA 6 - Como Pegar Armas Raras de Graça",
+    "2 Armas Secretas e Grátis no Mapa do GTA 6"
+   ],
+   "gancho_tela": "ARMAS SECRETAS GRÁTIS NO GTA 6",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra onde achar armas secretas de graça no mapa de GTA 6.\nGuia rápido com a localização exata das melhores peças escondidas.\nQual arma secreta você quer testar primeiro no jogo?",
+   "hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#jogos",
+    "#playstation",
+    "#xbox"
+   ],
+   "palavras_chave": [
+    "gta 6 armas secretas",
+    "como achar armas de graça gta 6",
+    "localização armas raras gta 6",
+    "armas escondidas leonida gta 6"
+   ],
+   "comentario_fixado": "Qual dessas duas armas você vai buscar primeiro no mapa?",
+   "titulo_en": "GTA 6 - Free Secret Weapons Location Guide",
+   "descricao_en": "Find secret free weapons hidden across the map in GTA 6.\nQuick guide to the best hidden gear locations.\nWhich weapon are you grabbing first?",
+   "thumb": {
+    "frame_s": 435.0,
+    "texto": "ARMA SECRETA GRÁTIS",
+    "destaque": "GRÁTIS",
+    "elemento": "Rifle dourado em cima de uma mesa numa mansão",
+    "seta": "Aponte para o rifle escondido no canto",
+    "emocao": "Curiosidade e descoberta",
+    "alternativas": [
+     "ACHEI A ARMA SECRETA",
+     "ARMA GRÁTIS NO MAPA"
+    ],
+    "prompt_en": "YouTube gaming thumbnail style, GTA 6 secret weapon location, golden rifle on a mansion table, vibrant colors, high contrast, big white bold text with black outline and yellow highlight GRÁTIS, red arrow pointing at the weapon, yellow border, professional gamer style"
+   },
+   "falas": [
+    {
+     "texto": "Quer achar itens de graça no mapa, mano? Tem duas opções perfeitas te esperando.",
+     "src_inicio": 422.4,
+     "src_fim": 430.4,
+     "en": "Want to find free items on the map, bro? There are two perfect options waiting for you."
+    },
+    {
+     "texto": "A primeira é um rifle de assalto silenciado com visual preto e dourado irado.",
+     "src_inicio": 430.4,
+     "src_fim": 437.4,
+     "en": "The first one is a silenced assault rifle with an awesome black and gold look."
+    },
+    {
+     "texto": "Bora lá no Condado de Mariana, ao sul dos rios de grama, numa mansão super vigiada.",
+     "src_inicio": 437.4,
+     "src_fim": 444.4,
+     "en": "Let's head to Mariana County, south of the grass rivers, at a heavily guarded mansion."
+    },
+    {
+     "texto": "Elimine os guardas, vá até o andar de cima e ache o rifle no canto dos fundos.",
+     "src_inicio": 444.4,
+     "src_fim": 453.0,
+     "en": "Take out the guards, go upstairs, and find the rifle in the back corner."
+    },
+    {
+     "texto": "Tem também uma pistola de perseguidor que parece referência clássica de James Bond, tipo absurda.",
+     "src_inicio": 453.0,
+     "src_fim": 458.0,
+     "en": "There is also a stalker pistol that looks like a classic James Bond reference, like totally wild."
+    },
+    {
+     "texto": "Ela fica num pequeno grupo de ilhas bem perto da área inicial do jogo, simples assim.",
+     "src_inicio": 458.0,
+     "src_fim": 463.7,
+     "en": "It is in a small group of islands right near the starting area of the game, simple as that."
+    },
+    {
+     "texto": "Basta abrir o compartimento de um barco na areia para pegar essa belezinha de graça.",
+     "src_inicio": 463.7,
+     "src_fim": 471.6,
+     "en": "Just open a boat compartment on the sand to grab this beauty for free."
+    },
+    {
+     "texto": "No capítulo dois, você libera mais oportunidades para assaltar comércios em Leonida, se liga.",
+     "src_inicio": 476.0,
+     "src_fim": 480.2,
+     "en": "In chapter two, you unlock more opportunities to rob businesses in Leonida, check it out."
+    },
+    {
+     "texto": "Olhando o mapa, veja o valor estimado do roubo, o nível de segurança e o tamanho da loja.",
+     "src_inicio": 480.2,
+     "src_fim": 494.8,
+     "en": "Looking at the map, check the estimated heist value, security level, and store size."
+    },
+    {
+     "texto": "Busque lojas pequenas com boa grana e entradas nos fundos ou próximas uma da outra.",
+     "src_inicio": 498.1,
+     "src_fim": 510.2,
+     "en": "Look for small stores with good cash and back entrances or close to each other."
+    },
+    {
+     "texto": "O esquema envolve controlar a multidão, desligar os alarmes e apagar as câmeras, mano.",
+     "src_inicio": 510.2,
+     "src_fim": 520.1,
+     "en": "The plan involves crowd control, turning off alarms, and wiping the cameras, bro."
+    },
+    {
+     "texto": "Depois do capítulo dois, chamar seu parceiro ajuda demais a controlar o público nos assaltos.",
+     "src_inicio": 520.1,
+     "src_fim": 530.1,
+     "en": "After chapter two, calling your partner really helps control the crowd during heists."
+    },
+    {
+     "texto": "Eles ajudam a carregar mais espólios dividindo os sacos de loot, o que é essencial.",
+     "src_inicio": 530.1,
+     "src_fim": 538.3,
+     "en": "They help carry more loot by splitting the loot bags, which is essential."
+    },
+    {
+     "texto": "Os alarmes mexem com o tempo de resposta da polícia e as câmeras ajudam em outra parada.",
+     "src_inicio": 547.8,
+     "src_fim": 553.4,
+     "en": "Alarms mess with police response time and cameras help with another thing."
+    },
+    {
+     "texto": "Se liga, ser pego por câmera não chama a polícia de imediato, mas disparar o alarme sim, mano.",
+     "src_inicio": 553.4,
+     "src_fim": 563.0,
+     "en": "Listen, getting caught by a camera does not call the police right away, but triggering the alarm does, bro."
+    },
+    {
+     "texto": "Usa a função foco para destacar objetos brilhantes e achar onde desligar o alarme e as câmeras.",
+     "src_inicio": 563.0,
+     "src_fim": 580.0,
+     "en": "Use the focus feature to highlight shiny objects and find where to turn off alarms and cameras."
+    },
+    {
+     "texto": "Na minha visão, desativar esses sistemas melhora direto o seu perfil profissional de crime na tela.",
+     "src_inicio": 580.0,
+     "src_fim": 586.7,
+     "en": "In my view, disabling these systems directly boosts your professional criminal profile on screen."
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "titulo": "GTA 6 Farmando Grana e Perfil em Joalherias",
+   "titulos_alternativos": [
+    "Como farmar grana em joalherias no GTA 6?",
+    "3 passos para farmar perfil em joalherias no GTA 6"
+   ],
+   "gancho_tela": "FARMANDO GRANA EM JOALHERIAS",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Aprenda como farmar grana e subir seu perfil criminal em joalherias no GTA 6.\nGuia prático para otimizar seus assaltos sem chamar atenção.\nQual joalheria você vai assaltar primeiro no jogo? Comenta aí.",
+   "hashtags": [
+    "#GTA6",
+    "#GTA6Guia",
+    "#Jogos",
+    "#Gaming",
+    "#Dicas"
+   ],
+   "palavras_chave": [
+    "GTA 6",
+    "Joalheria GTA 6",
+    "Farmar Grana GTA 6",
+    "Perfil Criminal GTA 6",
+    "Yasmadi GTA 6"
+   ],
+   "comentario_fixado": "Qual o seu método favorito para farmar grana nos jogos da Rockstar? Comenta aí.",
+   "titulo_en": "GTA 6 Jewelry Store Farming Guide",
+   "descricao_en": "Learn how to farm cash and criminal profile in jewelry stores in GTA 6.\nPractical guide to optimize your heists without raising alarms.\nWhich jewelry store will you rob first? Comment below.",
+   "thumb": {
+    "frame_s": 656.3,
+    "texto": "FARM DE OURO",
+    "destaque": "OURO",
+    "elemento": "personagem em frente a uma joalheria com itens de valor na tela",
+    "seta": "apontando para o cofre aberto",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "GRANA RÁPIDA",
+     "LUCRO MÁXIMO"
+    ],
+    "prompt_en": "YouTube thumbnail style, vibrant colors, high contrast, character robbing a jewelry store in GTA 6, pointing a red arrow at the open safe, large white text with black outline and yellow highlight saying FARM DE OURO, yellow border, photorealistic game graphic."
+   },
+   "falas": [
+    {
+     "texto": "Quer farmar grana e subir o perfil criminal em joalherias no GTA 6? Se liga nesse guia.",
+     "src_inicio": 586.7,
+     "src_fim": 592.0,
+     "en": "Want to farm cash and raise your criminal profile in jewelry stores in GTA 6? Check out this guide."
+    },
+    {
+     "texto": "Avançando para o capítulo três, você desbloqueia a Snap Gun fazendo missões de roubo para o Yasmadi.",
+     "src_inicio": 592.0,
+     "src_fim": 598.5,
+     "en": "Advancing to chapter three, you unlock the Snap Gun by doing robbery missions for Yasmadi."
+    },
+    {
+     "texto": "Essa arma abre portas trancadas sem disparar o alarme, facilitando entrar nos fundos, tipo, muito.",
+     "src_inicio": 598.5,
+     "src_fim": 606.6,
+     "en": "This weapon opens locked doors without triggering the alarm, making it way easier to get into the back."
+    },
+    {
+     "texto": "Se tá muito difícil no começo, avança um pouco na história para liberar esses equipamentos essenciais, mano.",
+     "src_inicio": 606.6,
+     "src_fim": 619.9,
+     "en": "If it is too hard at first, advance a bit in the story to unlock this essential gear, bro."
+    },
+    {
+     "texto": "O loot varia bastante entre caixas registradoras, vitrines e cofres, rendendo grana diferente em cada lugar.",
+     "src_inicio": 619.9,
+     "src_fim": 630.6,
+     "en": "The loot varies a lot between cash registers, displays, and safes, yielding different cash everywhere."
+    },
+    {
+     "texto": "Para subir o perfil criminal, pegar menos grana com uma fuga limpa é melhor do que virar alvo.",
+     "src_inicio": 630.6,
+     "src_fim": 642.1,
+     "en": "To raise your criminal profile, taking less cash with a clean getaway is better than becoming a target."
+    },
+    {
+     "texto": "Você ganha várias notificações positivas juntas ao desligar o alarme, sumir com as câmeras e fugir sem eliminações.",
+     "src_inicio": 642.1,
+     "src_fim": 656.3,
+     "en": "You get several positive notifications together by disabling the alarm, clearing cameras, and escaping cleanly."
+    },
+    {
+     "texto": "Foque em joalherias pequenas após o capítulo três para farmar perfil profissional e grana de forma bem rápida.",
+     "src_inicio": 656.3,
+     "src_fim": 679.6,
+     "en": "Focus on small jewelry stores after chapter three to farm professional profile and cash really fast."
+    },
+    {
+     "texto": "Os negócios repõem o estoque com o tempo, então dá para voltar lá e farmar de novo, simples assim.",
+     "src_inicio": 679.6,
+     "src_fim": 691.3,
+     "en": "Businesses restock over time, so you can go back there and farm again, simple as that."
+    },
+    {
+     "texto": "Compare os preços no mapa antes de vender o loot, porque escolher o receptador certo rende milhares a mais.",
+     "src_inicio": 691.3,
+     "src_fim": 708.7,
+     "en": "Compare prices on the map before selling the loot, because choosing the right buyer yields thousands more."
+    },
+    {
+     "texto": "O Yasmadi é ótimo para joias, e na minha visão, saber escolher o comprador muda tudo no seu lucro.",
+     "src_inicio": 708.7,
+     "src_fim": 716.4,
+     "en": "Yasmadi is great for jewelry, and in my view, knowing how to choose the buyer changes everything for your profit."
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "titulo": "GTA 6 Guia da Joalheria Donovan Banks",
+   "titulos_alternativos": [
+    "Como roubar a Donovan Banks sem errar",
+    "3 passos para dominar a Donovan Banks no GTA 6"
+   ],
+   "gancho_tela": "ROUBO PERFEITO NA DONOVAN BANKS",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Aprenda o guia prático para dominar a joalheria Donovan Banks no GTA 6.\nDescubra as melhores dicas de invasão furtiva e fuga rápida.\nQual o seu local favorito para assaltos no jogo?",
+   "hashtags": [
+    "#GTA6",
+    "#GuiaGTA6",
+    "#Gaming",
+    "#DicasGTA"
+   ],
+   "palavras_chave": [
+    "GTA 6 Donovan Banks",
+    "guia joalheria gta 6",
+    "como assaltar gta 6",
+    "perfil criminoso gta 6"
+   ],
+   "comentario_fixado": "Qual loja você quer ver no próximo guia? Comenta aí!",
+   "titulo_en": "GTA 6 Donovan Banks Jewelry Store Guide",
+   "descricao_en": "Learn the practical guide to master the Donovan Banks jewelry store in GTA 6.\nDiscover the best stealth invasion and quick escape tips.\nWhat is your favorite robbery spot in the game?",
+   "thumb": {
+    "frame_s": 716.4,
+    "texto": "DONOVAN BANKS ROUBO PERFEITO",
+    "destaque": "PERFEITO",
+    "elemento": "Personagem em stealth entrando pelos fundos de uma joalheria",
+    "seta": "Apontando para a porta dos fundos da loja",
+    "emocao": "Curiosidade e tensão",
+    "alternativas": [
+     "FARM FACIL NA DONOVAN BANKS",
+     "COMO ROUBAR A JOALHERIA"
+    ],
+    "prompt_en": "YouTube thumbnail style, high contrast, vibrant colors, close-up of a character doing a stealth entry at the back of a luxury jewelry store in a modern city, big bold white text with black outline and yellow highlight reading DONOVAN BANKS ROUBO PERFEITO, a red arrow pointing at the back door, professional game screenshot, 8k resolution"
+   },
+   "falas": [
+    {
+     "texto": "A joalheria Donovan Banks é perfeita para farmar grana por ser pequena e ter entrada pelos fundos, tipo, muito prática.",
+     "src_inicio": 716.4,
+     "src_fim": 737.1,
+     "en": "The Donovan Banks jewelry store is perfect for farming cash because it is small and has a back entrance, like, super practical."
+    },
+    {
+     "texto": "Bora estacionar o carro de ré nos fundos do lugar para garantir uma fuga rápida assim que o serviço acabar, simples assim.",
+     "src_inicio": 737.1,
+     "src_fim": 746.9,
+     "en": "Let's park the car in reverse at the back of the place to guarantee a quick getaway as soon as the job is done, simple as that."
+    },
+    {
+     "texto": "Olha só, deixa o porta-malas aberto para facilitar a fuga depois, mano, porque cada segundo conta nesse tipo de parada.",
+     "src_inicio": 746.9,
+     "src_fim": 756.0,
+     "en": "Look at that, leave the trunk open to make the escape easier later, bro, because every second counts in this kind of gig."
+    },
+    {
+     "texto": "Colocar uma máscara é opcional, mas ajuda muito caso você acabe chamando atenção sem querer na rua.",
+     "src_inicio": 760.1,
+     "src_fim": 764.3,
+     "en": "Putting on a mask is optional, but it helps a lot in case you end up drawing unwanted attention on the street."
+    },
+    {
+     "texto": "Usa o snapbook na porta dos fundos para entrar em bancos e lojas sem ativar nenhum alarme, se liga.",
+     "src_inicio": 764.3,
+     "src_fim": 773.7,
+     "en": "Use the snapbook on the back door to enter banks and stores without triggering any alarms, check it out."
+    },
+    {
+     "texto": "Os seguranças vão estar distraídos no celular, então basta eliminar eles de forma bem silenciosa, sem vacilo.",
+     "src_inicio": 777.5,
+     "src_fim": 787.2,
+     "en": "The guards will be distracted on their phones, so just eliminate them very quietly, no messing up."
+    },
+    {
+     "texto": "Ativa o modo foco para dar aquela olhada rápida nos cômodos dos fundos e achar o que importa.",
+     "src_inicio": 791.9,
+     "src_fim": 795.5,
+     "en": "Activate focus mode to take a quick look at the back rooms and find what matters."
+    },
+    {
+     "texto": "Pega as imagens do circuito interno de segurança para subir seu nível de perfil criminoso rapidinho, mano.",
+     "src_inicio": 795.5,
+     "src_fim": 804.6,
+     "en": "Grab the security camera footage to level up your criminal profile real quick, bro."
+    },
+    {
+     "texto": "Depois desliga os alarmes para ganhar ainda mais reputação profissional com esse bônus absurdo.",
+     "src_inicio": 804.6,
+     "src_fim": 808.4,
+     "en": "Then turn off the alarms to earn even more professional reputation with this insane bonus."
+    },
+    {
+     "texto": "Usa o código que você achou para abrir o cofre bem rápido sem alertar ninguém, agora vem a parte boa.",
+     "src_inicio": 808.4,
+     "src_fim": 818.3,
+     "en": "Use the code you found to open the safe really fast without alerting anyone, now comes the good part."
+    },
+    {
+     "texto": "Se o seu foco for farmar XP criminal, vaza agora mesmo para garantir o bônus de fuga limpa e fechar com chave de ouro.",
+     "src_inicio": 818.3,
+     "src_fim": 831.9,
+     "en": "If your focus is farming criminal XP, bail right now to guarantee the clean getaway bonus and finish in style."
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "titulo": "GTA 6 Invasão Secreta na Loja Richardson",
+   "titulos_alternativos": [
+    "Como achar a entrada secreta da Loja Richardson no GTA 6?",
+    "3 passos para roubar a Loja Richardson sem falhar no GTA 6"
+   ],
+   "gancho_tela": "INVASÃO SECRETA NO GTA 6",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra como fazer a invasão secreta na Loja Richardson no GTA 6.\nUm guia prático para dominar esse roubo com facilidade.\nQual sua loja favorita para farmar grana no jogo?",
+   "hashtags": [
+    "#GTA6",
+    "#GuiaGTA6",
+    "#GameplayGTA",
+    "#Jogos"
+   ],
+   "palavras_chave": [
+    "GTA 6",
+    "Loja Richardson",
+    "Invasão secreta",
+    "Guia criminal GTA 6",
+    "Perfil profissional GTA 6"
+   ],
+   "comentario_fixado": "Você prefere roubo furtivo ou frontal no GTA 6? Comenta aí!",
+   "titulo_en": "GTA 6 Richardson Store Secret Infiltration Guide",
+   "descricao_en": "Learn how to do the secret infiltration at the Richardson store in GTA 6.\nA complete guide to mastering this heist easily.\nWhich store is your favorite to farm cash?",
+   "thumb": {
+    "frame_s": 840.8,
+    "texto": "ROUBO SECRETO RICHARDSON",
+    "destaque": "SECRETO",
+    "elemento": "A entrada dos fundos da Loja Richardson com o carro posicionado",
+    "seta": "Apontando para a porta secreta nos fundos",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "LOJA RICHARDSON GTA 6",
+     "GRANA FÁCIL NO GTA 6"
+    ],
+    "prompt_en": "YouTube thumbnail, GTA 6 gameplay style, high contrast, vibrant colors, back alley of Richardson store, character near a getaway car, big bold white text with black outline and yellow highlight, red arrow pointing at the secret back door, professional game guide thumbnail"
+   },
+   "falas": [
+    {
+     "texto": "Olha só, se você quer grana pura, vai até a frente da loja e rouba todas as joias do mostruário.",
+     "src_inicio": 831.9,
+     "src_fim": 840.8,
+     "en": "Look, if you want pure cash, go to the front of the store and rob all the jewels from the display."
+    },
+    {
+     "texto": "A Loja Richardson é perfeita para isso porque é pequena e tem uma entrada secreta nos fundos.",
+     "src_inicio": 840.8,
+     "src_fim": 856.3,
+     "en": "The Richardson store is perfect for this because it is small and has a secret back entrance."
+    },
+    {
+     "texto": "Mete a ré no beco lateral e pula fora para economizar tempo na hora de arrancar com o carro.",
+     "src_inicio": 856.3,
+     "src_fim": 875.5,
+     "en": "Put it in reverse in the side alley and jump out to save time when speeding away."
+    },
+    {
+     "texto": "Coloca a máscara, vai na porta dos fundos e usa o snaphook de novo para abrir tudo.",
+     "src_inicio": 875.5,
+     "src_fim": 887.6,
+     "en": "Put on your mask, go to the back door and use the snaphook again to open everything."
+    },
+    {
+     "texto": "Acha a parte roxa no snaphook e aperta o botão sem dó para destravar a entrada.",
+     "src_inicio": 888.6,
+     "src_fim": 895.7,
+     "en": "Find the purple part on the snaphook and hit the button without mercy to unlock the entrance."
+    },
+    {
+     "texto": "Desliga o alarme na parede para subir de nível e pega a senha do cofre de uma vez.",
+     "src_inicio": 899.4,
+     "src_fim": 908.7,
+     "en": "Turn off the alarm on the wall to level up and grab the safe password right away."
+    },
+    {
+     "texto": "Bora entrar na próxima sala e agachar pra ninguém te ver pela janela.",
+     "src_inicio": 908.7,
+     "src_fim": 912.5,
+     "en": "Let's go into the next room and crouch so nobody sees you through the window."
+    },
+    {
+     "texto": "Abra o cofre rapidinho pra garantir aquela grana extra e os brindes, mano.",
+     "src_inicio": 912.5,
+     "src_fim": 917.6,
+     "en": "Open the safe real quick to guarantee that extra cash and goodies, bro."
+    },
+    {
+     "texto": "Depois desliga o circuito fechado na mesa atrás de você para zerar os riscos.",
+     "src_inicio": 917.6,
+     "src_fim": 922.5,
+     "en": "Then turn off the closed circuit on the desk behind you to eliminate risks."
+    },
+    {
+     "texto": "Assim você farmou todo o nível de perfil profissional necessário ali de forma limpa.",
+     "src_inicio": 922.5,
+     "src_fim": 927.5,
+     "en": "This way you farmed all the professional profile level needed right there cleanly."
+    },
+    {
+     "texto": "Na minha visão, lidar com a parte da frente da loja serve só pela grana mesmo.",
+     "src_inicio": 927.5,
+     "src_fim": 934.4,
+     "en": "In my view, dealing with the front part of the store is just for the cash itself."
+    }
+   ]
+  },
+  {
+   "id": "08",
+   "titulo": "GTA 6 Roubo Frontal vs Furtivo Qual o Melhor Estilo",
+   "titulos_alternativos": [
+    "Qual a Melhor Estratégia de Roubo no GTA 6",
+    "2 Formas de Assaltar Lojas no GTA 6"
+   ],
+   "gancho_tela": "ROUBO FRONTAL VS FURTIVO",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra a diferenca entre roubo frontal e furtivo no GTA 6.\nVeja como farmar grana e xp sem chamar a policia.\nQual estilo de assalto voce prefere no jogo?",
+   "hashtags": [
+    "#GTA6",
+    "#GamePlay",
+    "#DicasGTA",
+    "#Jogos"
+   ],
+   "palavras_chave": [
+    "GTA 6 roubo furtivo",
+    "GTA 6 assalto",
+    "GTA 6 furtivo vs frontal",
+    "GTA 6 guia criminal"
+   ],
+   "comentario_fixado": "Voce prefere roubar na base da furtividade ou no tiro e grito? Comenta aqui embaixo!",
+   "titulo_en": "GTA 6 Loud vs Stealth Heist Guide",
+   "descricao_en": "Compare loud and stealth robberies in GTA 6.\nLearn how to make money without police attention.\nWhich heist style is your favorite?",
+   "thumb": {
+    "frame_s": 986.3,
+    "texto": "FRONTAL OU FURTIVO",
+    "destaque": "FURTIVO",
+    "elemento": "Personagem apontando arma na joalheria com duas opcoes na tela",
+    "seta": "Apontando para o saco de dinheiro",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "ROUBO PERFEITO",
+     "LOUCO OU LIMPO"
+    ],
+    "prompt_en": "YouTube thumbnail style, high contrast, vibrant colors, GTA 6 character holding weapon in jewelry store, split screen concept showing loud and stealth, large white text with black outline and yellow highlight FURTIVO, red arrow, yellow border, professional gamer style"
+   },
+   "falas": [
+    {
+     "texto": "Se liga, mano, quer manter tudo rápido e suave? Desliga o circuito e vaza pros fundos.",
+     "src_inicio": 934.4,
+     "src_fim": 945.3,
+     "en": "Listen up, bro, want to keep it fast and smooth? Turn off the circuit and slip to the back."
+    },
+    {
+     "texto": "Agora, se você quer mais risco e recompensa, dá pra invadir a parte da frente.",
+     "src_inicio": 945.3,
+     "src_fim": 953.9,
+     "en": "Now, if you want more risk and reward, you can just storm the front part."
+    },
+    {
+     "texto": "Bota a arma pra jogo e ameaça todo mundo individualmente pra controlar a situação.",
+     "src_inicio": 953.9,
+     "src_fim": 966.8,
+     "en": "Draw your weapon and threaten everyone individually to keep the situation under control."
+    },
+    {
+     "texto": "Eles colocam o dinheiro na mesa e você limpa as joias das vitrines.",
+     "src_inicio": 966.8,
+     "src_fim": 974.8,
+     "en": "They put the cash on the table and you loot the jewels right out of the display cases."
+    },
+    {
+     "texto": "Algumas pedras preciosas não dão, mas as joias dão pra levar, mano, se liga nisso.",
+     "src_inicio": 974.8,
+     "src_fim": 986.3,
+     "en": "Some precious stones do not work, but the jewelry is totally takeable, bro, check it out."
+    },
+    {
+     "texto": "Só que fazer barulho quebrando as vitrines atrai pedestres que chamam a polícia na hora.",
+     "src_inicio": 986.3,
+     "src_fim": 997.5,
+     "en": "Only thing is, making noise smashing cases attracts pedestrians who will call the cops right away."
+    },
+    {
+     "texto": "Mas calma, tem mais, porque se for limpo, ninguém percebe e você garante grana máxima sem disparar tiros.",
+     "src_inicio": 997.5,
+     "src_fim": 1011.6,
+     "en": "Hold on though, there is more, because if you go clean, nobody notices and you guarantee max cash without firing shots."
+    },
+    {
+     "texto": "Na minha visão, farmar o perfil profissional na frente é opcional, mas vale muito a pena.",
+     "src_inicio": 1011.6,
+     "src_fim": 1019.3,
+     "en": "In my view, grinding your criminal profile up front is optional, but totally worth it."
+    },
+    {
+     "texto": "Depois é só jogar os sacos no carro pra liberar espaço pro próximo mercadinho.",
+     "src_inicio": 1019.3,
+     "src_fim": 1027.2,
+     "en": "Then you just throw the bags in the car to free up space for the next little store."
+    },
+    {
+     "texto": "Ninguém viu nada, polícia zero e o bônus de controle tá garantido, simples assim.",
+     "src_inicio": 1027.2,
+     "src_fim": 1037.6,
+     "en": "Nobody saw a thing, zero police heat, and the control bonus is locked in, simple as that."
+    }
+   ]
+  }
+ ]
+}

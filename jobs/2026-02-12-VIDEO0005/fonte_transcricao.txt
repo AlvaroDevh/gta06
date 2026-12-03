@@ -1,0 +1,291 @@
+[0.0-5.1] One of the biggest new systems in GTA 6 is your criminal profile.
+[5.1-8.6] And depending on how you've been playing the game, you might be making things a lot
+[8.6-11.9] harder on yourself without even knowing it.
+[11.9-15.4] Becoming a professional comes with some very useful gameplay benefits.
+[15.4-19.5] It can help you work towards the best ending in the game, and once you really understand
+[19.5-24.4] how robberies actually work, you can improve your criminal profile and become a professional
+[24.4-26.3] all while making a ton of money.
+[26.3-30.3] in today's video, we're going to show you exactly how this system works, what you should
+[30.3-35.4] and shouldn't be doing, and some useful rubbery tips and tricks to help you become a professional.
+[35.4-40.7] If you've played Red Dead Redemption 2 before, the criminal profile system in GTA 6 is somewhat
+[40.7-45.2] similar to the Honor system there, although this time, it's more about how you conduct
+[45.2-49.3] yourself while doing criminal activities. There's five different profiles in the
+[49.3-54.0] game, starting with professional, followed by hardened, then eventually violent, and
+[54.0-57.8] eventually, psycho and finally, irredeemable.
+[57.8-61.9] Both Jason and Lucia have their own individual profiles with this, so it's possible for
+[61.9-65.7] one character to be a professional, while the other is actually a psycho.
+[65.7-68.8] It's also good to know that this can actually influence some of your character's actions
+[68.8-70.6] and how they behave and talk.
+[70.6-74.6] You can quickly check your current profile at any time by holding right on the d-pad
+[74.6-77.3] and looking at the icons next to their portraits.
+[77.3-81.1] Or you can go into the map and then tab over to the Jason and Lucia tab, and
+[81.1-85.1] and then see all of their individual stats and details including their criminal profile.
+[85.1-89.8] What the criminal profile does at a top level is affect how you replenish your focus ability
+[89.8-93.8] which is extremely useful, it's that slow motion mode where you can really aim at particular
+[93.8-95.0] parts of enemies.
+[95.0-99.8] When you are professional or hardened, the first two tiers, any non-lethal takedowns you
+[99.8-103.6] do such as shooting enemies in the legs or arms which is shown with yellow zones
+[103.6-107.2] and yellow hit markers will actually replenish your focus.
+[107.2-111.2] Whereas when you're violent or psycho, the game rewards you with focus for getting headshots
+[111.2-115.3] and lethal kills, which is shown in the red zones and red hit markers.
+[115.3-119.4] Once you reach psycho though, the police actually become a lot more aggressive towards you.
+[119.4-123.7] They often shoot you on sight, and you actually lose the ability to surrender to them.
+[123.7-128.4] If you start to see cracks appearing in your psycho icon, that is a warning that you're
+[128.4-130.2] approaching irredeemable.
+[130.2-133.3] Unlike the other four profiles where you can move up and down between them, if you
+[133.3-137.8] push yourself all the way to irredeemable, this is a permanent change that you cannot
+[137.8-141.6] revert. So you want to be very careful when you start seeing that happen.
+[141.6-145.0] Perhaps the biggest reason to pay attention to all of this though is the ending of the
+[145.0-149.7] game. Without any spoilers, the criminal profiles of Jason and Lucia, as well as their relationship
+[149.7-154.8] strength and your family savings, plus certain story decisions all influence the ending
+[154.8-158.8] outcome. So if you're aiming to get the best possible first playthrough, we would
+[158.8-163.2] recommend working towards being a professional on both characters and keeping some manual
+[163.2-167.2] saves just in case anything goes wrong. Before anything else, we would recommend heading
+[167.2-172.1] into your settings, going to UI and then the HUD notifications and making sure you have
+[172.1-175.9] criminal profile notifications enabled. This means whenever you do something that
+[175.9-179.8] affects your profile, you'll immediately get feedback on the side of your screen,
+[179.8-183.1] and this makes it much easier to understand what's happening and whether the game is
+[183.1-186.0] rewarding or penalizing you for something you've done.
+[186.0-190.2] One of the biggest changes you can do to work towards this is to change how you approach
+[190.2-191.9] and tackle combat.
+[191.9-195.6] You may be used to automatically going for headshots like you perhaps did in previous
+[195.6-200.3] GTA games, but in this one you want to try going for more non-lethal methods.
+[200.3-204.6] This means you want to aim for those yellow hit marker zones, which means you can incapacitate
+[204.6-206.3] an enemy rather than kill them.
+[206.3-210.4] If you continue to attack people that have already surrendered or are running away, this
+[210.4-213.0] can negatively impact your criminal profile.
+[213.0-217.9] So the focus system is very useful for non-lethal combat as it allows you to line up those leg
+[217.9-223.0] or arm shots really easily, and you can make use of melee and stealth takedowns too.
+[223.0-226.3] Something that's important to understand though is that acting in self-defense, making
+[226.3-231.2] threats and performing certain other actions are all required during the story and this
+[231.2-232.7] won't work against your profile.
+[232.7-237.9] It's just the unnecessary violence that you choose to do in the open world and around
+[237.9-242.1] different story moments that can really affect it, such as deliberately harming civilians,
+[242.1-245.5] killing animals or attacking people, that's what you want to avoid.
+[245.5-249.1] The same applies to your encounters with the police and where you shoot them and how you
+[249.1-250.1] handle it.
+[250.1-253.6] But it's good to know that getting a high wanted level doesn't actually mean you've
+[253.6-255.1] damaged your criminal profile.
+[255.1-257.0] It just depends how you got those stars.
+[257.0-261.7] For instance, robbing a place without harming anyone will actually increase your professional
+[261.7-264.4] standing even though you'll get wanted stars.
+[264.4-268.6] There's also opportunities throughout the story to resolve different situations peacefully
+[268.6-270.7] and that can help you work towards it too.
+[270.7-274.2] The awesome thing to know is that some of the best opportunities to become a professional
+[274.2-278.4] come from the open world activities that you can do and you can make money while doing
+[278.4-280.4] it such as with robberies.
+[280.4-285.1] But what's the point of all of this if you can't look good like a true professional?
+[285.1-290.3] And while this is an optional step, coming over here to the Tucci shop on Ocean Beach
+[290.3-295.3] is going to be the best place to get yourself an awesome looking suit and outfit for both
+[295.3-300.5] Jason and Lucia so you can go around doing these robberies looking like a proper professional.
+[300.5-304.1] Of course, well, you want it optional, but you might as well look the part if you're going
+[304.1-306.1] to play the part if you know what I mean.
+[306.1-309.9] This shop already has a full outfit that you can just buy that basically gets you most
+[309.9-315.1] of the way there, but you can also get a really nice outfit here for Lucia and there's
+[315.1-320.0] other options too on the racks, individual pieces that you can basically mix and match
+[320.0-322.8] together to make the perfect fit for you.
+[322.8-326.0] But once you've picked out everything you like and have made your set, whether
+[326.0-330.0] it's the pre-made one or not, make sure to add it to the trunk of your car so you
+[330.0-334.5] you can then switch in or out of it before or after those robberies, you know, to help with
+[334.5-336.1] the police detection.
+[336.1-340.4] Now before we get going with it, you will want to make yourself have a good load out that's
+[340.4-344.8] going to make being a professional a lot easier, particularly when it comes to having a silencer
+[344.8-345.8] on your weapons.
+[345.8-350.0] So make your way to any of the ammunition gun stores that are all around the map,
+[350.0-351.0] such as this one.
+[351.0-355.0] And then I recommend grabbing a few particular weapons to start with.
+[355.0-359.3] We're going to go with a pistol and the ES 9 is a very early unlock that's actually
+[359.3-362.9] very good and very easy to kit out.
+[362.9-365.1] You can slap on a suppressor on this thing.
+[365.1-367.8] I recommend doing the number six suppressor,
+[367.8-368.8] the aftermath one.
+[368.8-370.0] This is the best one.
+[370.0-371.9] And this is just gonna help you keep
+[371.9-373.9] stealthy when you are in those robberies
+[373.9-376.2] so you don't alert everyone on the police don't come sooner.
+[376.2-378.2] I also like slapping on a bigger magazine
+[378.2-379.8] because you can have up to 30 shots
+[379.8-381.4] with this thing without reloading.
+[381.4-383.2] Another cool thing to know is that shotguns
+[383.2-385.0] are actually incredibly good
+[385.0-387.0] when you are going for non-lethal kills.
+[387.0-388.6] I know it sounds counterintuitive,
+[388.6-390.1] but that's just how they work.
+[390.1-392.0] You can even slap a suppressor on this
+[392.0-394.2] and actually remove the stock from it,
+[394.2-395.6] which will lower its accuracy,
+[395.6-398.2] further making those knockouts more common
+[398.2-399.2] rather than instant kills.
+[399.2-400.9] So shotgun surprisingly good.
+[400.9-404.1] Finally, I do recommend picking up some kind of long arm
+[404.1-406.5] with an increased magazine and suppressor on it.
+[406.5-408.8] So something like the Duke 556
+[408.8-410.8] is another early unlock that you can kit out
+[410.8-413.6] with some cash or once you unlock your bank account
+[413.6-416.3] so you can get most of these things pretty early
+[416.3-418.4] and start robbing in a professional way.
+[418.4-422.4] You can see here you can even give it some nice color decals, make it golden.
+[422.4-425.4] But if you want to just pick up a few things in the open world,
+[425.4-430.4] here is two options to add to your arsenal that basically fit this playstyle perfectly.
+[430.4-435.9] The first we have here is this AR which comes suppressed and has the black and gold aesthetic,
+[435.9-437.4] which is really, really nice.
+[437.4-441.4] We're gonna come up to Mariana County here just south of the grass rivers
+[441.4-444.4] and you will find a big guarded manor house.
+[444.4-448.4] you will have to fight a few enemies around this area, make your way into the upper floor
+[448.4-452.0] of the manor house and in the back corner of the building, you will find it there to pick
+[452.0-453.0] up.
+[453.0-458.0] There's also this really nice assassin nipper, which I think is some kind of James Bond reference.
+[458.0-460.5] This one can be grabbed pretty much right at the start of the game.
+[460.5-463.7] It's on this little cluster of islands, just near the starting area.
+[463.7-466.9] It's on this exact spot where the point is on the sand.
+[466.9-470.6] There'll be a boat and you can open up this compartment on the boat and grab it
+[470.6-471.6] for free.
+[471.6-476.0] you can either make these yourself in a gunshot or just grab them for free to add to your kit.
+[476.0-480.2] Now once you reach chapter 2 you'll start unlocking more opportunities to rob businesses
+[480.2-484.4] across Leonida. There's quite a few mechanics here that are worth understanding and if you
+[484.4-489.3] hover over these businesses on your map you'll be able to see their estimated take value alongside
+[489.3-494.8] their security level which is divided into low, medium and high and the size of the store.
+[494.8-499.1] This information is all very useful when deciding what activities you want to take on
+[499.1-505.9] and I advise looking for small stores with decent take values and ideally ones that have back entrances
+[505.9-510.2] or small stores that are close to each other so you can hit them one after another.
+[510.2-514.7] Now there are three major gameplay mechanics that are involved in robberies as well as affecting
+[514.7-520.1] your criminal profile which is controlling the crowd, disabling the alarms and removing the
+[520.1-525.1] CCTV footage. Controlling the crowd in a store is where having both Jason and Lucia together
+[525.1-530.1] can be super helpful. After chapter 2 you can ask your partner to travel with you and this means
+[530.1-534.1] they will assist you in robberies and take your lead. And they also have the benefit of being
+[534.1-538.3] able to carry more loot bags as you have two characters and you can pass them between each other.
+[538.3-542.7] On smaller jobs, you may not need that assistance but the difference is very noticeable when you
+[542.7-547.8] start going for bigger businesses. You'll also notice that Alarms and CCTV are two different
+[547.8-553.4] systems. Alarms will affect the police response time but CCTV just contributes towards the
+[553.4-557.7] evidence that the authorities will have against tracking your character down. So being recorded
+[557.7-562.0] on camera doesn't really mean the police are on their way, but if the alarm gets tripped,
+[562.0-563.0] that does.
+[563.0-567.2] Focus is also really useful for this because it highlights the different interactable objects
+[567.2-571.5] throughout your environment around you, including when you're robbing places. We recommend
+[571.5-575.2] getting familiar with looking for glowing objects while doing robberies so you can
+[575.2-580.0] find the areas where the alarm and the CCTV footage can be disabled. After removing
+[580.0-583.9] these systems, they will actively contribute towards making you a professional in your
+[583.9-586.7] criminal profiling, which you'll see on the side of the screen.
+[586.7-590.8] Plus, as you progress through Chapter 3, you'll unlock a piece of equipment called the Snap
+[590.8-591.8] Gun.
+[591.8-595.7] This is unlocked by doing optional quests for Yasmadi and stealing jewelry for him, and
+[595.7-598.5] after you bring back a few of them, he will just give it to you.
+[598.5-602.8] This gives you the option to unlock locked and alarmed doors without tripping the
+[602.8-606.6] alarm, which makes getting into the back of stores an absolute breeze.
+[606.6-610.8] To be honest, the difference between what you're able to do in Chapter 1 and 2 versus Chapter
+[610.8-614.7] 3 is quite substantial, so if you're finding these things difficult or you don't have all
+[614.7-618.2] of these things available to you, you really just want to progress through the story a
+[618.2-619.9] little further until you do.
+[619.9-623.2] There's also quite a lot of variety in the loot you can collect.
+[623.2-628.4] There's cash registers, de-display cases, some places have safes, others have lockboxes,
+[628.4-630.6] and they all give you different amounts of money.
+[630.6-634.4] But if prioritizing improving your criminal profile is what you're after, sometimes
+[634.4-639.8] a smaller payout with a perfectly clean getaway is much better than trying to get absolutely
+[639.8-642.1] everything and ending up in a big firefight.
+[642.1-646.1] So keep your eye on those profile notifications throughout Rubberies, and you'll often see
+[646.1-651.6] multiple positive notifications after a single successful Rubbery for the alarm disabling,
+[651.6-656.3] the CCTV removing, for having no casualties and for doing a clean getaway.
+[656.3-659.7] If you're specifically looking to improve your criminal profile while still making
+[659.7-664.8] plenty of money, we would recommend focusing strictly on small jewelry stores.
+[664.8-669.1] These open up after Chapter 3 and while you can do larger businesses with a higher potential
+[669.1-674.1] payout, the smaller locations are much easier and faster to complete and seem to give the
+[674.1-678.6] same amount of criminal profile gains, but much faster because the stores smaller and
+[678.6-679.6] easier to rob.
+[679.6-682.7] Also, businesses gradually replenish their stock.
+[682.7-686.5] Plus you can see where you've previously hit, so wait for it to restock, then
+[686.5-691.3] return later on to easily farm that professional criminal profile level. As you progress through
+[691.3-695.9] the game, you'll also unlock different fences each that specialize in certain types of stolen
+[695.9-700.3] goods. You can compare their prices on the map, with offers ranging from very low to
+[700.3-704.5] very high, and it's worth checking this before selling out your entire stash of
+[704.5-708.7] goodies. Because you can get thousands more from picking the right type of fence. For
+[708.7-713.3] example, Yasmadi is great for jewellery and marked bills, while Tyrone specializes
+[713.3-716.4] and narcotics, so drop them off accordingly.
+[716.4-720.3] Let's put all of this together and I'll give you some examples of how you want to aim for
+[720.3-721.8] things to go down.
+[721.8-726.7] This Donovan Banks & Co. small high end jewellery store is actually really good because it's
+[726.7-732.0] a small store with a medium payout and as you can see on the map it has a back entrance
+[732.0-737.1] that goes into a car park area and this is perfect for farming the professional criminal
+[737.1-738.5] profile.
+[738.5-742.3] What I recommend doing to make it as smooth as possible is bring your car around the
+[742.3-746.9] back of the building, reverse it so you can drive straight out as soon as you need to get
+[746.9-751.2] out of there, pop out your vehicle and what I like to do is pop open the trunk because
+[751.2-756.0] it will stay open so we can throw the actual stash bag in there afterwards.
+[756.0-760.1] Here you will see the back door, now putting on a mask is optional that will help if you
+[760.1-764.3] do eventually get spotted in order to sneak away but that's pretty much optional otherwise.
+[764.3-767.9] Then walk up to the door and use your snapbook, this is how we can gain access to the
+[767.9-773.7] back of buildings like banks, jewellery stores, thrift stores without actually setting off an alarm.
+[773.7-778.5] Inside you will usually find one or two guards, but because you're catching them fully by surprise
+[778.5-783.4] they'll be relaxed on their phone meaning you can just walk up and stealth melee them. You could
+[783.4-787.2] also shoot them in the arm or the leg with a suppressed weapon, whatever works for you,
+[787.2-791.9] but melee is obviously the cleanest. Then make your way through the back rooms of these buildings.
+[791.9-795.5] You can use focus mode to have a little look around. You can see we have the safe over there,
+[795.5-799.9] so we just need to find the pin. But first we want to pull out that CCTV footage giving us
+[799.9-804.6] criminal profile level as you can see on the side. Now we have the safe pin, we can also disable the
+[804.6-808.4] alarms which will give us even more professional criminal profile which again you can see on the
+[808.4-813.1] side with the little icon. We can then pop open the save with the code we just got by doing all
+[813.1-818.3] of this really quickly without any alarms or anyone being alerted. We can then take the most
+[818.3-822.8] high value goodies from the safe here and if you purely want to farm the professional
+[822.8-827.1] criminal profile, I would suggest just leaving now. Because you've done all of the things that give
+[827.1-831.9] you that XP and you can get a clean getaway bonus by just going in your car and leaving.
+[831.9-836.2] But if you do want to get more money instead of more profile, of course you can go to the front
+[836.2-840.8] of the store, barge open the door, steal all of the jewelry. Let me give you another example though,
+[840.8-845.8] the Richardson Jewelry and Diamond Store here on the map is another fantastic one to hit
+[845.8-850.9] because it is a, it says large but it's actually a small store that also has a back
+[850.9-856.3] entrance down an alleyway which again we can use in our favor to hit up and farm this criminal
+[856.3-861.2] profile level and money. So we just drove past the front of the store there but if we swing around
+[861.2-865.9] to the side you will see there is a little side alley here which out for any cars on the way
+[865.9-870.6] then what I like to do is just back up a bit into the alleyway and hop out so we can get a
+[870.6-875.5] clean drive away saving as much time as possible. Again my preferred method is to pop open the
+[875.5-882.2] trunk to throw the stash bags in after, then again pop on your mask or sunglasses, go up
+[882.2-887.6] to the back door and snap hook that back door open with brints and repeat the same process
+[887.6-888.6] here again.
+[888.6-893.1] Of course with the snap hook you want to look for the most purpley section and then spam
+[893.1-895.7] R2 while you hold that direction.
+[895.7-898.4] Sometimes in the back of the stores the security guards might be out the front so
+[898.4-899.4] it's even easier.
+[899.4-903.1] You can see here we can disable the alarm on the wall, that will give us more criminal
+[903.1-908.7] profile level, we can look around and boom we then have the uh the actual code for the safe,
+[908.7-912.5] we can then just go into the next room and i'm gonna crouch here so they don't see us through the
+[912.5-917.6] window, we can pop open the safe to get all of that extra money and goodies while we're here
+[917.6-922.5] and then we can actually disable the CCTV on the desk behind us afterwards and again that's
+[922.5-927.5] the perfect time to just up and leave. You've basically farmed all of the criminal profile
+[927.5-932.0] level that you can for professional and just actually doing the front of the store is only
+[932.0-934.4] purely for money as said before.
+[934.4-939.4] So let's take out this CCTV footage and then again as said if you just purely want
+[939.4-943.3] to farm that professional level and keep things smooth and quick then you want to make your
+[943.3-945.3] way out the back and go back to your car.
+[945.3-948.8] If you're feeling a little spicy though and you want a bit more risk reward and a bit
+[948.8-952.9] more money then what you can do is as you can see here we can break our way into the
+[952.9-953.9] actual front part.
+[953.9-958.1] We want to basically raise our gun and spam square to threaten all of them.
+[958.1-960.5] We want to threaten all of them individually.
+[960.5-966.8] will cause them all to go on the ground, control the situation, they will hopefully put the
+[966.8-970.5] cash on the actual desk when you threaten them and of course then you can make your
+[970.5-974.8] way and steal all of the jewelry inside all of the display cabinets.
+[974.8-979.2] Some display cabinets have things like geodes and precious rocks in them, you can't take
+[979.2-982.8] them, you can only really take the jewelry, some of them aren't smashable and stealable
+[982.8-986.3] and others are, but this is just a way to get more money, but it is adding a
+[986.3-990.3] bit more risk because you do make a lot of noise smashing these and if people walk
+[990.3-994.4] along on the street, they may then call in the cops and the cops may come even though all
+[994.4-997.5] the alarms and CCTV is disabled.
+[997.5-1001.1] That's just something to be aware of, but in this instance as you'll see here, no one
+[1001.1-1004.4] was made aware, the whole thing went cleanly, there were no casualties, I didn't have to
+[1004.4-1008.9] shoot a single shot, the whole thing stayed very professional and we got maximum money
+[1008.9-1011.6] because we still came to the front of the store anyway.
+[1011.6-1017.1] But in terms of purely farming professional as a criminal profile level, you don't
+[1017.1-1019.3] need to do the front, it's entirely optional.
+[1019.3-1023.5] Either way though, you want to make your way back to your car, dump your bags in your car
+[1023.5-1027.2] to free up a bit of space for the next store you plan to hit, and then you can just get
+[1027.2-1028.4] out scot-free.
+[1028.4-1033.0] Again, no one saw anything, the police aren't alerted, and we got the controlled bonus there
+[1033.0-1037.6] at the end, giving us even more professional, criminal profiling level.
+[1037.6-1038.9] And guys, that's pretty much it.
+[1038.9-1041.9] We're going to have more videos coming your way soon, we have loads of guides already
+[1041.9-1045.6] on the channel, so have a peruse, see if there's anything for you, and a like,
+[1045.6-1047.4] comment or share goes a real long way.
+[1047.4-1051.3] really appreciate all of your support thank you so much and do subscribe because we'll be back
+[1051.3-1057.4] with more on GTA 6 coming your way very very soon. Here at ARRx Gaming we're two friends who love to
+[1057.4-1063.4] play games. You have me paradise as well as 2-6. Our goal is to keep the videos as concise as
+[1063.4-1067.5] possible by cutting out any of the fluff and focusing on what really matters with high quality
+[1067.5-1072.4] videos. So make sure you're subscribed down below for more videos on your favorite games coming
+[1072.4-1074.2] very, very soon.
