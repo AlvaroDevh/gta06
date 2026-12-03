@@ -1,0 +1,689 @@
+{
+ "titulo_original": "25 RAREST & UNIQUE Weapons In GTA 6!",
+ "canal": "T5G",
+ "url": "//www.youtube.com/watch?v=9xMbR50qO4Q",
+ "titulo_serie": "Armas Secretas e Raras em GTA 6",
+ "hashtags_gerais": [
+  "gta6",
+  "gaming",
+  "curiosidades",
+  "easteregg",
+  "dicas"
+ ],
+ "config": {
+  "seguranca": "familia"
+ },
+ "partes": [
+  {
+   "id": "01",
+   "titulo": "GTA 6: Armas Secretas no Motel e Ferro-Velho",
+   "titulos_alternativos": [
+    "Como achar armas secretas no motel do GTA 6",
+    "2 armas escondidas que você precisa pegar no GTA 6"
+   ],
+   "gancho_tela": "ARMAS SECRETAS DO MOTEL",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Quer achar armas secretas de graça no GTA 6? Veja onde pegar o lança-granadas e o fuzil de ouro. Qual dessas armas você vai buscar primeiro?",
+   "hashtags": [
+    "#gta6",
+    "#gta",
+    "#armassecretas",
+    "#dicasgta6"
+   ],
+   "palavras_chave": [
+    "gta 6 armas secretas",
+    "motel gta 6",
+    "ferro velho gta 6",
+    "lança granadas gta 6",
+    "fuzil de ouro gta 6"
+   ],
+   "comentario_fixado": "Você já achou o fuzil de ouro no ferro-velho? Comenta aí.",
+   "titulo_en": "GTA 6: Secret Weapons at Motel and Junkyard",
+   "descricao_en": "Want to find secret weapons for free in GTA 6? Check out how to get the grenade launcher and gold rifle. Which weapon will you grab first?",
+   "thumb": {
+    "frame_s": 29.9,
+    "texto": "ARMAS SECRETAS DO MOTEL",
+    "destaque": "SECRETAS",
+    "elemento": "Lança-granadas e fuzil no motel",
+    "seta": "Apontando para a pilha de papel higiênico",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "ACHEI O FUZIL DE OURO",
+     "ARMAS GRÁTIS NO GTA 6"
+    ],
+    "prompt_en": "YouTube thumbnail style, vibrant and high contrast, showing a motel garage in GTA 6 with a pile of toilet paper, secret weapons glowing, large bold white text with black outline and yellow highlight 'SECRETAS', red arrow pointing to the loot, curious gamer mood, 8k resolution"
+   },
+   "falas": [
+    {
+     "texto": "Mano, se liga nas armas secretas mais absurdas que você pode pegar de graça no GTA Seis!",
+     "src_inicio": 0.0,
+     "src_fim": 14.7,
+     "en": "Bro, check out the most absurd secret weapons you can get for free in GTA Six!"
+    },
+    {
+     "texto": "No Motel Sunrise em Questa, procure uma garagem marrom com papel higiênico na frente.",
+     "src_inicio": 14.7,
+     "src_fim": 29.9,
+     "en": "At the Sunrise Motel in Questa, look for a brown garage with toilet paper in front."
+    },
+    {
+     "texto": "Derrube essa pilha de papel higiênico pra farmar um lança-granadas e um fuzil camuflado insano!",
+     "src_inicio": 29.9,
+     "src_fim": 49.8,
+     "en": "Knock down that pile of toilet paper to farm an insane grenade launcher and camo rifle!"
+    },
+    {
+     "texto": "Agora, no ferro-velho da gangue M Sete em Hamlet, dá pra achar um fuzil de ouro puro.",
+     "src_inicio": 49.8,
+     "src_fim": 66.3,
+     "en": "Now, at the M Seven gang junkyard in Hamlet, you can find a pure gold rifle."
+    },
+    {
+     "texto": "Essa versão dourada do fuzil fica escondida debaixo de um toldo de metal no lado norte.",
+     "src_inicio": 66.3,
+     "src_fim": 77.9,
+     "en": "This golden version of the rifle is hidden under a metal awning on the north side."
+    },
+    {
+     "texto": "No capítulo dois, perto do trailer do Dunk em Port Gellhorn, você vai ver um sofá pendurado.",
+     "src_inicio": 77.9,
+     "src_fim": 88.8,
+     "en": "In chapter two, near Dunk's trailer in Port Gellhorn, you will see a hanging sofa."
+    },
+    {
+     "texto": "Dê um tiro no sofá, sente nele e desbloqueie o revólver Mustang trezentos e cinquenta e sete.",
+     "src_inicio": 88.8,
+     "src_fim": 99.9,
+     "en": "Shoot the sofa, sit on it, and unlock the Mustang three fifty-seven revolver."
+    },
+    {
+     "texto": "Esse revólver é muito forte, elimina inimigos com um disparo e você pega sem lutar contra ninguém.",
+     "src_inicio": 99.9,
+     "src_fim": 108.6,
+     "en": "This revolver is very strong, eliminates enemies with one shot and you get it without fighting anyone."
+    },
+    {
+     "texto": "No pântano de Sipelican Valley, existe uma cabana isolada cheia de surpresas que vale a visita.",
+     "src_inicio": 108.6,
+     "src_fim": 120.4,
+     "en": "In the Sipelican Valley swamp, there is an isolated cabin full of surprises worth visiting."
+    },
+    {
+     "texto": "O lugar tá destruído, mas entrando lá você pega o revólver Swamp Bait perto de um telefone.",
+     "src_inicio": 120.4,
+     "src_fim": 135.1,
+     "en": "The place is destroyed, but going inside you grab the Swamp Bait revolver near a phone."
+    },
+    {
+     "texto": "Se você atender o telefone da cabana, vai descobrir a história bizarra do que rolou por ali.",
+     "src_inicio": 135.1,
+     "src_fim": 148.9,
+     "en": "If you answer the cabin phone, you will discover the bizarre story of what happened there."
+    },
+    {
+     "texto": "Na varanda do lado esquerdo, perto dos jacarés, tá o rifle de precisão Cruel Huntsman.",
+     "src_inicio": 148.9,
+     "src_fim": 159.5,
+     "en": "On the left balcony, near the alligators, is the Cruel Huntsman sniper rifle."
+    },
+    {
+     "texto": "Já na Ilha Hyde, no norte do mapa, você toma um dardo tranquilizante e acorda preso num contêiner.",
+     "src_inicio": 159.5,
+     "src_fim": 172.1,
+     "en": "On Hyde Island, in the north of the map, you take a tranquilizer dart and wake up trapped in a container."
+    },
+    {
+     "texto": "Alguém vai tentar te caçar e você precisa correr nas torres pra achar armas e sobreviver.",
+     "src_inicio": 172.1,
+     "src_fim": 183.5,
+     "en": "Someone will try to hunt you down and you need to run to the towers to find weapons and survive."
+    },
+    {
+     "texto": "Mano, você vai achar pistola e escopeta, mas o caçador de armadura pesada tem um cachorro perigoso.",
+     "src_inicio": 183.5,
+     "src_fim": 194.7,
+     "en": "Bro, you will find a pistol and shotgun, but the heavy armor hunter has a dangerous dog."
+    },
+    {
+     "texto": "Ao eliminar ele, você garante o rifle de precisão Island Poacher com mira holográfica.",
+     "src_inicio": 194.7,
+     "src_fim": 208.4,
+     "en": "By eliminating him, you secure the Island Poacher sniper rifle with a holographic sight."
+    },
+    {
+     "texto": "Essa arma não serve pra modo furtivo, mas tem um dano absurdo que derruba qualquer inimigo.",
+     "src_inicio": 208.4,
+     "src_fim": 216.4,
+     "en": "This weapon is not for stealth mode, but it has absurd damage that drops any enemy."
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "titulo": "Armas secretas em Balcero no GTA 6",
+   "titulos_alternativos": [
+    "Onde achar o fuzil secreto em Balcero",
+    "2 armas apelonas escondidas no mapa"
+   ],
+   "gancho_tela": "ARMAS SECRETAS EM BALCERO",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra como achar a submetralhadora e o fuzil secreto em Balcero.\nUm passo a passo rápido para pegar loot raro no mapa.\nQual dessas duas armas você vai testar primeiro?",
+   "hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#dicasgta",
+    "#gamingbr"
+   ],
+   "palavras_chave": [
+    "armas secretas gta 6",
+    "balcero gta 6",
+    "submetralhadora gta 6",
+    "fuzil secreto gta 6",
+    "loot raro gta 6"
+   ],
+   "comentario_fixado": "Você prefere submetralhadora ou fuzil de longo alcance? Comenta aí!",
+   "titulo_en": "Secret Weapons in Balcero in GTA 6",
+   "descricao_en": "Find the secret submachine gun and rifle in Balcero.\nA quick guide to grab rare loot on the map.\nWhich weapon are you testing first?",
+   "thumb": {
+    "frame_s": 276.0,
+    "texto": "ARMA SECRETA BALCERO",
+    "destaque": "SECRETA",
+    "elemento": "Fuzil M306 perto da empilhadeira",
+    "seta": "Apontando para o rifle escondido",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "LOOT RARO EM BALCERO",
+     "ACHEI A SUBMETRALHADORA"
+    ],
+    "prompt_en": "YouTube Shorts thumbnail, GTA 6 gameplay scene in Balcero warehouse, a secret M306 rifle on a forklift, vibrant colors, high contrast, bold white text with black outline and yellow highlight 'SECRETA', red arrow pointing at the weapon, yellow border"
+   },
+   "falas": [
+    {
+     "texto": "No ferro-velho de Balcero, desça pelo alçapão do trailer azul pra encontrar uma cena bem bizarra.",
+     "src_inicio": 216.4,
+     "src_fim": 235.3,
+     "en": "At the Balcero scrapyard, go down the blue trailer hatch to find a really weird scene."
+    },
+    {
+     "texto": "Perto do corpo fica a submetralhadora Conspiracist Tipo Nove, com um pente em formato de dinamite.",
+     "src_inicio": 235.3,
+     "src_fim": 261.1,
+     "en": "Near the body is the Conspiracist Type Nine submachine gun with a dynamite-shaped magazine."
+    },
+    {
+     "texto": "Depois, vá até a loja de munição Black Eagle em Balcero e entre pela área de carga.",
+     "src_inicio": 261.1,
+     "src_fim": 276.0,
+     "en": "Then, go to the Black Eagle gun shop in Balcero and enter through the loading area."
+    },
+    {
+     "texto": "Elimine os funcionários, use a empilhadeira pra tirar os paletes e pegue o rifle M trezentos e seis.",
+     "src_inicio": 276.0,
+     "src_fim": 291.4,
+     "en": "Eliminate the staff, use the forklift to move the pallets, and grab the M306 rifle."
+    },
+    {
+     "texto": "Esse fuzil semi-automático tem silenciador e luneta, sendo uma opção meta insana pra abates distantes.",
+     "src_inicio": 291.4,
+     "src_fim": 298.8,
+     "en": "This semi-auto rifle has a suppressor and scope, being an insane meta option for long-range takes out."
+    },
+    {
+     "texto": "Se liga nessa cabana sinistra no sudoeste do vale: examine o chão e ligue a energia lá fora.",
+     "src_inicio": 298.8,
+     "src_fim": 314.6,
+     "en": "Check out this creepy cabin in the southwest of the valley: examine the floor and turn on the power outside."
+    },
+    {
+     "texto": "Acesse o computador usando a senha cleaves pra descobrir o código do cofre, que é zero zero sete dois.",
+     "src_inicio": 314.6,
+     "src_fim": 327.2,
+     "en": "Access the computer using the password cleaves to find the safe code, which is 0072."
+    },
+    {
+     "texto": "Derrote a criatura misteriosa, abra o cofre pra recolher muita grana e uma nova senha.",
+     "src_inicio": 327.2,
+     "src_fim": 343.2,
+     "en": "Defeat the mysterious creature, open the safe to collect a lot of cash and a new password."
+    },
+    {
+     "texto": "Digite zero dois um dois na casa de barcos pra farmar oito mil dólares e a submetralhadora VF5.",
+     "src_inicio": 343.2,
+     "src_fim": 359.9,
+     "en": "Type 0212 at the boathouse to farm eight thousand dollars and the VF5 submachine gun."
+    },
+    {
+     "texto": "Já em Wetman Bay, limpe o esconderijo dos pescadores pra achar o rifle Kingfisher W vinte e dois.",
+     "src_inicio": 359.9,
+     "src_fim": 372.1,
+     "en": "Over in Wetman Bay, clear out the fishermen hideout to find the Kingfisher W22 rifle."
+    },
+    {
+     "texto": "Essa arma silenciada com mira curta é perfeita pro seu gameplay furtivo, simples assim.",
+     "src_inicio": 372.1,
+     "src_fim": 378.3,
+     "en": "This silenced weapon with a short scope is perfect for your stealth gameplay, simple as that."
+    },
+    {
+     "texto": "Por fim, lá em Grass Rivers, bora invadir uma bela casa tomada por uma gangue rival.",
+     "src_inicio": 378.3,
+     "src_fim": 385.5,
+     "en": "Finally, over in Grass Rivers, let us raid a nice house taken over by a rival gang."
+    },
+    {
+     "texto": "Se liga mano, pula a cerca tapada por uma lona para entrar pelos fundos sem vacilar.",
+     "src_inicio": 385.5,
+     "src_fim": 392.4,
+     "en": "Listen up bro, jump the tarp-covered fence to enter through the back without hesitation."
+    },
+    {
+     "texto": "Depois de eliminar os caras, vai até a frente da casa para achar o fuzil dourado VFG um.",
+     "src_inicio": 392.4,
+     "src_fim": 400.5,
+     "en": "After eliminating the guys, go to the front of the house to find the VFG1 golden rifle."
+    },
+    {
+     "texto": "Essa belezinha é silenciosa, letal e dispara super rápido para acabar com os inimigos.",
+     "src_inicio": 400.5,
+     "src_fim": 408.5,
+     "en": "This beauty is silent, lethal, and fires super fast to finish off enemies."
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "titulo": "GTA 6 Onde Achar o Taco de Dinossauro Secreto",
+   "titulos_alternativos": [
+    "Como Pegar a Arma Secreta do Dinossauro em GTA 6",
+    "3 Passos para Achar o Taco Raro em GTA 6"
+   ],
+   "gancho_tela": "TACO DE DINOSSAURO SECRETO",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra onde achar o raro taco de dinossauro em GTA 6.\nUm segredo escondido no campo de golfe abandonado.\nQual arma secreta você quer ver no próximo vídeo?",
+   "hashtags": [
+    "#GTA6",
+    "#Jogos",
+    "#PlayStation",
+    "#Xbox",
+    "#Curiosidades"
+   ],
+   "palavras_chave": [
+    "taco de dinossauro gta 6",
+    "arma secreta gta 6",
+    "campo de golfe gta 6",
+    "itens raros gta 6"
+   ],
+   "comentario_fixado": "Você já achou esse taco no mapa ou ainda vai procurar?",
+   "titulo_en": "Where to Find the Secret Dinosaur Bat in GTA 6",
+   "descricao_en": "Find the rare dinosaur baseball bat hidden in GTA 6.\nA secret item located at the abandoned golf course.\nWhat other hidden weapons do you want to see?",
+   "thumb": {
+    "frame_s": 417.0,
+    "texto": "TACO SECRETO",
+    "destaque": "SECRETO",
+    "elemento": "O taco de beisebol com tema de dinossauro nas gaiolas de rebatidas",
+    "seta": "Apontando para o taco no campo de golfe",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "ARMA RARA GTA 6",
+     "ACHEI O TACO"
+    ],
+    "prompt_en": "YouTube thumbnail for GTA 6 secret dinosaur baseball bat at abandoned golf course batting cages, high contrast, vibrant colors, large bold text reading TACO SECRETO with yellow highlight, red arrow pointing at the bat, cinematic lighting, photorealistic"
+   },
+   "falas": [
+    {
+     "texto": "No capítulo dois, passa no campo de golfe abandonado em Kelly County para achar um segredo.",
+     "src_inicio": 408.5,
+     "src_fim": 417.0,
+     "en": "In chapter two, head to the abandoned golf course in Kelly County to find a secret."
+    },
+    {
+     "texto": "Olha só, nas gaiolas de rebatidas à direita tem o taco de baisebol Brontosaurus.",
+     "src_inicio": 417.0,
+     "src_fim": 425.3,
+     "en": "Look at that, in the batting cages on the right there is the Brontosaurus baseball bat."
+    },
+    {
+     "texto": "O taco não tem nada demais, mas tem uma pintura irada com tema de dinossauro.",
+     "src_inicio": 425.3,
+     "src_fim": 431.9,
+     "en": "The bat doesn't have anything special stats-wise, but it has an awesome dinosaur paint job."
+    },
+    {
+     "texto": "Em Permit Keys, acha um barco de madeira velho encalhado na praia.",
+     "src_inicio": 431.9,
+     "src_fim": 436.1,
+     "en": "In Permit Keys, find an old wooden boat stranded on the beach."
+    },
+    {
+     "texto": "Tira a tábua solta no centro dele para pegar a pistola silenciada assassin nipper.",
+     "src_inicio": 436.1,
+     "src_fim": 443.5,
+     "en": "Remove the loose board in the center of it to grab the assassin nipper silenced pistol."
+    },
+    {
+     "texto": "Tipo arma de espião, é uma ótima pedida para garantir loot bom no início do jogo.",
+     "src_inicio": 443.5,
+     "src_fim": 450.7,
+     "en": "Like a spy weapon, it is a great choice to secure good loot early in the game."
+    },
+    {
+     "texto": "A Guardian ES dezoito é uma pistola de três tiros perfeita para o meio termo.",
+     "src_inicio": 450.7,
+     "src_fim": 461.1,
+     "en": "The Guardian ES eighteen is a three-round burst pistol perfect for the midgame."
+    },
+    {
+     "texto": "Ela fica no pátio da Sabershipping em Vice City, bem no fundo de um armazém.",
+     "src_inicio": 461.1,
+     "src_fim": 477.0,
+     "en": "It is located in the Sabershipping yard in Vice City, right at the back of a warehouse."
+    },
+    {
+     "texto": "Mano, o jeito de conseguir a próxima arma é bizarro demais.",
+     "src_inicio": 477.0,
+     "src_fim": 480.7,
+     "en": "Bro, the way to get the next weapon is super weird."
+    },
+    {
+     "texto": "No capítulo três, vai até Crosstown entre nove da noite e quatro da manhã.",
+     "src_inicio": 480.7,
+     "src_fim": 488.3,
+     "en": "In chapter three, go to Crosstown between nine at night and four in the morning."
+    },
+    {
+     "texto": "Você vai ver um furry cercado pela polícia, tipo um absurdo total.",
+     "src_inicio": 488.3,
+     "src_fim": 493.4,
+     "en": "You will see a furry surrounded by the police, like total nonsense."
+    },
+    {
+     "texto": "Se ajudar ele a fugir, tu pode escolher doze mil e quinhentos dólares ou uma submetralhadora customizada.",
+     "src_inicio": 493.4,
+     "src_fim": 503.8,
+     "en": "If you help him escape, you can choose twelve thousand five hundred dollars or a custom submachine gun."
+    },
+    {
+     "texto": "A arma vem toda coberta por imagens de furry, aí vai de você usar isso.",
+     "src_inicio": 503.8,
+     "src_fim": 511.8,
+     "en": "The weapon comes covered in furry images, so it is up to you to use it."
+    },
+    {
+     "texto": "Quer uma faca sinistra? Lê o livro numa casa perto do farol de Saint Lucia.",
+     "src_inicio": 511.8,
+     "src_fim": 518.3,
+     "en": "Want a creepy knife? Read the book in a house near the Saint Lucia lighthouse."
+    },
+    {
+     "texto": "Depois, pega um barco com equipamento de mergulho e espera dar uma e meia da manhã.",
+     "src_inicio": 518.3,
+     "src_fim": 531.9,
+     "en": "Then, get a boat with scuba gear and wait until one thirty in the morning."
+    },
+    {
+     "texto": "Mergulha para achar um barco com um esqueleto e resgatar a faca amaldiçoada.",
+     "src_inicio": 531.9,
+     "src_fim": 539.2,
+     "en": "Dive to find a boat with a skeleton and rescue the cursed knife."
+    },
+    {
+     "texto": "Em Port Gellhorn, entra no depósito de barcos dominado por uma gangue.",
+     "src_inicio": 539.2,
+     "src_fim": 543.9,
+     "en": "In Port Gellhorn, enter the boat warehouse dominated by a gang."
+    },
+    {
+     "texto": "No prédio de dois andares à direita, você pega o fuzil Clunker cinco mil quinhentos e cinquenta e seis.",
+     "src_inicio": 543.9,
+     "src_fim": 552.3,
+     "en": "In the two-story building on the right, you grab the Clunker five thousand five hundred and fifty-six rifle."
+    },
+    {
+     "texto": "Lá dentro ainda rola pegar itens extras e um caminhão grátis para vender.",
+     "src_inicio": 552.3,
+     "src_fim": 562.1,
+     "en": "Inside you can still grab extra items and a free truck to sell."
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "titulo": "GTA 6 Pistola Secreta no Acidente de Parapente",
+   "titulos_alternativos": [
+    "Como achar a arma secreta do parapente em GTA 6?",
+    "Achei uma arma rara escondida em GTA 6"
+   ],
+   "gancho_tela": "PISTOLA SECRETA NO PARAPENTE",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra como achar uma pistola rara escondida no acidente de parapente em GTA 6.\nUm segredo bem escondido no mapa que vai te dar vantagem.\nQual arma secreta você quer ver primeiro no canal?",
+   "hashtags": [
+    "#GTA6",
+    "#GamerBR",
+    "#Jogos",
+    "#DicasGTA6",
+    "#PlayStation"
+   ],
+   "palavras_chave": [
+    "GTA 6 arma secreta",
+    "pistola parapente gta 6",
+    "localizacao armas gta 6",
+    "segredos gta 6",
+    "dicas gta 6"
+   ],
+   "comentario_fixado": "Você já achou essa pistola secreta no mapa?",
+   "titulo_en": "GTA 6 Secret Paraglider Gun Location",
+   "descricao_en": "Find the rare secret pistol hidden in the paraglider crash in GTA 6.\nA hidden spot on the map that gives you an early advantage.\nWhat secret weapon do you want to see next?",
+   "thumb": {
+    "frame_s": 565.0,
+    "texto": "PISTOLA SECRETA PARAPENTE",
+    "destaque": "SECRETA",
+    "elemento": "Parapente preso na arvore com pistola brilhando",
+    "seta": "Apontando para a arma",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "ARMA RARA NO MAPA",
+     "ACHEI ESTA PISTOLA"
+    ],
+    "prompt_en": "YouTube Shorts thumbnail for GTA 6, secret paraglider crash weapon, vibrant colors, high contrast, bold white text with black outline and yellow highlight on SECRETA, red arrow pointing at the pistol, professional gaming thumbnail style"
+   },
+   "falas": [
+    {
+     "texto": "No alto do condado de Mariana tem um acidente de parapente bizarro numa arvore, mano.",
+     "src_inicio": 562.1,
+     "src_fim": 571.9,
+     "en": "At the top of Mariana county there is a bizarre paraglider crash in a tree, bro."
+    },
+    {
+     "texto": "Basta atirar nas cordas para derrubar o equipamento e garantir a pistola Tern Nipper.",
+     "src_inicio": 571.9,
+     "src_fim": 577.8,
+     "en": "Just shoot the ropes to drop the gear and secure the Tern Nipper pistol."
+    },
+    {
+     "texto": "Essa arma colorida vem com mira holografica, perfeita para usar em primeira pessoa, se liga.",
+     "src_inicio": 577.8,
+     "src_fim": 586.9,
+     "en": "This colorful gun comes with a holographic sight, perfect for first-person use, check it out."
+    },
+    {
+     "texto": "La em Ambrosia, invada o esconderijo da gangue do capitulo final para achar uma espingarda.",
+     "src_inicio": 586.9,
+     "src_fim": 593.2,
+     "en": "Over in Ambrosia, raid the final chapter gang hideout to find a shotgun."
+    },
+    {
+     "texto": "A arma fica em um pedestal e e muito apelona para eliminar rivais rapidamente.",
+     "src_inicio": 593.2,
+     "src_fim": 599.5,
+     "en": "The weapon sits on a pedestal and is super overpowered to quickly eliminate rivals."
+    },
+    {
+     "texto": "Aproveite para roubar o carro customizado da gangue e garantir uma boa grana.",
+     "src_inicio": 599.5,
+     "src_fim": 609.0,
+     "en": "Take the opportunity to steal the customized gang car and secure good cash."
+    },
+    {
+     "texto": "Se procura um rifle de precisao solido, e so dar uma passada em Key Lento.",
+     "src_inicio": 609.0,
+     "src_fim": 613.8,
+     "en": "If you are looking for a solid precision rifle, just drop by Key Lento."
+    },
+    {
+     "texto": "Arrombe a porta da casa de um colecionador maluco para farmar otimos equipamentos.",
+     "src_inicio": 613.8,
+     "src_fim": 624.8,
+     "en": "Break into the crazy collector house door to farm great gear."
+    },
+    {
+     "texto": "O rifle de precisao SMS zero um fica logo ali na bancada da cozinha.",
+     "src_inicio": 631.9,
+     "src_fim": 637.7,
+     "en": "The SMS zero one sniper rifle is right there on the kitchen counter."
+    },
+    {
+     "texto": "O modelo base demora muito para liberar e custa mais de dois mil dolares, mano.",
+     "src_inicio": 637.7,
+     "src_fim": 643.3,
+     "en": "The base model takes forever to unlock and costs over two thousand dollars, bro."
+    },
+    {
+     "texto": "Ao sul de Hamlet, ajude dois cacadores atrapalhados que sofreram um acidente hilario.",
+     "src_inicio": 645.6,
+     "src_fim": 654.1,
+     "en": "South of Hamlet, help two clumsy hunters who suffered a hilarious crash."
+    },
+    {
+     "texto": "Leve a dupla para o hospital para ser recompensado com o rifle Hunter tres cinquenta.",
+     "src_inicio": 654.1,
+     "src_fim": 661.6,
+     "en": "Take the duo to the hospital to get rewarded with the Hunter three fifty rifle."
+    },
+    {
+     "texto": "Na base de Bobcat Key, ache o esconderijo da gangue com um fuzil dourado irado.",
+     "src_inicio": 673.1,
+     "src_fim": 679.4,
+     "en": "At the Bobcat Key base, find the gang hideout with an awesome golden rifle."
+    },
+    {
+     "texto": "O Lopulea esta no segundo andar do predio Brownton para voce adicionar ao inventario.",
+     "src_inicio": 679.4,
+     "src_fim": 689.6,
+     "en": "The Lopulea is on the second floor of the Brownton building for you to add to inventory."
+    },
+    {
+     "texto": "Em Permit Keys, procure por um barco destruido na agua para achar outra arma secreta.",
+     "src_inicio": 689.6,
+     "src_fim": 697.3,
+     "en": "In Permit Keys, look for a destroyed boat in the water to find another secret weapon."
+    },
+    {
+     "texto": "A espingarda Gorse quatro vinte e cinco tem suporte de municao que acelera o recarregamento.",
+     "src_inicio": 697.3,
+     "src_fim": 704.9,
+     "en": "The Gorse four twenty-five shotgun has ammo support that speeds up reloading."
+    },
+    {
+     "texto": "Essa belezinha e muito mais rapida e facil de usar do que as espingardas comuns.",
+     "src_inicio": 704.9,
+     "src_fim": 710.4,
+     "en": "This beauty is way faster and easier to use than regular shotguns, simples assim."
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "titulo": "A Pistola Secreta e Colorida em Vicedale no GTA 6",
+   "titulos_alternativos": [
+    "Como achar a pistola colorida secreta no GTA 6",
+    "2 passos para pegar a pistola rara de Vicedale"
+   ],
+   "gancho_tela": "PISTOLA SECRETA COLORIDA",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra como achar a pistola secreta e colorida em Vicedale no GTA 6.\nUm segredo bem escondido que poucos jogadores conhecem.\nQual outra arma rara você quer ver aqui?",
+   "hashtags": [
+    "#gta6",
+    "#gta6armas",
+    "#gtavicedale",
+    "#gta6segredos"
+   ],
+   "palavras_chave": [
+    "pistola colorida gta 6",
+    "armas raras gta 6",
+    "vicedale gta 6",
+    "como achar arma secreta gta 6"
+   ],
+   "comentario_fixado": "Você já achou essa pistola ou prefere outra arma no jogo?",
+   "titulo_en": "Secret Colorful Pistol in Vicedale GTA 6",
+   "descricao_en": "Find the secret colorful pistol in Vicedale in GTA 6.\nA hidden weapon that many players still missed.\nWhat rare gun should we find next?",
+   "thumb": {
+    "frame_s": 735.0,
+    "texto": "PISTOLA SECRETA",
+    "destaque": "SECRETA",
+    "elemento": "A pistola colorida sobre a mesa da cozinha",
+    "seta": "Apontando para a arma rara",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "ACHEI A RARA",
+     "ARMA COLORIDA"
+    ],
+    "prompt_en": "Close up of a unique colorful semi-automatic pistol on a kitchen counter in a video game, vibrant colors, highly detailed, YouTube thumbnail style, high contrast, bold white text with black outline and yellow highlight that reads PISTOLA SECRETA, red arrow pointing at the weapon, yellow border frame"
+   },
+   "falas": [
+    {
+     "texto": "Se liga nessa, a pistola mais estilosa e secreta do mapa fica escondida bem em Vicedale.",
+     "src_inicio": 710.4,
+     "src_fim": 714.5,
+     "en": "Check this out, the most stylish and secret pistol on the map is hidden right in Vicedale."
+    },
+    {
+     "texto": "Mano, achar esse item não é sorte, exige paciência e muita estratégia para não perder a viagem.",
+     "src_inicio": 714.5,
+     "src_fim": 718.6,
+     "en": "Bro, finding this item is not luck, it takes patience and strategy so you don't waste your trip."
+    },
+    {
+     "texto": "Antes de entrar no local da operação proibida, elimine os guardas usando uma arma silenciada.",
+     "src_inicio": 718.6,
+     "src_fim": 723.3,
+     "en": "Before entering the prohibited operation area, eliminate the guards using a silenced weapon."
+    },
+    {
+     "texto": "Isso evita confusão desnecessária e garante que você entre limpo no objetivo, simples assim.",
+     "src_inicio": 723.3,
+     "src_fim": 728.1,
+     "en": "This avoids unnecessary trouble and ensures you enter the objective clean, simple as that."
+    },
+    {
+     "texto": "Agora vem a parte boa, corre direto para a cozinha do lugar para garantir o seu loot.",
+     "src_inicio": 728.1,
+     "src_fim": 733.0,
+     "en": "Now comes the good part, run straight to the kitchen to secure your loot."
+    },
+    {
+     "texto": "A arma tá lá te esperando, com aquele visual colorido e totalmente exclusivo que todo mundo quer.",
+     "src_inicio": 733.0,
+     "src_fim": 738.0,
+     "en": "The weapon is there waiting for you, with that colorful and totally exclusive look everyone wants."
+    },
+    {
+     "texto": "Na minha visão, ter armas personalizadas assim deixa a exploração muito mais divertida no jogo.",
+     "src_inicio": 738.0,
+     "src_fim": 740.1,
+     "en": "In my view, having customized weapons like this makes exploring the game much more fun."
+    },
+    {
+     "texto": "Salva o vídeo para não esquecer e comenta aí se você já conhecia esse segredo.",
+     "src_inicio": 740.1,
+     "src_fim": 742.3,
+     "en": "Save the video so you don't forget and comment if you already knew this secret."
+    }
+   ]
+  }
+ ]
+}
