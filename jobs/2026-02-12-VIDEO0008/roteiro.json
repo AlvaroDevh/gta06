@@ -1,0 +1,686 @@
+{
+ "titulo_original": "The ONLY VEHICLES You ACTUALLY NEED In GTA 6",
+ "canal": "HarmNone",
+ "url": "https://www.youtube.com/watch?v=DJcwWuTUtHY",
+ "titulo_serie": "Os Únicos Veículos que Você Precisa no GTA 6",
+ "hashtags_gerais": [
+  "#gta6",
+  "#gta",
+  "#gtavi",
+  "#dicasdegames",
+  "#gamesbrasil"
+ ],
+ "config": {
+  "seguranca": "familia"
+ },
+ "partes": [
+  {
+   "id": "01",
+   "titulo": "GTA 6: O Melhor Sedã Urbano Pra Fuga",
+   "titulos_alternativos": [
+    "Qual É o Melhor Carro de Fuga no GTA 6?",
+    "3 Motivos Pro Schafter S Dominar no GTA 6"
+   ],
+   "gancho_tela": "O MELHOR CARRO DE FUGA NO GTA 6",
+   "gancho": "",
+   "serie": null,
+   "descricao": "O Benefactor Schafter S é o melhor sedã pra fuga no GTA 6.\nEle tem controle absurdo nas curvas e leva muito loot no porta-malas.\nQual carro você vai escolher pra fugir da polícia?",
+   "hashtags": [
+    "#gta6",
+    "#gta6veiculos",
+    "#gamesbr",
+    "#gtavicecity"
+   ],
+   "palavras_chave": [
+    "GTA 6 carros",
+    "Benefactor Schafter S",
+    "melhor carro fuga GTA 6",
+    "GTA 6 dicas",
+    "veículos GTA 6"
+   ],
+   "comentario_fixado": "Você prefere velocidade pura ou controle total na hora da fuga?",
+   "titulo_en": "GTA 6: The Best Urban Getaway Sedan",
+   "descricao_en": "The Benefactor Schafter S is the ultimate getaway sedan in GTA 6.\nIt delivers insane cornering grip and holds plenty of loot.\nWhich car will you pick to outrun the cops?",
+   "thumb": {
+    "frame_s": 78.5,
+    "texto": "MELHOR SEDÃ URBANO",
+    "destaque": "MELHOR",
+    "elemento": "Benefactor Schafter S fazendo curva em alta velocidade em Vice City",
+    "seta": "apontando para o sedã Schafter S desviando da viatura policial",
+    "emocao": "surpresa",
+    "alternativas": [
+     "O META DE FUGA",
+     "ADEUS POLÍCIA"
+    ],
+    "prompt_en": "High contrast YouTube Shorts thumbnail showing a sleek Benefactor Schafter S sedan speeding around a sharp corner in neon Vice City streets, police car chasing in the background, glowing streetlights, red arrow pointing at the car, bold white uppercase text with black outline saying 'MELHOR SEDÃ URBANO' with 'MELHOR' in bright yellow, vibrant yellow border, dynamic action angle."
+   },
+   "falas": [
+    {
+     "texto": "Esse é o melhor carro de fuga do GTA seis!",
+     "src_inicio": 0.0,
+     "src_fim": 5.5,
+     "en": "This is the best getaway car in GTA six!"
+    },
+    {
+     "texto": "E você não vai precisar gastar quase nada de grana pra ter ele.",
+     "src_inicio": 5.5,
+     "src_fim": 11.3,
+     "en": "And you won't need to spend almost any money to get it."
+    },
+    {
+     "texto": "Se eu começasse minha conta hoje, focaria direto nessa máquina absurda.",
+     "src_inicio": 11.3,
+     "src_fim": 20.0,
+     "en": "If I started fresh today, I'd head straight for this insane ride."
+    },
+    {
+     "texto": "Ele resolve tudo na cidade, desde despistar a polícia até carregar seu loot.",
+     "src_inicio": 20.0,
+     "src_fim": 30.0,
+     "en": "It solves everything in the city, from losing the cops to carrying loot."
+    },
+    {
+     "texto": "Tô falando do Benefactor Schafter S, que humilha as outras versões do jogo.",
+     "src_inicio": 43.3,
+     "src_fim": 55.0,
+     "en": "I'm talking about the Benefactor Schafter S, which completely outclasses the others."
+    },
+    {
+     "texto": "O modelo V doze é até rápido, mas desliza demais no trânsito pesado.",
+     "src_inicio": 55.0,
+     "src_fim": 66.3,
+     "en": "The V twelve model is fast, but slides way too much in traffic."
+    },
+    {
+     "texto": "Mas calma, tem mais: em fuga de perseguição, controle supera velocidade pura.",
+     "src_inicio": 66.3,
+     "src_fim": 74.4,
+     "en": "Hold up, there's more: in police chases, handling beats raw top speed."
+    },
+    {
+     "texto": "O Schafter S cola no asfalto com uma tração bizarra de boa.",
+     "src_inicio": 74.4,
+     "src_fim": 88.6,
+     "en": "The Schafter S sticks to the asphalt with ridiculously great traction."
+    },
+    {
+     "texto": "Agora vem a parte boa: o porta-malas dele cabe quatro bolsas cheias de grana!",
+     "src_inicio": 88.6,
+     "src_fim": 104.2,
+     "en": "Now comes the best part: its trunk holds four whole loot bags!"
+    },
+    {
+     "texto": "Isso transforma esse sedã na opção perfeita pra assaltos rápidos nas ruas.",
+     "src_inicio": 104.2,
+     "src_fim": 112.6,
+     "en": "That makes this sedan the perfect choice for quick city street jobs."
+    },
+    {
+     "texto": "Muita gente prefere o elétrico Coil Raiden, mas aí você cai numa furada.",
+     "src_inicio": 112.6,
+     "src_fim": 123.3,
+     "en": "Many players prefer the electric Coil Raiden, but that's a huge trap."
+    },
+    {
+     "texto": "Quase não tem tomada pelo mapa, enquanto qualquer posto comum abastece na hora.",
+     "src_inicio": 123.3,
+     "src_fim": 132.4,
+     "en": "Chargers are super rare on the map, while any gas station refills instantly."
+    },
+    {
+     "texto": "E pior: o Raiden tem um anti-furto bizarro que te entrega pros policiais!",
+     "src_inicio": 132.4,
+     "src_fim": 142.0,
+     "en": "Even worse: the Raiden has a weird anti-theft system that drives you to cops!"
+    },
+    {
+     "texto": "Na minha visão, o Schafter S é o verdadeiro meta urbano pra Vice City.",
+     "src_inicio": 142.0,
+     "src_fim": 148.5,
+     "en": "In my view, the Schafter S is the true urban meta for Vice City."
+    },
+    {
+     "texto": "Você usaria ele nas suas fugas? Salva o vídeo e comenta aí, mano!",
+     "src_inicio": 148.5,
+     "src_fim": 153.7,
+     "en": "Would you use it in your getaways? Save the video and drop a comment, bro!"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "titulo": "Melhores Veículos Grátis do GTA 6 pra Fuga",
+   "titulos_alternativos": [
+    "Como Pegar Veículos Grátis no GTA 6?",
+    "2 Veículos Grátis que Quebram o GTA 6"
+   ],
+   "gancho_tela": "VEÍCULOS SECRETOS GRÁTIS NO GTA 6",
+   "gancho": "",
+   "serie": null,
+   "descricao": "Descubra os melhores veículos grátis para fuga rápida no GTA 6!\nPegassi Toros e Nagasaki SFB 1000 salvam qualquer golpe sem gastar nada.\nQual dessas duas máquinas você colocaria na sua garagem primeiro?",
+   "hashtags": [
+    "#GTA6",
+    "#GTA6Dicas",
+    "#GTAOnline",
+    "#GamerBR",
+    "#GTA6Brasil"
+   ],
+   "palavras_chave": [
+    "veiculos gratis gta 6",
+    "pegassi toros gta 6",
+    "nagasaki sfb 1000",
+    "carros de fuga gta 6",
+    "fuga policia gta 6"
+   ],
+   "comentario_fixado": "Você prefere a velocidade da moto no trânsito ou a segurança do SUV pra loot?",
+   "titulo_en": "Best Free Getaway Vehicles in GTA 6",
+   "descricao_en": "Find out the best free getaway vehicles in GTA 6.\nPegassi Toros and Nagasaki SFB 1000 help you farm heists for free.\nWhich of these two free rides would you grab first?",
+   "thumb": {
+    "frame_s": 168.0,
+    "texto": "GRÁTIS E META",
+    "destaque": "GRÁTIS",
+    "elemento": "Pegassi Toros acelerando em alta velocidade pela cidade",
+    "seta": "apontando para o SUV de luxo",
+    "emocao": "curiosidade",
+    "alternativas": [
+     "APENAS PEGUE",
+     "ZERO CUSTO"
+    ],
+    "prompt_en": "YouTube Shorts style thumbnail, high contrast vibrant action shot of a sleek luxury Pegassi Toros SUV speeding through GTA city streets, glowing yellow outline border, large bold white text 'GRÁTIS E META' with 'GRÁTIS' highlighted in bright yellow with black stroke, red arrow pointing directly at the vehicle, cinematic game lighting."
+   },
+   "falas": [
+    {
+     "texto": "Esses dois veículos grátis do GTA 6 vão salvar as suas fugas.",
+     "src_inicio": 153.7,
+     "src_fim": 159.0,
+     "en": "These two free vehicles in GTA 6 will completely save your getaways."
+    },
+    {
+     "texto": "O primeiro é o utilitário Pegassi Toros, na versão especial sem rastreador policial.",
+     "src_inicio": 159.0,
+     "src_fim": 164.4,
+     "en": "The first is the Pegassi Toros SUV, special version with no police tracker."
+    },
+    {
+     "texto": "Você consegue roubar esse SUV de luxo numa emboscada e salvar direto na garagem.",
+     "src_inicio": 164.4,
+     "src_fim": 173.8,
+     "en": "You can steal this luxury SUV during an ambush and save it directly."
+    },
+    {
+     "texto": "Como ele não tem rastreador, a polícia nem te persegue logo de cara, mano.",
+     "src_inicio": 173.8,
+     "src_fim": 181.1,
+     "en": "Since it has no tracker, cops won't even chase you right away, bro."
+    },
+    {
+     "texto": "Ele tem desempenho absurdo no asfalto e segura bem na terra batida.",
+     "src_inicio": 181.1,
+     "src_fim": 193.1,
+     "en": "It has crazy on-road performance and holds up well on dirt roads."
+    },
+    {
+     "texto": "Além disso, carrega até seis malas de loot cheias de grana.",
+     "src_inicio": 193.1,
+     "src_fim": 207.0,
+     "en": "Plus, it can carry up to six loot bags full of cash."
+    },
+    {
+     "texto": "Pra farmar vários golpes seguidos com velocidade de supercarro, ele é bizarro de bom.",
+     "src_inicio": 207.0,
+     "src_fim": 226.2,
+     "en": "To chain heists together with supercar speed, this thing is insanely good."
+    },
+    {
+     "texto": "Mas calma, porque agora vem a parte boa pra fugas ultra rápidas.",
+     "src_inicio": 226.2,
+     "src_fim": 239.4,
+     "en": "But wait, because now comes the best part for lightning-fast escapes."
+    },
+    {
+     "texto": "A moto esportiva Nagasaki SFB mil também entra na sua garagem totalmente grátis.",
+     "src_inicio": 239.4,
+     "src_fim": 256.5,
+     "en": "The Nagasaki SFB 1000 sport bike also hits your garage completely free."
+    },
+    {
+     "texto": "Em assaltos pequenos a joalherias, você só precisa de pura aceleração pra sumir.",
+     "src_inicio": 256.5,
+     "src_fim": 276.0,
+     "en": "For small jewelry store heists, all you need is pure speed to disappear."
+    },
+    {
+     "texto": "Cortar o trânsito no corredor deixa os policiais comendo poeira, simples assim.",
+     "src_inicio": 276.0,
+     "src_fim": 291.5,
+     "en": "Filtering through tight traffic leaves the police eating dust, simple as that."
+    },
+    {
+     "texto": "Só toma cuidado, porque bater de moto te elimina na hora do jogo.",
+     "src_inicio": 291.5,
+     "src_fim": 306.4,
+     "en": "Just be careful, because crashing a bike gets you eliminated instantly."
+    },
+    {
+     "texto": "Na minha visão, ter esse SUV e essa moto fecha o meta ideal.",
+     "src_inicio": 306.4,
+     "src_fim": 320.0,
+     "en": "In my view, keeping this SUV and this bike locks down your meta."
+    },
+    {
+     "texto": "Qual dessas máquinas você vai pegar primeiro? Comenta aí e salva o vídeo.",
+     "src_inicio": 320.0,
+     "src_fim": 332.0,
+     "en": "Which of these free rides are you grabbing first? Drop a comment!"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "titulo": "Vapid Shifter no GTA 6: A Melhor Van de Farm",
+   "titulos_alternativos": [
+    "Vale a Pena Ter a Van Vapid Shifter no GTA 6?",
+    "3 Motivos pra Guardar a Vapid Shifter no GTA 6"
+   ],
+   "gancho_tela": "A MELHOR VAN DE FARMAR",
+   "gancho": "",
+   "serie": null,
+   "descricao": "A van Vapid Shifter é o melhor veículo pra farmar loot no GTA 6.\nDescubra como tunar e usar esse estoque móvel pra lucrar muito rápido.\nVocê já conhecia o truque de colocar a Lúcia na van?",
+   "hashtags": [
+    "#GTA6",
+    "#GTA6Brasil",
+    "#DicasGTA",
+    "#VapidShifter"
+   ],
+   "palavras_chave": [
+    "GTA 6",
+    "Vapid Shifter",
+    "farmar loot GTA 6",
+    "melhor van GTA 6",
+    "dicas GTA 6"
+   ],
+   "comentario_fixado": "Você vai guardar a Shifter na garagem ou prefere outro utilitário?",
+   "titulo_en": "Vapid Shifter in GTA 6: The Ultimate Loot Van",
+   "descricao_en": "The Vapid Shifter is the best van for loot farming in GTA 6.\nLearn how to upgrade and use this mobile stash to maximize profit.\nWould you keep one of these vans in your garage?",
+   "thumb": {
+    "frame_s": 365.0,
+    "texto": "A MELHOR VAN",
+    "destaque": "MELHOR",
+    "elemento": "Vapid Shifter van tunada em alta velocidade na estrada de terra",
+    "seta": "apontando para a traseira com espaço de carga da van",
+    "emocao": "surpresa",
+    "alternativas": [
+     "LUCRO MÁXIMO",
+     "FARM ABSURDO"
+    ],
+    "prompt_en": "YouTube thumbnail style, vibrant and high contrast. A customized Vapid Shifter van speeding through a dirt road with dust flying, bold text overlay saying 'A MELHOR VAN' with 'MELHOR' in bright yellow and white outline, a bright red arrow pointing to the rear cargo area, yellow border around the image."
+   },
+   "falas": [
+    {
+     "texto": "A Vapid Shifter é a melhor van pra farmar no GTA seis.",
+     "src_inicio": 332.0,
+     "src_fim": 337.0,
+     "en": "The Vapid Shifter is the best van for farming loot in GTA six."
+    },
+    {
+     "texto": "Ela parece sem graça, mas esconde uma vantagem absurda que quase ninguém percebeu.",
+     "src_inicio": 337.0,
+     "src_fim": 341.6,
+     "en": "It looks boring, but it hides an insane advantage that almost nobody noticed."
+    },
+    {
+     "texto": "Mano, essa van aguenta até dez bolsas de loot e ainda é a mais rápida da categoria.",
+     "src_inicio": 341.6,
+     "src_fim": 350.1,
+     "en": "Bro, this van holds up to ten loot bags and it is the fastest in its class."
+    },
+    {
+     "texto": "E o melhor: você consegue colocar a mão nela logo no começo da jogatina.",
+     "src_inicio": 350.1,
+     "src_fim": 355.0,
+     "en": "And best of all: you can get your hands on it right at the beginning of the game."
+    },
+    {
+     "texto": "Ela é super fácil de achar nas ruas, não tem rastreador e custa quase nada pra registrar.",
+     "src_inicio": 355.0,
+     "src_fim": 359.9,
+     "en": "It is super easy to find on the streets, has no tracker, and costs almost nothing to register."
+    },
+    {
+     "texto": "Mas calma, que na oficina mecânica a mágica acontece de verdade, se liga só.",
+     "src_inicio": 359.9,
+     "src_fim": 365.0,
+     "en": "Hold on, because inside the mod shop is where the real magic happens, check this out."
+    },
+    {
+     "texto": "Dá pra colocar suspensão off-road no talo e tunar a performance dessa belezinha pro máximo.",
+     "src_inicio": 365.0,
+     "src_fim": 370.8,
+     "en": "You can max out off-road suspension and upgrade the performance of this beauty to the limit."
+    },
+    {
+     "texto": "Ela corre demais pra uma van comum e aguenta qualquer fuga pesada na terra.",
+     "src_inicio": 370.8,
+     "src_fim": 376.7,
+     "en": "It drives insanely well for a regular van and handles heavy off-road escapes easily."
+    },
+    {
+     "texto": "E aqui tá o pulo do gato pro seu farm render muita grana todo dia.",
+     "src_inicio": 376.7,
+     "src_fim": 383.0,
+     "en": "And here is the golden secret to make your daily farm bring in huge cash."
+    },
+    {
+     "texto": "Use a Shifter como um estoque móvel pra acumular mercadoria dos seus roubos.",
+     "src_inicio": 383.0,
+     "src_fim": 388.9,
+     "en": "Use the Shifter as a mobile stash to stockpile goods from your robberies."
+    },
+    {
+     "texto": "Você junta tudo nela e depois descarrega no receptador em uma única viagem rápida, simples assim.",
+     "src_inicio": 388.9,
+     "src_fim": 406.7,
+     "en": "You stack everything inside and sell it all to the fence in a single quick run, simple as that."
+    },
+    {
+     "texto": "Agora se liga nesse truque bizarro pra facilitar ainda mais a sua vida.",
+     "src_inicio": 406.7,
+     "src_fim": 412.0,
+     "en": "Now check out this crazy trick to make your life even easier."
+    },
+    {
+     "texto": "Bote a Lúcia pra dirigir a van enquanto você pilota outro carro veloz de fuga.",
+     "src_inicio": 412.0,
+     "src_fim": 416.5,
+     "en": "Put Lucia in the driver seat of the van while you drive a faster getaway car."
+    },
+    {
+     "texto": "Ela segue você pelo mapa e o seu baú gigante fica sempre pertinho de você.",
+     "src_inicio": 416.5,
+     "src_fim": 426.4,
+     "en": "She follows you across the map, keeping that massive cargo space right beside you."
+    },
+    {
+     "texto": "Na minha visão, ela entrega a maior utilidade prática de todos os utilitários do jogo.",
+     "src_inicio": 426.4,
+     "src_fim": 439.3,
+     "en": "In my view, it delivers the highest practical utility of any work vehicle in the game."
+    },
+    {
+     "texto": "Não é carro pra passear, mas salva muito: você vai guardar uma van dessas na garagem?",
+     "src_inicio": 439.3,
+     "src_fim": 447.4,
+     "en": "It is not a daily cruiser, but it saves the day: are you keeping one in your garage?"
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "titulo": "Caracara vs Kamacho no GTA 6: Qual o Melhor? Parte 1 (Parte 1/2)",
+   "titulos_alternativos": [
+    "Qual o Veículo Mais Forte do GTA 6? Caracara vs Kamacho",
+    "2 Veículos Blindados Mais Apelões do GTA 6: Parte 1"
+   ],
+   "gancho_tela": "CARACARA OU KAMACHO: QUAL VENCE?",
+   "gancho": "",
+   "serie": {
+    "n": 1,
+    "de": 2
+   },
+   "descricao": "Caracara vs Kamacho no GTA 6: analisamos os dois monstros blindados mais fortes do mapa.\nDescubra onde achar a picape especial e como farmar caixas eletrônicos com guincho.\nQual desses dois tanques você vai colocar na sua garagem primeiro?",
+   "hashtags": [
+    "#gta6",
+    "#gta6veiculos",
+    "#caniskamacho",
+    "#caracaragta",
+    "#parte1"
+   ],
+   "palavras_chave": [
+    "GTA 6 Caracara",
+    "GTA 6 Canis Kamacho",
+    "melhores veiculos GTA 6",
+    "onde achar Caracara GTA 6",
+    "guia GTA 6"
+   ],
+   "comentario_fixado": "Se você pudesse tunar só um deles agora, escolheria a Caracara ou o Kamacho?",
+   "titulo_en": "Caracara vs Kamacho in GTA 6: Which Is Best? Part 1",
+   "descricao_en": "Caracara vs Kamacho in GTA 6: comparing the two strongest armored beasts in the game.\nFind out where to grab the secret untracked truck and rip off ATMs with a winch.\nWhich off-road beast are you picking for your fleet first?",
+   "thumb": {
+    "frame_s": 546.9,
+    "texto": "OS MAIS FORTES",
+    "destaque": "FORTES",
+    "elemento": "Caracara tunada e Canis Kamacho lado a lado em alta resolução",
+    "seta": "Para a barra de blindagem superior da Caracara",
+    "emocao": "surpresa",
+    "alternativas": [
+     "QUAL O MELHOR?",
+     "BLINDAGEM PURA"
+    ],
+    "prompt_en": "YouTube vertical thumbnail, high contrast gaming split view of Vapid Caracara and Canis Kamacho in GTA 6 style, aggressive off-road trucks, bright dramatic lighting, bold white text with black outline saying 'OS MAIS FORTES' with the word 'FORTES' highlighted in bright yellow, red arrow pointing at the Caracara armor, yellow outer border, vibrant 4k render."
+   },
+   "falas": [
+    {
+     "texto": "Caracara ou Kamacho: qual o melhor off-road do GTA Seis, parte um!",
+     "src_inicio": 447.4,
+     "src_fim": 456.0,
+     "en": "Caracara or Kamacho: which is the best off-roader in GTA Six, part one!"
+    },
+    {
+     "texto": "Se liga, se você pudesse ter só um veículo no jogo inteiro, com certeza seria um desses dois monstros.",
+     "src_inicio": 456.0,
+     "src_fim": 462.9,
+     "en": "Check it out, if you could only own one vehicle in the whole game, it'd definitely be one of these monsters."
+    },
+    {
+     "texto": "Olha só o absurdo: os dois guardam seis bolsas de loot, voam na terra e aguentam muita pancada, mano.",
+     "src_inicio": 462.9,
+     "src_fim": 470.0,
+     "en": "Look at this craziness: both hold six loot bags, fly off-road, and tank huge damage, bro."
+    },
+    {
+     "texto": "E ainda dá pra colocar um guincho neles pra arrancar caixa eletrônico pelas ruas e farmar muita grana rápida.",
+     "src_inicio": 470.0,
+     "src_fim": 476.2,
+     "en": "And you can even equip a winch on them to rip ATMs off the streets and farm quick cash."
+    },
+    {
+     "texto": "Roubar esses caixas rende uma fortuna surreal, e ter esse gancho potente resolve totalmente sua vida nos assaltos complexos.",
+     "src_inicio": 476.2,
+     "src_fim": 488.0,
+     "en": "Robbing those ATMs pays insane cash, and having this strong winch completely solves your big heist escapes."
+    },
+    {
+     "texto": "Mas calma, agora vem o pulo do gato pra você conseguir a Caracara especial de graça!",
+     "src_inicio": 488.1,
+     "src_fim": 494.8,
+     "en": "Hold up, here's the golden trick to get the special Caracara completely for free!"
+    },
+    {
+     "texto": "Ela fica escondida num galpão de gangue em Port Gellhorn e já vem pronta, sem rastreador nenhum pra atrapalhar.",
+     "src_inicio": 494.8,
+     "src_fim": 510.0,
+     "en": "It sits hidden in a gang warehouse in Port Gellhorn, fully ready with zero trackers to mess with you."
+    },
+    {
+     "texto": "Tipo, essa picape já sai da fábrica fortíssima e tunada no talo bate de frente contra o Canis Kamacho.",
+     "src_inicio": 510.0,
+     "src_fim": 525.0,
+     "en": "Like, this truck is super strong stock, and fully upgraded it rivals the Canis Kamacho neck and neck."
+    },
+    {
+     "texto": "Se liga nos números reais: os dois empatam exatamente na velocidade máxima, com nota seis vírgula um.",
+     "src_inicio": 525.0,
+     "src_fim": 539.5,
+     "en": "Check out the actual stats: both tie exactly in top speed with a six point one rating."
+    },
+    {
+     "texto": "O Kamacho arranca bem mais rápido no asfalto liso, só que a Caracara domina completamente no terreno off-road bruto.",
+     "src_inicio": 539.5,
+     "src_fim": 543.4,
+     "en": "The Kamacho accelerates faster on tarmac, but the Caracara completely dominates raw off-road terrain."
+    },
+    {
+     "texto": "Mas a maior diferença bizarra entre esses dois titãs tá justamente na resistência bruta da blindagem de cada um.",
+     "src_inicio": 543.4,
+     "src_fim": 546.9,
+     "en": "Yet the most bizarre difference between these two beasts lies in their raw armor durability."
+    },
+    {
+     "texto": "O Kamacho tunado bate nota seis vírgula dois, enquanto a Caracara chega no absurdo de sete vírgula cinco de armadura!",
+     "src_inicio": 546.9,
+     "src_fim": 553.0,
+     "en": "The upgraded Kamacho hits a six point two rating, while the Caracara reaches a crazy seven point five armor!"
+    },
+    {
+     "texto": "Na minha visão, pra aguentar tiroteio pesado na fuga do assalto, a Caracara destrói sem dó, simples assim.",
+     "src_inicio": 553.0,
+     "src_fim": 556.5,
+     "en": "In my view, to survive heavy firefights during heist escapes, the Caracara simply obliterates the competition."
+    },
+    {
+     "texto": "Qual das duas máquinas você vai farmar primeiro no jogo? Comenta aí e segue pra parte dois!",
+     "src_inicio": 556.5,
+     "src_fim": 559.4,
+     "en": "Which of these two beasts are you farming first? Drop a comment and follow for part two!"
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "titulo": "GTA 6: O Melhor 4x4 Pros Pântanos Parte 2 (Parte 2/2)",
+   "titulos_alternativos": [
+    "Qual 4x4 Vence no Pântano do GTA 6?",
+    "2 Melhores 4x4 pra Zerar GTA 6 Fácil"
+   ],
+   "gancho_tela": "MELHOR 4X4 PROS PÂNTANOS PARTE 2",
+   "gancho": "",
+   "serie": {
+    "n": 2,
+    "de": 2
+   },
+   "descricao": "O melhor veículo off-road pra atravessar o mapa de GTA 6 nessa parte 2 definitiva.\nTestamos o Caracara e o Kamacho na água funda pra ver qual domina o meta.\nQual dos dois você vai colocar primeiro na sua garagem de Leonida?",
+   "hashtags": [
+    "#GTA6",
+    "#GTA6Dicas",
+    "#Caracara4x4",
+    "#GamerBrasil",
+    "#parte2"
+   ],
+   "palavras_chave": [
+    "melhor carro gta 6",
+    "caracara gta 6",
+    "kamacho gta 6",
+    "veiculos gta 6",
+    "meta gta 6"
+   ],
+   "comentario_fixado": "Você prefere o tanque do Caracara ou a agilidade do Kamacho?",
+   "titulo_en": "GTA 6: Best 4x4 for the Swamps Part 2",
+   "descricao_en": "The absolute best off-road vehicle to cross GTA 6 swamps in this final part 2.\nComparing Caracara and Kamacho in deep water to find the true off-road meta.\nWhich vehicle are you buying first for your garage in Leonida?",
+   "thumb": {
+    "frame_s": 596.6,
+    "texto": "DOMINE OS PÂNTANOS",
+    "destaque": "PÂNTANOS",
+    "elemento": "Picape off-road Caracara cruzando água funda com snorkel",
+    "seta": "Apontando pro snorkel funcional acima do nível da água",
+    "emocao": "surpresa",
+    "alternativas": [
+     "O META OFF-ROAD",
+     "ADEUS SUPERCARROS"
+    ],
+    "prompt_en": "YouTube thumbnail style, vibrant, high-contrast action shot of a lifted off-road truck crossing deep swamp water, big bold white text with black outline saying DOMINE OS PÂNTANOS with the word PÂNTANOS highlighted in bright yellow, a red arrow pointing directly at the truck's snorkel equipment, yellow outer border framing the scene."
+   },
+   "falas": [
+    {
+     "texto": "Caracara ou Kamacho: qual o melhor pra encarar os pântanos nessa parte dois?",
+     "src_inicio": 559.4,
+     "src_fim": 563.8,
+     "en": "Caracara or Kamacho: which one rules the swamps in this part two?"
+    },
+    {
+     "texto": "Se liga, porque o vencedor dessa disputa vai te salvar muita grana no mapa.",
+     "src_inicio": 563.8,
+     "src_fim": 568.1,
+     "en": "Pay attention, because the winner here will save you tons of cash across the map."
+    },
+    {
+     "texto": "Um ponto absurdo do Caracara é poder instalar snorkel pra cruzar rio fundo.",
+     "src_inicio": 568.1,
+     "src_fim": 575.2,
+     "en": "A crazy feature on the Caracara is adding a snorkel to cross deep rivers."
+    },
+    {
+     "texto": "Nos testes na água, o Kamacho tem mais tração pura por causa da altura.",
+     "src_inicio": 575.2,
+     "src_fim": 585.8,
+     "en": "In deep water tests, the Kamacho gets more raw grip due to its high ride height."
+    },
+    {
+     "texto": "Mas o Caracara submerge muito melhor com snorkel sem apagar o motor, mano.",
+     "src_inicio": 585.8,
+     "src_fim": 596.6,
+     "en": "Yet the Caracara submerges way cleaner with a snorkel without drowning the engine, bro."
+    },
+    {
+     "texto": "E agora vem a parte boa: o mapa do jogo tá quase todo coberto por água.",
+     "src_inicio": 596.6,
+     "src_fim": 603.9,
+     "en": "And here comes the good part: the game's map is heavily covered in swampy water."
+    },
+    {
+     "texto": "Pra despistar viatura na área rural, rasgar direto pela lama facilita absurdamente a sua fuga.",
+     "src_inicio": 603.9,
+     "src_fim": 614.1,
+     "en": "To escape cops out in rural areas, cutting straight through the mud makes escapes absurdly easy."
+    },
+    {
+     "texto": "Além do farm de missões, esses dois 4x4 são perfeitos pra explorar sem limites.",
+     "src_inicio": 614.1,
+     "src_fim": 621.6,
+     "en": "Beyond farming missions, both off-roaders are incredible for fully exploring without any limits."
+    },
+    {
+     "texto": "Aqui está o pulo do gato: eu prefiro o Caracara por aguentar mais castigo.",
+     "src_inicio": 621.6,
+     "src_fim": 629.5,
+     "en": "Here's the real kicker: I personally pick the Caracara because it takes way more punishment."
+    },
+    {
+     "texto": "Só que os dois são puro meta, simples assim, então pega o que combina contigo.",
+     "src_inicio": 629.5,
+     "src_fim": 636.8,
+     "en": "Still, both vehicles are purely top meta, plain and simple, so choose your favorite style."
+    },
+    {
+     "texto": "Se tiver dinheiro sobrando, dá até pra guardar ambos na sua garagem sem medo.",
+     "src_inicio": 636.8,
+     "src_fim": 640.4,
+     "en": "If you have extra cash to spare, you can safely keep both in your garage."
+    },
+    {
+     "texto": "Na minha visão, você não precisa torrar centenas de milhares em supercarro no início.",
+     "src_inicio": 640.4,
+     "src_fim": 648.1,
+     "en": "In my view, you never need to waste hundreds of thousands on supercars early on."
+    },
+    {
+     "texto": "Economizar a grana do começo e montar essa frota vai acelerar todo o seu progresso.",
+     "src_inicio": 648.1,
+     "src_fim": 661.7,
+     "en": "Saving your early money and building this fleet will massively speed up your game progress."
+    },
+    {
+     "texto": "O que muda pra você é zerar toda a história sem trocar de viatura nunca.",
+     "src_inicio": 661.7,
+     "src_fim": 668.0,
+     "en": "What this actually means for you is beating the entire campaign without ever swapping rides."
+    },
+    {
+     "texto": "Qual desses brutos você vai garantir primeiro? Salva o vídeo pra lembrar no lançamento!",
+     "src_inicio": 668.0,
+     "src_fim": 675.3,
+     "en": "Which of these monsters are you grabbing first? Save this video for day one launch!"
+    }
+   ]
+  }
+ ]
+}
