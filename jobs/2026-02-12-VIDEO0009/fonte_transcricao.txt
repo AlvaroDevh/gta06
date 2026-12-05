@@ -1,0 +1,385 @@
+[0.0-4.3] There are a ridiculous number of mechanics in Grand Theft Auto 6 that the game either
+[4.3-9.4] doesn't explain very well or doesn't tell you about at all. Since the game released, I've spent
+[9.4-13.2] a lot of time experimenting with different things in the game and I've discovered quite a few
+[13.2-17.3] mechanics that can help you make more money, escape to police, improve your vehicles,
+[17.3-21.9] discover new locations around the map, and generally make your life a little bit easier.
+[21.9-25.5] So today we're going to be taking a look at 29 hidden mechanics that you might not
+[25.5-30.2] know about in Grand Theft Auto 6. If you find this useful or helpful, consider dropping a like
+[30.2-34.0] and subscribing if you guys are new. Let's go. One of the hardest things to change when you're
+[34.0-37.8] running from the police in GTA 6 is going to be your outfit and most of the time you're going
+[37.8-42.7] to need to access the trunk of a personal vehicle to change clothes and depending on the situation
+[42.7-47.8] that you're in, you might not have the opportunity to do that. However, if you go to a gym
+[47.8-53.3] and you equip your workout outfit at the locker before committing a robbery or any other crime,
+[53.3-58.8] you actually have the ability to remove that outfit whenever you want by going into your inventory.
+[58.8-63.0] So once you've gotten away from the scene of the crime, you can remove your workout outfit
+[63.0-67.5] while walking down the street, getting rid of your clothing identifier without needing to access a
+[67.5-72.5] personal vehicle. This is particularly useful if you've had to abandon your getaway vehicle
+[72.5-76.6] and you're trying to escape the police on foot. Now the only downside is that once you've
+[76.6-80.6] done this, you're going to have to go back to another gym or somewhere where you can equip
+[80.6-85.0] another workout outfit before you can use this again. If you've been doing bank robberies in
+[85.0-90.1] GTA 6, you'll probably know that some banks are much easier to rob than others. However,
+[90.1-94.8] something you might not know though is that armored trucks will actually visit multiple banks.
+[94.8-98.7] So whether you found an armored bank truck driving around the map by yourself or you
+[98.7-103.2] purchased a tip from Yasmine, you don't necessarily have to rob the first bank that
+[103.2-107.2] the truck stops at. If you wait a few minutes, the driver will eventually return to the
+[107.2-112.0] the armored truck from the bank and they'll begin driving again and eventually go to another
+[112.0-116.7] bank and you can continue following them until you find a bank that you like, probably one
+[116.7-119.1] that has an alleyway or a rear entrance.
+[119.1-121.0] And this can make things a lot easier.
+[121.0-124.6] You can actually use the bus stop scattered around Leonida to fast travel.
+[124.6-127.8] Now when you interact with the bus stop, the game will give you an estimated time
+[127.8-131.6] for the next bus to arrive, although in my experience the bus tends to show up
+[131.6-135.7] a little bit sooner than the initial estimate and it will usually go down.
+[135.7-139.1] Now once the bus arrives you're gonna physically get onto it, at which point you'll have the
+[139.1-143.2] option to interact and you will be able to select another bus stop that you would like
+[143.2-144.2] to fast travel to.
+[144.2-148.9] Now it's not as convenient as ordering a ride me, but it'll cost you $6, so it's a
+[148.9-151.0] really cheap way of getting around pretty quick.
+[151.0-154.5] Now something that's worth keeping in mind as you start making more money in GTA 6
+[154.5-158.9] is that there is a limit to how much physical cash each character can carry.
+[158.9-164.4] Jason and Lucia both can carry a maximum of $20,000 each, meaning that between
+[164.4-169.2] the two characters you can carry a combined total of up to $40,000.
+[169.2-174.6] Now unfortunately I've neglected this on multiple occasions and ended up in situations where
+[174.6-179.8] I wasn't able to pick up any more money because I had already run out of room on both characters.
+[179.8-183.1] So before you go out and commit a bunch of robberies, it is worth checking how much
+[183.1-186.4] cash you have and going to an ATM to deposit some.
+[186.4-189.6] Now if you're going into an enemy outpost or you find yourself in a situation where
+[189.6-193.5] you need to eliminate two enemies at the same time, you can actually coordinate
+[193.5-195.2] your shots with your partner.
+[195.2-199.2] By pressing right on the D-pad you could mark enemies while you're aiming at them, but
+[199.2-202.6] you'll need to make sure that you're only marking two enemies at a time.
+[202.6-206.0] If you mark out any more than that your partner might get confused as to which enemies you're
+[206.0-209.0] actually targeting and in some cases they might not even fire.
+[209.0-212.2] Now from what I've been able to figure out the distance at which you can do this
+[212.2-214.9] depends on the weapon that you're using.
+[214.9-218.2] So if your partner's using a pistol and you have an AR, you're gonna have to
+[218.2-221.1] make sure that you're pretty close to be able to actually use this.
+[221.1-225.0] If you have two targets marked and you're both aiming in their general direction, sometimes
+[225.0-228.7] your partner will verbally let you know that they're ready to take the shot, and other
+[228.7-233.1] times you will simply have to fire your weapon and they will fire immediately after you
+[233.1-236.7] do, and you'll be able to take out two enemies effectively at once.
+[236.7-241.1] There aren't a ton of opportunities to take advantage of this during most robberies,
+[241.1-244.1] but it's a useful mechanic when you're taking out outposts.
+[244.1-247.0] Something worth taking advantage of when you're playing with both Jason and Lucia
+[247.0-250.2] is that they have completely separate focus meters.
+[250.2-254.2] So rather than using up all your focus and waiting for it to regenerate on Jason, you
+[254.2-258.3] can switch over to Lucia and start using her focus ability instead.
+[258.3-263.2] This isn't exclusively useful during gunfights either, focus can highlight valuables, doors,
+[263.2-267.3] and even safety deposit boxes inside of bank vaults, which will allow you to see which
+[267.3-268.9] ones can actually be opened.
+[268.9-271.8] By alternating between the two characters you can get a bit more use out of the
+[271.8-275.0] focus ability, and whether you're in the middle of a gunfight or searching for
+[275.0-277.4] valuable loot, this is very helpful.
+[277.4-281.1] You don't actually need to open up your weapon wheel and switch over to a grenade every time
+[281.1-282.3] you want to throw one.
+[282.3-286.0] While you're using your main firearm, you can quickly throw whichever throwable you have
+[286.0-290.4] equipped by tapping RB on Xbox or R1 on PlayStation.
+[290.4-293.7] This will allow you to continue using your firearm without having to constantly switch
+[293.7-297.4] back and forth between your weapons and grenades, which can be especially useful
+[297.4-299.0] in the middle of a gunfight.
+[299.0-302.6] There's a lot of electronic gate controls around the map in GTA 6 and you don't
+[302.6-305.0] always need to walk up to the controls to open them.
+[305.0-307.2] can actually shoot a lot of the gate controls
+[307.2-309.5] and that will automatically cause them to open.
+[309.5-312.3] And you can do this from inside or outside of a vehicle.
+[312.3-314.1] Generally speaking, if it's a gate
+[314.1-316.6] that you could walk up to and manually open,
+[316.6-318.3] there's a good chance that you'll be able to shoot
+[318.3-320.2] the control to open it as well.
+[320.2-321.7] This can save you some time,
+[321.7-323.4] especially when you're trying to make a quick getaway
+[323.4-325.1] from an outpost or something like that.
+[325.1-326.2] One of the best things you could do
+[326.2-327.7] after committing a large robbery
+[327.7-330.5] with both Jason and Lucia is to split up.
+[330.5-331.6] Now, before doing this though,
+[331.6-333.8] I would recommend giving the majority of your loot bags
+[333.8-335.9] to the partner that you're splitting up with.
+[335.9-337.3] In every time that I've done this,
+[337.3-339.3] my partner has managed to escape the police,
+[339.3-341.3] which means that even if things don't go according
+[341.3-343.8] to plan for me and I have a difficult getaway,
+[343.8-345.3] the majority of the money that we've made
+[345.3-347.0] from the robbery is gonna be safe.
+[347.0-349.2] Now, once your partner's escaped from the police,
+[349.2-351.0] they're gonna send you a text message asking
+[351.0-352.7] whether you would like them to meet up with you
+[352.7-354.1] or go and sell the loot.
+[354.1-357.0] And if you're taking too long to escape or to answer,
+[357.0-359.0] they may just go and sell the loot themselves.
+[359.0-360.5] Now, another advantage of splitting up
+[360.5-362.9] is that it's harder for the police to identify you.
+[362.9-364.9] If you've committed a robbery with both characters,
+[364.9-366.7] the police are looking for two people,
+[366.7-367.7] but once you've split up,
+[367.7-370.1] you're no longer walking around together, obviously.
+[370.1-371.5] So it helps to protect your money,
+[371.5-373.4] but also make you harder to identify.
+[373.4-375.5] Speaking of having your partner fence loot for you,
+[375.5-377.7] you don't actually need to be coming out of a robbery
+[377.7-379.5] to take advantage of this mechanic.
+[379.5-381.8] If you've got a vehicle full of loot bags, say,
+[381.8-384.3] whether it's your personal vehicle or a stolen one,
+[384.3-385.7] you can have your partner take it
+[385.7-388.2] and go and sell the loot on your behalf.
+[388.2-389.9] Your partner will take the different types of loot
+[389.9-390.9] to the different fences
+[390.9-396.2] offer the best prices for them, saving you from having to drive all over the map yourself.
+[396.2-401.0] You will lose out on a portion of the money you would have made by selling the loot yourself,
+[401.0-404.9] which from what I've seen appears to be in the neighborhood of between 10 and 20%.
+[404.9-407.8] But depending on how much time it's going to take you to sell everything, it might
+[407.8-411.6] be worth sacrificing a little bit of money so you can go and get started with another
+[411.6-413.5] robbery or making money elsewhere.
+[413.5-416.8] Alternatively, as you progress through the game and complete jobs for the different
+[416.8-421.2] fences in Vice City, you will unlock the ability to sell loot from your own garages.
+[421.2-425.0] Now inside your garage, you're going to have a box where you can deposit your loot bags.
+[425.0-427.9] This is kind of similar to Brian's lockup in chapter one.
+[427.9-431.3] And when you do this, you can select which fence you would like to come and collect
+[431.3-432.6] each individual bag.
+[432.6-437.1] Now, you do have to sell the entire content of each bag to whichever fence that you
+[437.1-438.1] have selected.
+[438.1-441.2] So keep that in mind if you've got multiple different types of loot inside the same
+[441.2-443.7] bag, you may want to go and do that manually.
+[443.7-446.2] This is kind of like having your partner sell loot for you.
+[446.2-448.8] You're going to lose out on some of the money that you would have made by delivering the
+[448.8-449.8] loot for yourself.
+[449.8-453.0] And based on the amount of money that I've received when I've done this, you can expect
+[453.0-457.7] to lose somewhere between 15 and 20% of the value of your loot by doing this option.
+[457.7-461.2] Now something that I touched on in my recent video going over the only vehicles you
+[461.2-466.8] actually need to own in GTA 6 is the ability to use certain vehicles as basically a mobile
+[466.8-467.8] storage unit.
+[467.8-471.4] A vehicle like the Vapid Shifter has a massive amount of storage space compared to
+[471.4-473.4] most other vehicles in the game.
+[473.4-477.4] And rather than going and selling your loot, after every single robbery that you commit,
+[477.4-481.8] you can transfer your loot bags into a vehicle like the Vapid Shifter and continue committing
+[481.8-482.8] robberies.
+[482.8-485.4] Once you've filled up the shifter, you can go and sell all of the loot that you've
+[485.4-488.2] accumulated to the appropriate fences.
+[488.2-491.9] This can save you making a bunch of unnecessary trips across the map, and if you're committing
+[491.9-496.2] a lot of robberies, it's genuinely useful to have access to a large vehicle like
+[496.2-497.2] the Vapid Shifter.
+[497.2-500.8] If you've ever accidentally driven your personal vehicle into a body of water while
+[500.8-504.5] you've had loot bags stored inside it, you might have assumed that you would have lost
+[504.5-508.6] all that money, but fortunately that isn't necessarily the case.
+[508.6-512.5] If you drown your personal vehicle and then recall it, your loot bag should still be inside
+[512.5-514.3] the vehicle when you get it back.
+[514.3-518.4] The same thing applies to having your personal vehicle impounded by the police.
+[518.4-522.6] In my experience, the police don't actually remove loot bags from your vehicle, so once
+[522.6-525.0] you've recovered it, your loot should still be in there.
+[525.0-528.1] If you manage to completely blow up your vehicle though, you might not be quite
+[528.1-532.5] is fortunate, although I have not tested this myself. At the very least, if you've accidentally
+[532.5-536.3] driven your vehicle into the water or had it impounded, don't immediately assume that
+[536.3-537.3] you've lost everything.
+[537.3-541.2] One of the smaller details that I find really interesting about GTA 6 is that the actual
+[541.2-545.8] design of a vehicle can determine whether or not it has usable storage space. For
+[545.8-549.6] example, on the Progen Emerus, there's an air duct occupying the space that would
+[549.6-553.6] otherwise be used for a front trunk. And on this car, you can't even open up the
+[553.6-558.0] front hood. As a result, you cannot store any loot bags inside of the Emerus.
+[558.0-561.0] However, if you open up the hood of the Pagasi Vitello,
+[561.0-564.1] you will find that it has a usable storage compartment
+[564.1-566.5] capable of holding up to two loot bags.
+[566.5-568.0] So even though both of these vehicles
+[568.0-569.2] are mid-engine supercars,
+[569.2-571.2] one of them is capable of transporting loot,
+[571.2-572.7] whereas the other one isn't.
+[572.7-573.8] This is a cool little detail
+[573.8-575.7] and it's something that is worth paying attention to
+[575.7-578.6] if you're planning on using an exotic vehicle like this
+[578.6-579.8] to commit robberies.
+[579.8-581.9] You don't always need to have your own getaway vehicle
+[581.9-583.9] when you're committing robberies in GTA 6.
+[583.9-585.3] You can actually order a ride me
+[585.3-587.4] and let them drive you away from the area.
+[587.4-590.4] Now once you've gotten inside a ride me, you won't be able to fast travel to your
+[590.4-594.6] destination while you're still within the area that the police are searching, but you
+[594.6-596.4] can tell your driver to speed up.
+[596.4-600.5] For $5, they'll increase the speed that they're driving, and if you give them another $5,
+[600.5-602.7] they're going to start driving extremely aggressively.
+[602.7-606.0] At that point, they're going to start breaking traffic laws and driving in the wrong lane,
+[606.0-609.2] doing whatever they can to get you to your destination faster.
+[609.2-612.5] But once you're outside of the police's search area, you will be able to fast
+[612.5-616.7] travel to your destination, so you can basically use a ride me as a getaway driver.
+[616.7-620.4] If you're looking for valuable loot or expensive vehicles to steal, I would highly recommend
+[620.4-625.1] spending some time exploring the wealthier residential neighborhoods around Vice City,
+[625.1-627.5] such as the Rialto Islands or Starfish Island.
+[627.5-632.1] A lot of the houses in this area have garages that you can access and inside of them you
+[632.1-637.0] can find some pretty valuable stuff, from cars to narcotics and even rare loot, maybe
+[637.0-638.8] even some collectible cards.
+[638.8-642.6] So rather than exclusively looking for businesses to rob or driving around hoping to find
+[642.6-647.9] an expensive vehicle, sometimes it is worth checking out these individual garages and houses.
+[647.9-651.2] Something that can make finding these garages a lot easier is paying attention to the color
+[651.2-653.0] of the buildings on your mini-map.
+[653.0-656.3] If you take a look at the expanded map or the mini-map, you'll notice that some buildings
+[656.3-659.9] are a darker shade of blue than others, and these are buildings that have some sort
+[659.9-661.1] of accessible interior.
+[661.1-664.3] Now, that doesn't necessarily mean you're going to be able to explore the entire
+[664.3-665.3] building.
+[665.3-669.6] In some cases, you might be able to, but oftentimes you can only access the garage
+[669.6-672.1] or a certain section of the house or building.
+[672.1-676.4] This isn't exclusively useful for just finding carriages to break into either.
+[676.4-679.6] If you're interested in exploring the map and discovering some secrets that Rockstar
+[679.6-683.8] may have hidden around Leonida, this is a great way of finding new places that you
+[683.8-684.8] can investigate.
+[684.8-689.4] Another great place to find expensive vehicles is inside the luxury car dealerships around
+[689.4-690.4] the map.
+[690.4-693.5] The advantage of stealing from these dealerships is that you've got multiple expensive
+[693.5-697.2] vehicles in the same location and you don't need to spend a bunch of time driving
+[697.2-699.7] around the city looking for something that's worth stealing.
+[699.7-703.2] Once you've stolen a vehicle, you can take it to Randy's or a Pay-and-Spay to sell it,
+[703.2-706.8] assuming that you've progressed far enough into the game to sell vehicles with the corresponding
+[706.8-709.8] type of tracker that the vehicle you've stolen has.
+[709.8-712.8] You can also make these easier by bringing your partner along with you.
+[712.8-716.5] And if you've been stealing a lot of expensive vehicles in GTA 6, you'll know some of
+[716.5-721.3] the most annoying parts of stealing expensive cars are the advanced trackers that you
+[721.3-722.3] have to deal with.
+[722.3-725.2] And then normally, when you're driving a vehicle with an advanced tracker, you
+[725.2-728.1] need to maintain a certain speed to avoid setting it off.
+[728.1-732.0] However, if you have your partner drive that vehicle, they can drive below that speed without
+[732.0-733.5] setting off the tracker.
+[733.5-737.1] And going back to the luxury dealership example, you could potentially use this mechanic to
+[737.1-741.1] steal two expensive vehicles at the same dealership by having your partner drive one
+[741.1-742.7] of them while you drive the other.
+[742.7-746.4] This also allows you to take advantage of another mechanic that can make selling stolen
+[746.4-748.0] vehicles a lot easier.
+[748.0-752.1] And that's by using your partner to transport stolen vehicles across the map for you.
+[752.1-755.4] Now rather than manually driving a stolen vehicle all the way to a Pay and Spray
+[755.4-759.4] or Randy's dealership, you can have your partner drive the vehicle and order yourself
+[759.4-762.2] a ride meet to whichever location you're trying to sell it at.
+[762.2-765.5] Your partner should drive the vehicle to your location, although in some cases you will need
+[765.5-767.2] to request them to meet up with you.
+[767.2-770.5] Now once they've arrived, you can take the vehicle from them or switch to them and
+[770.5-773.2] go and sell it at Randy's or a pay and spray.
+[773.2-776.2] Not only does this save you having to deal with the advanced tracker yourself, but
+[776.2-778.8] it can also help preserve the condition of the vehicle.
+[778.8-782.4] Rather than driving at high speed through traffic and potentially damaging the car,
+[782.4-786.2] Your partner can drive it at a more reasonable speed and just teleport to your location.
+[786.2-789.7] By the time the vehicle gets to you, you might not even need to repair it and if you
+[789.7-791.8] do, the repairs could be considerably cheaper.
+[791.8-795.4] Now if you do end up damaging a vehicle that you're planning on selling to Randy, for
+[795.4-799.0] example, it is worth checking how much it's going to cost you to repair it.
+[799.0-802.6] Randy offers a condition bonus for the vehicles that you're selling him for his
+[802.6-806.3] list, and in many cases you're going to make way more money from getting that
+[806.3-810.2] bonus than you will ever spend on repairs, so I would always recommend repairing a
+[810.2-812.2] vehicle before bringing it to Randy.
+[812.2-816.2] Now something that's worth noting about repairing vehicles is that not every repair location
+[816.2-818.3] offers the same quality of repair.
+[818.3-821.8] For example, if you take your vehicle to a gas station, you can repair the cosmetic
+[821.8-825.4] damage and you'll also recover some of the health of your engine.
+[825.4-829.3] However, if your engine has sustained a lot of damage, repairing your vehicle at a gas
+[829.3-832.8] station is not necessarily going to restore it to full health.
+[832.8-836.6] For example, if your engine's around half health, repairing it at a gas station might
+[836.6-838.6] bring it back up to around three quarter health.
+[838.6-842.1] But if you take the same vehicle to a Pay and Spray or Randy's dealership, anywhere
+[842.1-845.9] else you can repair it, your vehicle will be restored to full health.
+[845.9-849.8] Gas station repairs are generally a little bit cheaper, but it also reflects the quality
+[849.8-852.0] of the repair that you're going to receive.
+[852.0-855.2] So if you've scratched up your ride a little bit, a gas station should be more than
+[855.2-856.2] enough.
+[856.2-859.0] But if you've done serious damage to your engine, you're better off going somewhere
+[859.0-860.6] that offers a full repair.
+[860.6-863.4] If you're planning on using a vehicle to commit a robbery, you can actually
+[863.4-865.6] leave the engine running when you get out of it.
+[865.6-869.2] Rather than pressing the button that you normally use to exit your vehicle once, you can press
+[869.2-872.0] it twice and this will leave your car's engine running.
+[872.0-876.0] Now this works with personal vehicles, stolen vehicles, basically any vehicle.
+[876.0-879.9] So regardless of what you're using as a getaway vehicle, you can take advantage of this.
+[879.9-883.3] When you return to the vehicle after committing your robbery, you won't have to spend any
+[883.3-885.2] additional time starting the engine.
+[885.2-887.8] It's a small amount of time that you're saving, but depending how close the police
+[887.8-891.7] are when you get back into your car, it could make a pretty significant difference.
+[891.7-896.2] Now as we all know, Jason and Lucia have a relationship level in GTA 6, which is an actual
+[896.2-900.3] mechanic within the game that determines the strength of the bond between the two characters.
+[900.3-904.5] And one of the easiest ways to increase their relationship level is simply by driving around
+[904.5-908.5] the map with both characters in the same vehicle. While you're doing this, they're also
+[908.5-912.3] going to have conversations with one another, and some of these conversations are genuinely
+[912.3-915.9] pretty interesting, and you might not otherwise get to hear them if you spend most of your
+[915.9-924.1] your time playing as one of the two characters separately.
+[924.1-928.7] Wheel Kits are a new vehicle customization option in GTA 6 and they essentially serve
+[928.7-933.5] as the replacement for the suspension upgrade that we had in GTA 5 and GTA Online.
+[933.5-938.0] However in addition to affecting the suspension and handling of your vehicle they also determine
+[938.0-940.8] the type of wheels and tires that you can install on it.
+[940.8-943.8] Depending on the wheel kit that you install you can improve the performance of your
+[943.8-948.9] vehicle on asphalt or improve its off-road performance and in some cases you can actually
+[948.9-949.9] improve both.
+[949.9-953.5] Now that's a little bit less common but certain SUVs can benefit from it.
+[953.5-957.8] For example if you take a Pagasi Toros to an off-road customization shop some of the
+[957.8-962.6] lower level wheel kits can improve the off-road performance while also giving it a slight
+[962.6-965.2] improvement in asphalt performance as well.
+[965.2-968.4] I would recommend paying attention to the vehicle statistics when you're selecting
+[968.4-971.8] a wheel kit rather than just choosing whichever one looks the best.
+[971.8-975.7] Another vehicle modification that isn't exclusively cosmetic is the roll cage.
+[975.7-979.7] If you install an interior roll cage on a vehicle, you can actually see an improvement
+[979.7-982.5] in the strength rating of the vehicle on the stats page.
+[982.5-986.0] This means that the vehicle is going to be capable of taking a little bit more of a beating
+[986.0-988.4] than it would have without the roll cage installed.
+[988.4-991.1] If you're building a vehicle that you're planning to use for robberies or police
+[991.1-995.1] chases, it's an upgrade that might be worth spending some additional money on.
+[995.1-1000.0] Interior roll cages are not the only modifications that can improve the strength of the vehicle.
+[1000.0-1004.5] bumpers, bash bars and even some of the exterior roll cages that you can install in the beds
+[1004.5-1007.6] of pickup trucks can improve the strength of the vehicle.
+[1007.6-1011.0] How much of an improvement you're going to see depends on the vehicle itself as well
+[1011.0-1013.8] as the other modifications that are available for it.
+[1013.8-1018.1] For example, the improvements you see on a 1970 Vapid Reclaimer are going to be different
+[1018.1-1021.3] than the improvements you'll see on a Vapid Caracara 4x4.
+[1021.3-1024.0] Something else that I've noticed while testing some of these modifications is that
+[1024.0-1028.5] the rating of the vehicle's strength does not always tell the entire story.
+[1028.5-1031.9] Some bash bars are going to make a massive difference in how well a vehicle holds up
+[1031.9-1036.4] when you're driving into other vehicles or objects, even if the improvement on the stats
+[1036.4-1038.4] page doesn't look that impressive.
+[1038.4-1041.9] So if you're looking to build a vehicle that's capable of taking a lot of damage, I would
+[1041.9-1044.9] highly recommend experimenting with some of these mods.
+[1044.9-1047.8] Another mechanic we're going to be taking a look at today is a setting that you can
+[1047.8-1050.8] change with the NGTA 6 under gameplay.
+[1050.8-1054.4] You have the ability to reduce the amount of damage that your vehicles will sustain
+[1054.4-1056.3] And having experimented with this setting
+[1056.3-1058.4] with both enabled and disabled,
+[1058.4-1061.1] I can tell you that it makes a pretty big difference.
+[1061.1-1062.5] Based on the testing that I've done,
+[1062.5-1064.4] I'd say your vehicle can potentially withstand
+[1064.4-1067.5] two or even three times as much damage
+[1067.5-1069.9] before it starts to feel as messed up
+[1069.9-1071.8] as it would have been with the regular vehicle
+[1071.8-1072.6] damage setting.
+[1072.6-1073.8] So if you're somebody who enjoys
+[1073.8-1076.0] the more realistic damage in GTA VI,
+[1076.0-1077.3] leave this setting off.
+[1077.3-1079.7] But if you're constantly having to repair your vehicles
+[1079.7-1081.3] and you're finding that your getaway vehicles
+[1081.3-1083.8] are being destroyed a little too easily,
+[1083.8-1086.6] Enabling this setting can make a noticeable difference
+[1086.6-1088.4] in how long your vehicles last.
+[1088.4-1090.7] And our final hidden mechanic today
+[1090.7-1093.9] is that snorkels actually work on vehicles
+[1093.9-1095.4] in Grand Theft Auto 6.
+[1095.4-1097.8] So for example, if you drive a Canis Camacho,
+[1097.8-1099.8] which does not have a snorkel option,
+[1099.8-1101.9] it can only go so deep in the water
+[1101.9-1104.2] before the engine will start to be damaged
+[1104.2-1105.4] by being submerged.
+[1105.4-1108.6] However, on a vehicle like the Vapid Caricara 4x4 here
+[1108.6-1110.5] with a snorkel attached, as you can see,
+[1110.5-1112.9] you can go way deeper in the water
+[1112.9-1116.0] up to almost the top of the roof line basically.
+[1116.0-1117.9] As long as that snorkel is out of the water,
+[1117.9-1118.8] you're gonna be good.
+[1118.8-1121.4] So on the vehicles that you can equip a snorkel on,
+[1121.4-1123.2] I would highly recommend doing it.
+[1123.2-1125.6] And even if it gets damaged and falls off,
+[1125.6-1128.2] the snorkel will still function as though it is there.
+[1128.2-1130.9] Anyways, those are 29 hidden mechanics
+[1130.9-1134.2] in Grand Theft Auto VI that you might not have known about.
+[1134.2-1135.5] Whether you're looking to make more money,
+[1135.5-1136.5] improve your vehicles,
+[1136.5-1139.1] or just get more out of your time exploring Leonida.
+[1139.1-1140.9] Now there's still a ton of things I'm discovering
+[1140.9-1142.1] about the game every day.
+[1142.1-1144.2] So if you come across any interesting mechanics
+[1144.2-1146.1] that I didn't mention in today's video,
+[1146.1-1148.8] let us know about them in the comment section down below.
+[1148.8-1149.8] I hope you enjoyed the video
+[1149.8-1150.6] or you learned something.
+[1150.6-1152.3] If you did, consider dropping a like
+[1152.3-1153.9] and subscribing if you guys are new.
+[1153.9-1156.6] With that being said, I'll see you in the next one.
+[1156.6-1158.3] Until then, take care.
+[1158.3-1159.2] Peace.
